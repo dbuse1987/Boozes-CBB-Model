@@ -1,17 +1,108 @@
 home,away,start,source,kind,spread,total
+Old Dominion,Charleston Southern,2026-12-28T22:00:00Z,DraftKings,book,-13.5,144.5
+Old Dominion,Charleston Southern,2026-12-28T22:00:00Z,Polymarket,market,-13.5,144.5
+Old Dominion,Charleston Southern,2026-12-28T22:00:00Z,Novig,market,-13.5,144.5
+Old Dominion,Charleston Southern,2026-12-28T22:00:00Z,Kalshi,market,-13.5,144.5
+Old Dominion,Charleston Southern,2026-12-28T22:00:00Z,BetOnline.ag,book,-13.0,144.5
+Old Dominion,Charleston Southern,2026-12-28T22:00:00Z,BetRivers,book,-13.5,144.5
+Old Dominion,Charleston Southern,2026-12-28T22:00:00Z,LowVig.ag,book,-13.0,144.5
+Old Dominion,Charleston Southern,2026-12-28T22:00:00Z,BetMGM,book,-13.5,144.5
+Kentucky,Gardner-Webb,2026-12-29T00:00:00Z,DraftKings,book,-30.5,147.5
+Kentucky,Gardner-Webb,2026-12-29T00:00:00Z,Kalshi,market,,146.5
+Kentucky,Gardner-Webb,2026-12-29T00:00:00Z,Novig,market,-30.5,147.5
+Kentucky,Gardner-Webb,2026-12-29T00:00:00Z,BetOnline.ag,book,-30.5,147.5
+Kentucky,Gardner-Webb,2026-12-29T00:00:00Z,BetRivers,book,-31.5,148.5
+Kentucky,Gardner-Webb,2026-12-29T00:00:00Z,Polymarket,market,-30.5,147.5
+Kentucky,Gardner-Webb,2026-12-29T00:00:00Z,LowVig.ag,book,-30.5,147.5
+Kentucky,Gardner-Webb,2026-12-29T00:00:00Z,BetMGM,book,-30.5,147.5
+Ole Miss,Jackson State,2026-12-29T00:00:00Z,DraftKings,book,-34.5,142.5
+Ole Miss,Jackson State,2026-12-29T00:00:00Z,Kalshi,market,,142.5
+Ole Miss,Jackson State,2026-12-29T00:00:00Z,Novig,market,-34.5,143.5
+Ole Miss,Jackson State,2026-12-29T00:00:00Z,BetOnline.ag,book,-34.5,142.5
+Ole Miss,Jackson State,2026-12-29T00:00:00Z,BetRivers,book,-34.5,142.5
+Ole Miss,Jackson State,2026-12-29T00:00:00Z,Polymarket,market,-34.5,142.5
+Ole Miss,Jackson State,2026-12-29T00:00:00Z,LowVig.ag,book,-34.5,142.5
+Ole Miss,Jackson State,2026-12-29T00:00:00Z,BetMGM,book,-34.5,142.5
+Mississippi State,Campbell,2026-12-29T00:30:00Z,DraftKings,book,-16.5,153.5
+Mississippi State,Campbell,2026-12-29T00:30:00Z,Kalshi,market,-16.5,153.5
+Mississippi State,Campbell,2026-12-29T00:30:00Z,Polymarket,market,-16.5,153.5
+Mississippi State,Campbell,2026-12-29T00:30:00Z,Novig,market,-16.5,153.5
+Mississippi State,Campbell,2026-12-29T00:30:00Z,BetRivers,book,-16.5,153.5
+Mississippi State,Campbell,2026-12-29T00:30:00Z,BetOnline.ag,book,-16.0,153.0
+Mississippi State,Campbell,2026-12-29T00:30:00Z,LowVig.ag,book,-16.0,153.0
+Mississippi State,Campbell,2026-12-29T00:30:00Z,BetUS,book,-16.0,153.0
+Mississippi State,Campbell,2026-12-29T00:30:00Z,BetMGM,book,-16.5,153.5
+Central Arkansas,Stetson,2026-12-29T00:30:00Z,BetOnline.ag,book,-14.0,157.5
+Central Arkansas,Stetson,2026-12-29T00:30:00Z,Polymarket,market,-13.5,156.5
+Central Arkansas,Stetson,2026-12-29T00:30:00Z,Novig,market,-25.5,140.5
+Central Arkansas,Stetson,2026-12-29T00:30:00Z,Kalshi,market,-13.5,156.5
+Central Arkansas,Stetson,2026-12-29T00:30:00Z,LowVig.ag,book,-14.0,157.5
+Central Arkansas,Stetson,2026-12-29T00:30:00Z,DraftKings,book,-13.5,156.5
+Central Arkansas,Stetson,2026-12-29T00:30:00Z,BetRivers,book,-13.5,156.5
+Central Arkansas,Stetson,2026-12-29T00:30:00Z,BetMGM,book,-14.5,156.5
+LSU,Washington State,2026-12-29T01:00:00Z,DraftKings,book,-20.5,152.5
+LSU,Washington State,2026-12-29T01:00:00Z,Polymarket,market,-20.5,152.5
+LSU,Washington State,2026-12-29T01:00:00Z,Kalshi,market,-19.5,152.5
+LSU,Washington State,2026-12-29T01:00:00Z,Novig,market,-20.5,152.5
+LSU,Washington State,2026-12-29T01:00:00Z,BetRivers,book,-20.5,152.5
+LSU,Washington State,2026-12-29T01:00:00Z,BetOnline.ag,book,-20.0,153.0
+LSU,Washington State,2026-12-29T01:00:00Z,LowVig.ag,book,-20.0,153.0
+LSU,Washington State,2026-12-29T01:00:00Z,BetUS,book,-20.0,153.0
+LSU,Washington State,2026-12-29T01:00:00Z,BetMGM,book,-20.5,152.5
+Oklahoma,UL Monroe,2026-12-29T01:00:00Z,DraftKings,book,-25.5,144.5
+Oklahoma,UL Monroe,2026-12-29T01:00:00Z,Kalshi,market,,144.5
+Oklahoma,UL Monroe,2026-12-29T01:00:00Z,Polymarket,market,-26.5,144.5
+Oklahoma,UL Monroe,2026-12-29T01:00:00Z,Novig,market,-26.5,144.5
+Oklahoma,UL Monroe,2026-12-29T01:00:00Z,BetRivers,book,-25.5,144.5
+Oklahoma,UL Monroe,2026-12-29T01:00:00Z,BetOnline.ag,book,-26.0,145.5
+Oklahoma,UL Monroe,2026-12-29T01:00:00Z,LowVig.ag,book,-26.0,145.5
+Oklahoma,UL Monroe,2026-12-29T01:00:00Z,BetUS,book,-26.0,145.5
+Oklahoma,UL Monroe,2026-12-29T01:00:00Z,BetMGM,book,-26.5,144.5
+Tarleton State,West Florida,2026-12-29T01:00:00Z,DraftKings,book,-7.5,143.5
+Tarleton State,West Florida,2026-12-29T01:00:00Z,Polymarket,market,-6.5,143.5
+Tarleton State,West Florida,2026-12-29T01:00:00Z,Novig,market,-7.5,143.5
+Tarleton State,West Florida,2026-12-29T01:00:00Z,Kalshi,market,-8.5,143.5
+Tarleton State,West Florida,2026-12-29T01:00:00Z,BetOnline.ag,book,-8.0,143.0
+Tarleton State,West Florida,2026-12-29T01:00:00Z,BetRivers,book,-7.5,143.5
+Tarleton State,West Florida,2026-12-29T01:00:00Z,LowVig.ag,book,-8.0,143.0
+Tarleton State,West Florida,2026-12-29T01:00:00Z,BetMGM,book,-7.5,143.5
+Arizona,Incarnate Word,2026-12-29T02:00:00Z,DraftKings,book,-36.5,150.5
+Arizona,Incarnate Word,2026-12-29T02:00:00Z,Kalshi,market,,150.5
+Arizona,Incarnate Word,2026-12-29T02:00:00Z,Novig,market,-35.5,150.5
+Arizona,Incarnate Word,2026-12-29T02:00:00Z,BetOnline.ag,book,-36.0,151.0
+Arizona,Incarnate Word,2026-12-29T02:00:00Z,BetRivers,book,-37.5,150.5
+Arizona,Incarnate Word,2026-12-29T02:00:00Z,Polymarket,market,-36.5,150.5
+Arizona,Incarnate Word,2026-12-29T02:00:00Z,LowVig.ag,book,-36.0,151.0
+Arizona,Incarnate Word,2026-12-29T02:00:00Z,BetMGM,book,-36.5,150.5
+Washington,Cornell,2026-12-29T03:00:00Z,DraftKings,book,-14.5,159.5
+Washington,Cornell,2026-12-29T03:00:00Z,Novig,market,-14.5,159.5
+Washington,Cornell,2026-12-29T03:00:00Z,Kalshi,market,-15.5,160.5
+Washington,Cornell,2026-12-29T03:00:00Z,Polymarket,market,-14.5,159.5
+Washington,Cornell,2026-12-29T03:00:00Z,BetRivers,book,-13.5,160.5
+Washington,Cornell,2026-12-29T03:00:00Z,BetOnline.ag,book,-14.0,159.0
+Washington,Cornell,2026-12-29T03:00:00Z,LowVig.ag,book,-14.0,159.0
+Washington,Cornell,2026-12-29T03:00:00Z,BetUS,book,-13.5,159.0
+Washington,Cornell,2026-12-29T03:00:00Z,BetMGM,book,-14.5,159.5
 Clemson,Virginia,2026-12-29T17:00:00Z,DraftKings,book,10.5,140.5
 Clemson,Virginia,2026-12-29T17:00:00Z,BetRivers,book,10.5,140.5
-Clemson,Virginia,2026-12-29T17:00:00Z,Kalshi,market,10.5,140.5
+Clemson,Virginia,2026-12-29T17:00:00Z,Polymarket,market,24.5,124.5
+Clemson,Virginia,2026-12-29T17:00:00Z,Kalshi,market,10.5,139.5
 Clemson,Virginia,2026-12-29T17:00:00Z,ProphetX,market,10.5,140.5
-Clemson,Virginia,2026-12-29T17:00:00Z,Novig,market,10.5,127.5
-Florida State,Syracuse,2026-12-29T23:00:00Z,DraftKings,book,-1.5,160.5
+Clemson,Virginia,2026-12-29T17:00:00Z,Novig,market,11.5,139.5
+Florida State,Syracuse,2026-12-29T23:00:00Z,DraftKings,book,1.5,160.5
+Florida State,Syracuse,2026-12-29T23:00:00Z,Polymarket,market,1.5,158.5
 Florida State,Syracuse,2026-12-29T23:00:00Z,BetRivers,book,-1.5,160.5
-Florida State,Syracuse,2026-12-29T23:00:00Z,Kalshi,market,-1.5,159.5
-Florida State,Syracuse,2026-12-29T23:00:00Z,ProphetX,market,-1.5,160.5
-Miami,NC State,2026-12-30T01:00:00Z,DraftKings,book,-10.5,156.5
+Florida State,Syracuse,2026-12-29T23:00:00Z,Kalshi,market,1.5,158.5
+Florida State,Syracuse,2026-12-29T23:00:00Z,ProphetX,market,1.5,160.5
+Florida State,Syracuse,2026-12-29T23:00:00Z,Novig,market,1.5,158.5
+Miami,NC State,2026-12-30T01:00:00Z,DraftKings,book,-10.5,155.5
+Miami,NC State,2026-12-30T01:00:00Z,Polymarket,market,-10.5,156.5
 Miami,NC State,2026-12-30T01:00:00Z,BetRivers,book,-10.5,156.5
 Miami,NC State,2026-12-30T01:00:00Z,ProphetX,market,-10.5,156.5
+Miami,NC State,2026-12-30T01:00:00Z,Novig,market,-10.5,155.5
 UCLA,San Diego State,2026-12-30T03:00:00Z,DraftKings,book,-9.5,148.5
+UCLA,San Diego State,2026-12-30T03:00:00Z,Polymarket,market,-9.5,148.5
 UCLA,San Diego State,2026-12-30T03:00:00Z,BetRivers,book,-9.5,148.5
 UCLA,San Diego State,2026-12-30T03:00:00Z,Kalshi,market,-9.5,148.5
 UCLA,San Diego State,2026-12-30T03:00:00Z,ProphetX,market,-9.5,148.5
+UCLA,San Diego State,2026-12-30T03:00:00Z,Novig,market,-9.5,147.5
