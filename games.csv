@@ -2241,91 +2241,90 @@ id,start,home,away,neutral,status,home_points,away_points
 373275,2026-12-28T22:00:00.000Z,Old Dominion,Charleston Southern,False,scheduled,0,0
 373274,2026-12-29T00:00:00.000Z,Kentucky,Gardner-Webb,False,scheduled,0,0
 376180,2026-12-29T00:00:00.000Z,Ole Miss,Jackson State,False,scheduled,0,0
-376188,2026-12-29T00:30:00.000Z,Central Arkansas,Stetson,False,scheduled,0,0
-373280,2026-12-29T00:30:00.000Z,Mississippi State,Campbell,False,scheduled,0,0
 376179,2026-12-29T00:30:00.000Z,Texas Tech,Mississippi Valley State,False,scheduled,0,0
+373280,2026-12-29T00:30:00.000Z,Mississippi State,Campbell,False,scheduled,0,0
+376188,2026-12-29T00:30:00.000Z,Central Arkansas,Stetson,False,scheduled,0,0
+373279,2026-12-29T01:00:00.000Z,Oklahoma,UL Monroe,False,scheduled,0,0
 376176,2026-12-29T01:00:00.000Z,Tarleton State,West Florida,False,scheduled,0,0
 376178,2026-12-29T01:00:00.000Z,LSU,Washington State,False,scheduled,0,0
-373279,2026-12-29T01:00:00.000Z,Oklahoma,UL Monroe,False,scheduled,0,0
 373278,2026-12-29T02:00:00.000Z,Arizona,Incarnate Word,False,scheduled,0,0
 376186,2026-12-29T03:00:00.000Z,Washington,Cornell,False,scheduled,0,0
 376222,2026-12-29T17:00:00.000Z,Clemson,Virginia,False,scheduled,0,0
 376216,2026-12-29T19:00:00.000Z,Bryant,Harvard,False,scheduled,0,0
-376195,2026-12-29T19:00:00.000Z,Houston,Texas A&M-Corpus Christi,False,scheduled,0,0
 376217,2026-12-29T19:00:00.000Z,Dartmouth,Stonehill,False,scheduled,0,0
 376221,2026-12-29T19:00:00.000Z,Oklahoma State,Houston Christian,False,scheduled,0,0
+376195,2026-12-29T19:00:00.000Z,Houston,Texas A&M-Corpus Christi,False,scheduled,0,0
 376207,2026-12-29T22:00:00.000Z,Cincinnati,Bethune-Cookman,False,scheduled,0,0
-373300,2026-12-29T23:00:00.000Z,Brown,Maine,False,scheduled,0,0
 376192,2026-12-29T23:00:00.000Z,Rutgers,Delaware State,False,scheduled,0,0
-376206,2026-12-29T23:00:00.000Z,South Carolina,South Carolina State,False,scheduled,0,0
 376224,2026-12-29T23:00:00.000Z,Florida State,Syracuse,False,scheduled,0,0
 376231,2026-12-29T23:00:00.000Z,UMBC,Coppin State,False,scheduled,0,0
 373298,2026-12-29T23:00:00.000Z,Florida,Long Island University,False,scheduled,0,0
+376206,2026-12-29T23:00:00.000Z,South Carolina,South Carolina State,False,scheduled,0,0
+373300,2026-12-29T23:00:00.000Z,Brown,Maine,False,scheduled,0,0
 376199,2026-12-29T23:30:00.000Z,UAlbany,Columbia,False,scheduled,0,0
 373282,2026-12-29T23:30:00.000Z,Maryland,Radford,False,scheduled,0,0
-373294,2026-12-30T00:00:00.000Z,Baylor,Mississippi Valley State,False,scheduled,0,0
 373297,2026-12-30T00:00:00.000Z,Georgia,North Florida,False,scheduled,0,0
-376233,2026-12-30T00:00:00.000Z,Fairfield,Siena,False,scheduled,0,0
-376201,2026-12-30T00:00:00.000Z,Belmont,Northern Iowa,False,scheduled,0,0
-376232,2026-12-30T00:00:00.000Z,Rider,Quinnipiac,False,scheduled,0,0
 373283,2026-12-30T00:00:00.000Z,Illinois,Seattle U,False,scheduled,0,0
-376208,2026-12-30T00:00:00.000Z,Merrimack,Iona,False,scheduled,0,0
-373288,2026-12-30T00:00:00.000Z,Massachusetts,Akron,False,scheduled,0,0
 376204,2026-12-30T00:00:00.000Z,Indiana State,Drake,False,scheduled,0,0
-378305,2026-12-30T00:00:00.000Z,Villanova,Fairleigh Dickinson,False,scheduled,0,0
-373296,2026-12-30T00:00:00.000Z,Tennessee,Norfolk State,False,scheduled,0,0
+373294,2026-12-30T00:00:00.000Z,Baylor,Mississippi Valley State,False,scheduled,0,0
+373288,2026-12-30T00:00:00.000Z,Massachusetts,Akron,False,scheduled,0,0
 376234,2026-12-30T00:00:00.000Z,Mount St. Mary's,Marist,False,scheduled,0,0
+373296,2026-12-30T00:00:00.000Z,Tennessee,Norfolk State,False,scheduled,0,0
+376208,2026-12-30T00:00:00.000Z,Merrimack,Iona,False,scheduled,0,0
+376201,2026-12-30T00:00:00.000Z,Belmont,Northern Iowa,False,scheduled,0,0
+376233,2026-12-30T00:00:00.000Z,Fairfield,Siena,False,scheduled,0,0
+376232,2026-12-30T00:00:00.000Z,Rider,Quinnipiac,False,scheduled,0,0
+378305,2026-12-30T00:00:00.000Z,Villanova,Fairleigh Dickinson,False,scheduled,0,0
 376237,2026-12-30T00:30:00.000Z,Stephen F. Austin,Northwestern State,False,scheduled,0,0
-376203,2026-12-30T01:00:00.000Z,Evansville,Illinois State,False,scheduled,0,0
-373293,2026-12-30T01:00:00.000Z,Colorado,Denver,False,scheduled,0,0
-373281,2026-12-30T01:00:00.000Z,Minnesota,UTSA,False,scheduled,0,0
+376220,2026-12-30T01:00:00.000Z,TCU,Oral Roberts,False,scheduled,0,0
 376219,2026-12-30T01:00:00.000Z,Northwestern,Chicago State,False,scheduled,0,0
 376205,2026-12-30T01:00:00.000Z,Vanderbilt,Alcorn State,False,scheduled,0,0
+373292,2026-12-30T01:00:00.000Z,Iowa State,New Hampshire,False,scheduled,0,0
 376209,2026-12-30T01:00:00.000Z,Michigan State,Pennsylvania,False,scheduled,0,0
-373295,2026-12-30T01:00:00.000Z,Texas,East Texas A&M,False,scheduled,0,0
-373277,2026-12-30T01:00:00.000Z,Kansas State,Omaha,False,scheduled,0,0
-373291,2026-12-30T01:00:00.000Z,Kansas,New Orleans,False,scheduled,0,0
-376220,2026-12-30T01:00:00.000Z,TCU,Oral Roberts,False,scheduled,0,0
-376202,2026-12-30T01:00:00.000Z,Murray State,UIC,False,scheduled,0,0
 376194,2026-12-30T01:00:00.000Z,Arkansas,UT Rio Grande Valley,False,scheduled,0,0
+376202,2026-12-30T01:00:00.000Z,Murray State,UIC,False,scheduled,0,0
+373293,2026-12-30T01:00:00.000Z,Colorado,Denver,False,scheduled,0,0
+373281,2026-12-30T01:00:00.000Z,Minnesota,UTSA,False,scheduled,0,0
+373277,2026-12-30T01:00:00.000Z,Kansas State,Omaha,False,scheduled,0,0
+376203,2026-12-30T01:00:00.000Z,Evansville,Illinois State,False,scheduled,0,0
+373291,2026-12-30T01:00:00.000Z,Kansas,New Orleans,False,scheduled,0,0
+373295,2026-12-30T01:00:00.000Z,Texas,East Texas A&M,False,scheduled,0,0
 376223,2026-12-30T01:00:00.000Z,Miami,NC State,False,scheduled,0,0
 376213,2026-12-30T01:00:00.000Z,Texas A&M,Prairie View A&M,False,scheduled,0,0
-373292,2026-12-30T01:00:00.000Z,Iowa State,New Hampshire,False,scheduled,0,0
 376214,2026-12-30T01:30:00.000Z,Auburn,Morgan State,False,scheduled,0,0
 376215,2026-12-30T01:30:00.000Z,Iowa,South Dakota,False,scheduled,0,0
-378306,2026-12-30T02:00:00.000Z,UC Irvine,Fresno State,False,scheduled,0,0
 376226,2026-12-30T02:00:00.000Z,Utah State,Pacific,False,scheduled,0,0
-376211,2026-12-30T02:00:00.000Z,Arizona State,Southern Illinois,False,scheduled,0,0
+378306,2026-12-30T02:00:00.000Z,UC Irvine,Fresno State,False,scheduled,0,0
 376200,2026-12-30T02:00:00.000Z,Bradley,Valparaiso,False,scheduled,0,0
+376211,2026-12-30T02:00:00.000Z,Arizona State,Southern Illinois,False,scheduled,0,0
 376197,2026-12-30T02:00:00.000Z,Boise State,Lamar,False,scheduled,0,0
-373285,2026-12-30T03:00:00.000Z,Nevada,South Dakota State,False,scheduled,0,0
-373286,2026-12-30T03:00:00.000Z,Utah,Air Force,False,scheduled,0,0
-373299,2026-12-30T03:00:00.000Z,Alabama,Samford,False,scheduled,0,0
-376238,2026-12-30T03:00:00.000Z,Loyola Marymount,Pepperdine,False,scheduled,0,0
 376191,2026-12-30T03:00:00.000Z,UCLA,San Diego State,False,scheduled,0,0
 376210,2026-12-30T03:00:00.000Z,San Francisco,Yale,False,scheduled,0,0
+373285,2026-12-30T03:00:00.000Z,Nevada,South Dakota State,False,scheduled,0,0
+373299,2026-12-30T03:00:00.000Z,Alabama,Samford,False,scheduled,0,0
+373286,2026-12-30T03:00:00.000Z,Utah,Air Force,False,scheduled,0,0
 376227,2026-12-30T03:00:00.000Z,Saint Mary's,Princeton,False,scheduled,0,0
+376238,2026-12-30T03:00:00.000Z,Loyola Marymount,Pepperdine,False,scheduled,0,0
 376240,2026-12-30T17:00:00.000Z,Michigan,Toledo,False,scheduled,0,0
 373304,2026-12-30T18:00:00.000Z,Western Carolina,Chattanooga,False,scheduled,0,0
+376239,2026-12-30T19:00:00.000Z,Nebraska,New Haven,False,scheduled,0,0
 376259,2026-12-30T19:00:00.000Z,Notre Dame,Stanford,False,scheduled,0,0
 376245,2026-12-30T19:00:00.000Z,Holy Cross,Army,False,scheduled,0,0
 376246,2026-12-30T19:00:00.000Z,Loyola Maryland,Boston University,False,scheduled,0,0
 378309,2026-12-30T19:00:00.000Z,Rice,Temple,False,scheduled,0,0
-376239,2026-12-30T19:00:00.000Z,Nebraska,New Haven,False,scheduled,0,0
-376244,2026-12-30T21:00:00.000Z,Ohio State,Oregon,False,scheduled,0,0
-376247,2026-12-30T21:00:00.000Z,Navy,Lafayette,False,scheduled,0,0
-376260,2026-12-30T21:00:00.000Z,North Carolina,California,False,scheduled,0,0
 376252,2026-12-30T21:00:00.000Z,DePaul,Seton Hall,False,scheduled,0,0
+376260,2026-12-30T21:00:00.000Z,North Carolina,California,False,scheduled,0,0
+376247,2026-12-30T21:00:00.000Z,Navy,Lafayette,False,scheduled,0,0
+376244,2026-12-30T21:00:00.000Z,Ohio State,Oregon,False,scheduled,0,0
 376241,2026-12-30T21:30:00.000Z,Lehigh,American University,False,scheduled,0,0
-376256,2026-12-30T23:00:00.000Z,Youngstown State,Northern Illinois,False,scheduled,0,0
 373303,2026-12-30T23:00:00.000Z,Wofford,Tennessee Tech,False,scheduled,0,0
-373306,2026-12-30T23:00:00.000Z,Mercer,East Tennessee State,False,scheduled,0,0
-376243,2026-12-30T23:00:00.000Z,Purdue,USC,False,scheduled,0,0
 376251,2026-12-30T23:00:00.000Z,Providence,St. John's,False,scheduled,0,0
 373305,2026-12-30T23:00:00.000Z,VMI,Furman,False,scheduled,0,0
-376264,2026-12-31T00:00:00.000Z,Cleveland State,Wright State,False,scheduled,0,0
-376265,2026-12-31T00:00:00.000Z,Detroit Mercy,Milwaukee,False,scheduled,0,0
+376256,2026-12-30T23:00:00.000Z,Youngstown State,Northern Illinois,False,scheduled,0,0
+373306,2026-12-30T23:00:00.000Z,Mercer,East Tennessee State,False,scheduled,0,0
+376243,2026-12-30T23:00:00.000Z,Purdue,USC,False,scheduled,0,0
 376266,2026-12-31T00:00:00.000Z,Oakland,Green Bay,False,scheduled,0,0
+376254,2026-12-31T00:00:00.000Z,Purdue Fort Wayne,Robert Morris,False,scheduled,0,0
 373307,2026-12-31T00:00:00.000Z,UNC Greensboro,The Citadel,False,scheduled,0,0
 376255,2026-12-31T00:00:00.000Z,Northern Kentucky,IU Indianapolis,False,scheduled,0,0
 376250,2026-12-31T00:00:00.000Z,Bucknell,Colgate,False,scheduled,0,0
@@ -2334,109 +2333,102 @@ id,start,home,away,neutral,status,home_points,away_points
 378315,2026-12-31T00:00:00.000Z,Saint Joseph's,Rhode Island,False,scheduled,0,0
 378314,2026-12-31T00:00:00.000Z,George Mason,Richmond,False,scheduled,0,0
 378313,2026-12-31T00:00:00.000Z,Fordham,Saint Louis,False,scheduled,0,0
-376254,2026-12-31T00:00:00.000Z,Purdue Fort Wayne,Robert Morris,False,scheduled,0,0
+376264,2026-12-31T00:00:00.000Z,Cleveland State,Wright State,False,scheduled,0,0
+376265,2026-12-31T00:00:00.000Z,Detroit Mercy,Milwaukee,False,scheduled,0,0
 376258,2026-12-31T00:30:00.000Z,Georgia Tech,Duke,False,scheduled,0,0
 378311,2026-12-31T00:30:00.000Z,UAB,Tulane,False,scheduled,0,0
-378312,2026-12-31T01:00:00.000Z,St. Bonaventure,VCU,False,scheduled,0,0
-376253,2026-12-31T01:00:00.000Z,Georgetown,Xavier,False,scheduled,0,0
 376242,2026-12-31T01:00:00.000Z,Little Rock,Stetson,False,scheduled,0,0
+376253,2026-12-31T01:00:00.000Z,Georgetown,Xavier,False,scheduled,0,0
 376249,2026-12-31T01:00:00.000Z,Wisconsin,Colorado State,False,scheduled,0,0
 376257,2026-12-31T01:00:00.000Z,Virginia Tech,Louisville,False,scheduled,0,0
 378317,2026-12-31T01:00:00.000Z,Loyola Chicago,George Washington,False,scheduled,0,0
+378312,2026-12-31T01:00:00.000Z,St. Bonaventure,VCU,False,scheduled,0,0
 378308,2026-12-31T01:00:00.000Z,Tulsa,South Florida,False,scheduled,0,0
-373308,2026-12-31T02:00:00.000Z,UT Martin,Morehead State,False,scheduled,0,0
 373309,2026-12-31T02:00:00.000Z,SIU Edwardsville,Lindenwood,False,scheduled,0,0
+373308,2026-12-31T02:00:00.000Z,UT Martin,Morehead State,False,scheduled,0,0
 378310,2026-12-31T02:30:00.000Z,Memphis,East Carolina,False,scheduled,0,0
-373318,2026-12-31T18:00:00.000Z,Georgia State,Southern Miss,False,scheduled,0,0
 373330,2026-12-31T18:00:00.000Z,Stony Brook,Monmouth,False,scheduled,0,0
 373321,2026-12-31T18:00:00.000Z,App State,Troy,False,scheduled,0,0
-376274,2026-12-31T19:00:00.000Z,Queens University,Austin Peay,False,scheduled,0,0
-373317,2026-12-31T19:00:00.000Z,James Madison,Arkansas State,False,scheduled,0,0
+373318,2026-12-31T18:00:00.000Z,Georgia State,Southern Miss,False,scheduled,0,0
 373315,2026-12-31T19:00:00.000Z,Old Dominion,UL Monroe,False,scheduled,0,0
-376269,2026-12-31T19:00:00.000Z,Bellarmine,North Alabama,False,scheduled,0,0
-373327,2026-12-31T19:00:00.000Z,UNC Wilmington,Campbell,False,scheduled,0,0
-373328,2026-12-31T19:00:00.000Z,Elon,North Carolina A&T,False,scheduled,0,0
 373329,2026-12-31T19:00:00.000Z,William & Mary,Drexel,False,scheduled,0,0
+373328,2026-12-31T19:00:00.000Z,Elon,North Carolina A&T,False,scheduled,0,0
+373317,2026-12-31T19:00:00.000Z,James Madison,Arkansas State,False,scheduled,0,0
+373327,2026-12-31T19:00:00.000Z,UNC Wilmington,Campbell,False,scheduled,0,0
+376274,2026-12-31T19:00:00.000Z,Queens University,Austin Peay,False,scheduled,0,0
+376269,2026-12-31T19:00:00.000Z,Bellarmine,North Alabama,False,scheduled,0,0
 376278,2026-12-31T19:00:00.000Z,Central Arkansas,Florida Gulf Coast,False,scheduled,0,0
-373319,2026-12-31T20:00:00.000Z,Georgia Southern,Louisiana,False,scheduled,0,0
-376279,2026-12-31T20:00:00.000Z,Lipscomb,West Georgia,False,scheduled,0,0
 376270,2026-12-31T20:00:00.000Z,UT Arlington,Jacksonville,False,scheduled,0,0
 373320,2026-12-31T20:00:00.000Z,Coastal Carolina,Louisiana Tech,False,scheduled,0,0
+373319,2026-12-31T20:00:00.000Z,Georgia Southern,Louisiana,False,scheduled,0,0
+376279,2026-12-31T20:00:00.000Z,Lipscomb,West Georgia,False,scheduled,0,0
 373323,2026-12-31T20:30:00.000Z,Sam Houston,Missouri State,False,scheduled,0,0
-376280,2026-12-31T21:00:00.000Z,Utah Valley,Cal State Bakersfield,False,scheduled,0,0
-376284,2026-12-31T21:00:00.000Z,Sacramento State,Cal State Northridge,False,scheduled,0,0
 376281,2026-12-31T21:00:00.000Z,West Florida,Eastern Kentucky,False,scheduled,0,0
 376273,2026-12-31T21:00:00.000Z,Abilene Christian,North Florida,False,scheduled,0,0
+376284,2026-12-31T21:00:00.000Z,Sacramento State,Cal State Northridge,False,scheduled,0,0
 373311,2026-12-31T21:00:00.000Z,Montana State,Portland State,False,scheduled,0,0
-373310,2026-12-31T21:00:00.000Z,Weber State,Northern Arizona,False,scheduled,0,0
-373316,2026-12-31T21:00:00.000Z,Marshall,South Alabama,False,scheduled,0,0
-373326,2026-12-31T21:00:00.000Z,New Mexico State,Florida International,False,scheduled,0,0
 373331,2026-12-31T21:00:00.000Z,Charleston,Northeastern,False,scheduled,0,0
+373326,2026-12-31T21:00:00.000Z,New Mexico State,Florida International,False,scheduled,0,0
+373316,2026-12-31T21:00:00.000Z,Marshall,South Alabama,False,scheduled,0,0
+373310,2026-12-31T21:00:00.000Z,Weber State,Northern Arizona,False,scheduled,0,0
+376280,2026-12-31T21:00:00.000Z,Utah Valley,Cal State Bakersfield,False,scheduled,0,0
 373322,2026-12-31T21:30:00.000Z,Eastern Illinois,Southeast Missouri State,False,scheduled,0,0
-376272,2026-12-31T22:00:00.000Z,Creighton,Marquette,False,scheduled,0,0
-376275,2026-12-31T22:00:00.000Z,Cal State Fullerton,UC San Diego,False,scheduled,0,0
-376276,2026-12-31T22:00:00.000Z,UC Riverside,Cal Poly,False,scheduled,0,0
 373325,2026-12-31T22:00:00.000Z,Jacksonville State,Middle Tennessee,False,scheduled,0,0
 373314,2026-12-31T22:00:00.000Z,Eastern Washington,Southern Utah,False,scheduled,0,0
-373312,2026-12-31T23:00:00.000Z,Montana,Northern Colorado,False,scheduled,0,0
-376283,2026-12-31T23:00:00.000Z,Long Beach State,UC Irvine,False,scheduled,0,0
+376272,2026-12-31T22:00:00.000Z,Creighton,Marquette,False,scheduled,0,0
+376276,2026-12-31T22:00:00.000Z,UC Riverside,Cal Poly,False,scheduled,0,0
+376275,2026-12-31T22:00:00.000Z,Cal State Fullerton,UC San Diego,False,scheduled,0,0
 378325,2026-12-31T23:00:00.000Z,Florida Atlantic,Charlotte,False,scheduled,0,0
+376283,2026-12-31T23:00:00.000Z,Long Beach State,UC Irvine,False,scheduled,0,0
 373324,2026-12-31T23:00:00.000Z,Kennesaw State,Western Kentucky,False,scheduled,0,0
+373312,2026-12-31T23:00:00.000Z,Montana,Northern Colorado,False,scheduled,0,0
 376271,2027-01-01T00:00:00.000Z,Butler,UConn,False,scheduled,0,0
 378324,2027-01-01T01:00:00.000Z,Wichita State,North Texas,False,scheduled,0,0
 376268,2027-01-01T01:00:00.000Z,Gonzaga,Cornell,False,scheduled,0,0
 373332,2027-01-01T01:30:00.000Z,Southern Indiana,Tennessee State,False,scheduled,0,0
 376282,2027-01-01T02:00:00.000Z,California Baptist,UC Santa Barbara,False,scheduled,0,0
 373313,2027-01-01T02:00:00.000Z,Idaho,Utah Tech,False,scheduled,0,0
-376292,2027-01-01T19:00:00.000Z,Manhattan,Merrimack,False,scheduled,0,0
-376293,2027-01-01T19:00:00.000Z,Winthrop,Gardner-Webb,False,scheduled,0,0
-376285,2027-01-01T19:00:00.000Z,South Carolina Upstate,UNC Asheville,False,scheduled,0,0
 376291,2027-01-01T19:00:00.000Z,Sacred Heart,Niagara,False,scheduled,0,0
-376290,2027-01-01T19:00:00.000Z,Quinnipiac,Saint Peter's,False,scheduled,0,0
+376292,2027-01-01T19:00:00.000Z,Manhattan,Merrimack,False,scheduled,0,0
 376294,2027-01-01T19:00:00.000Z,Marist,Canisius,False,scheduled,0,0
+376285,2027-01-01T19:00:00.000Z,South Carolina Upstate,UNC Asheville,False,scheduled,0,0
+376293,2027-01-01T19:00:00.000Z,Winthrop,Gardner-Webb,False,scheduled,0,0
+376290,2027-01-01T19:00:00.000Z,Quinnipiac,Saint Peter's,False,scheduled,0,0
 376295,2027-01-01T20:00:00.000Z,Siena,Iona,False,scheduled,0,0
-376286,2027-01-01T21:00:00.000Z,Radford,Presbyterian,False,scheduled,0,0
 376289,2027-01-01T21:00:00.000Z,Murray State,Drake,False,scheduled,0,0
-376288,2027-01-01T22:00:00.000Z,Belmont,UIC,False,scheduled,0,0
+376286,2027-01-01T21:00:00.000Z,Radford,Presbyterian,False,scheduled,0,0
 376287,2027-01-01T22:00:00.000Z,Longwood,Charleston Southern,False,scheduled,0,0
+376288,2027-01-01T22:00:00.000Z,Belmont,UIC,False,scheduled,0,0
 376296,2027-01-02T00:00:00.000Z,Rider,Fairfield,False,scheduled,0,0
 376299,2027-01-02T05:00:00.000Z,Morgan State,Maryland Eastern Shore,False,scheduled,0,0
-376322,2027-01-02T17:00:00.000Z,Iowa,Ohio State,False,scheduled,0,0
+373381,2027-01-02T17:00:00.000Z,Oklahoma,Kentucky,False,scheduled,0,0
 373373,2027-01-02T17:00:00.000Z,Campbell,Towson,False,scheduled,0,0
 376339,2027-01-02T17:00:00.000Z,Syracuse,Georgia Tech,False,scheduled,0,0
-376311,2027-01-02T17:00:00.000Z,Iowa State,Arizona,False,scheduled,0,0
-373381,2027-01-02T17:00:00.000Z,Oklahoma,Kentucky,False,scheduled,0,0
-373339,2027-01-02T17:00:00.000Z,UMass Lowell,New Hampshire,False,scheduled,0,0
-376333,2027-01-02T17:00:00.000Z,Xavier,Seton Hall,False,scheduled,0,0
-376317,2027-01-02T17:00:00.000Z,Purdue,Rutgers,False,scheduled,0,0
-376308,2027-01-02T17:00:00.000Z,Baylor,Kansas State,False,scheduled,0,0
 376306,2027-01-02T17:00:00.000Z,Cincinnati,Texas Tech,False,scheduled,0,0
+376308,2027-01-02T17:00:00.000Z,Baylor,Kansas State,False,scheduled,0,0
+376317,2027-01-02T17:00:00.000Z,Purdue,Rutgers,False,scheduled,0,0
+376322,2027-01-02T17:00:00.000Z,Iowa,Ohio State,False,scheduled,0,0
+376333,2027-01-02T17:00:00.000Z,Xavier,Seton Hall,False,scheduled,0,0
+373339,2027-01-02T17:00:00.000Z,UMass Lowell,New Hampshire,False,scheduled,0,0
+376311,2027-01-02T17:00:00.000Z,Iowa State,Arizona,False,scheduled,0,0
 378339,2027-01-02T17:30:00.000Z,VCU,Duquesne,False,scheduled,0,0
 373338,2027-01-02T18:00:00.000Z,UMBC,NJIT,False,scheduled,0,0
+373379,2027-01-02T18:00:00.000Z,Ole Miss,Georgia,False,scheduled,0,0
 373348,2027-01-02T18:00:00.000Z,App State,South Alabama,False,scheduled,0,0
-376332,2027-01-02T18:00:00.000Z,Lafayette,Colgate,False,scheduled,0,0
 373347,2027-01-02T18:00:00.000Z,Coastal Carolina,UL Monroe,False,scheduled,0,0
+376335,2027-01-02T18:00:00.000Z,New Haven,Mercyhurst,False,scheduled,0,0
+373353,2027-01-02T18:00:00.000Z,The Citadel,Chattanooga,False,scheduled,0,0
 373345,2027-01-02T18:00:00.000Z,Georgia State,Louisiana,False,scheduled,0,0
 376346,2027-01-02T18:00:00.000Z,West Florida,Austin Peay,False,scheduled,0,0
-373379,2027-01-02T18:00:00.000Z,Ole Miss,Georgia,False,scheduled,0,0
-373353,2027-01-02T18:00:00.000Z,The Citadel,Chattanooga,False,scheduled,0,0
 376340,2027-01-02T18:00:00.000Z,NC State,Clemson,False,scheduled,0,0
-376335,2027-01-02T18:00:00.000Z,New Haven,Mercyhurst,False,scheduled,0,0
 373349,2027-01-02T18:00:00.000Z,Western Carolina,VMI,False,scheduled,0,0
+376332,2027-01-02T18:00:00.000Z,Lafayette,Colgate,False,scheduled,0,0
 376304,2027-01-02T18:30:00.000Z,Kansas,West Virginia,False,scheduled,0,0
 373340,2027-01-02T19:00:00.000Z,Binghamton,Vermont,False,scheduled,0,0
-373342,2027-01-02T19:00:00.000Z,Old Dominion,Louisiana Tech,False,scheduled,0,0
-373367,2027-01-02T19:00:00.000Z,Kennesaw State,Middle Tennessee,False,scheduled,0,0
-378332,2027-01-02T19:00:00.000Z,Temple,UTSA,False,scheduled,0,0
 373375,2027-01-02T19:00:00.000Z,Hofstra,Stony Brook,False,scheduled,0,0
-373365,2027-01-02T19:00:00.000Z,Massachusetts,Ball State,False,scheduled,0,0
-373361,2027-01-02T19:00:00.000Z,Bowling Green,Ohio,False,scheduled,0,0
-373364,2027-01-02T19:00:00.000Z,Kent State,Buffalo,False,scheduled,0,0
-376356,2027-01-02T19:00:00.000Z,Stetson,UT Arlington,False,scheduled,0,0
-376357,2027-01-02T19:00:00.000Z,Queens University,Eastern Kentucky,False,scheduled,0,0
-376303,2027-01-02T19:00:00.000Z,Lehigh,Boston University,False,scheduled,0,0
-376318,2027-01-02T19:00:00.000Z,Penn State,Oregon,False,scheduled,0,0
-373374,2027-01-02T19:00:00.000Z,Hampton,Drexel,False,scheduled,0,0
+373378,2027-01-02T19:00:00.000Z,Tennessee,Vanderbilt,False,scheduled,0,0
+376324,2027-01-02T19:00:00.000Z,Indiana,USC,False,scheduled,0,0
+376341,2027-01-02T19:00:00.000Z,Pittsburgh,Miami,False,scheduled,0,0
 376364,2027-01-02T19:00:00.000Z,Norfolk State,North Carolina Central,False,scheduled,0,0
 376314,2027-01-02T19:00:00.000Z,Northern Iowa,Evansville,False,scheduled,0,0
 376320,2027-01-02T19:00:00.000Z,Michigan,Washington,False,scheduled,0,0
@@ -2449,144 +2441,155 @@ id,start,home,away,neutral,status,home_points,away_points
 373350,2027-01-02T19:00:00.000Z,UNC Greensboro,Wofford,False,scheduled,0,0
 373362,2027-01-02T19:00:00.000Z,Akron,Western Michigan,False,scheduled,0,0
 373363,2027-01-02T19:00:00.000Z,Miami (OH),Eastern Michigan,False,scheduled,0,0
-376334,2027-01-02T19:00:00.000Z,DePaul,Providence,False,scheduled,0,0
+378332,2027-01-02T19:00:00.000Z,Temple,UTSA,False,scheduled,0,0
+376357,2027-01-02T19:00:00.000Z,Queens University,Eastern Kentucky,False,scheduled,0,0
+376356,2027-01-02T19:00:00.000Z,Stetson,UT Arlington,False,scheduled,0,0
+373364,2027-01-02T19:00:00.000Z,Kent State,Buffalo,False,scheduled,0,0
+373361,2027-01-02T19:00:00.000Z,Bowling Green,Ohio,False,scheduled,0,0
+373365,2027-01-02T19:00:00.000Z,Massachusetts,Ball State,False,scheduled,0,0
 373344,2027-01-02T19:00:00.000Z,James Madison,Troy,False,scheduled,0,0
+373342,2027-01-02T19:00:00.000Z,Old Dominion,Louisiana Tech,False,scheduled,0,0
+376334,2027-01-02T19:00:00.000Z,DePaul,Providence,False,scheduled,0,0
+376318,2027-01-02T19:00:00.000Z,Penn State,Oregon,False,scheduled,0,0
+376303,2027-01-02T19:00:00.000Z,Lehigh,Boston University,False,scheduled,0,0
+373367,2027-01-02T19:00:00.000Z,Kennesaw State,Middle Tennessee,False,scheduled,0,0
 373371,2027-01-02T19:00:00.000Z,William & Mary,Elon,False,scheduled,0,0
-373378,2027-01-02T19:00:00.000Z,Tennessee,Vanderbilt,False,scheduled,0,0
-376324,2027-01-02T19:00:00.000Z,Indiana,USC,False,scheduled,0,0
-376341,2027-01-02T19:00:00.000Z,Pittsburgh,Miami,False,scheduled,0,0
+373374,2027-01-02T19:00:00.000Z,Hampton,Drexel,False,scheduled,0,0
 376344,2027-01-02T19:15:00.000Z,Duke,California,False,scheduled,0,0
 378340,2027-01-02T19:30:00.000Z,Davidson,Dayton,False,scheduled,0,0
-376312,2027-01-02T20:00:00.000Z,Valparaiso,Southern Illinois,False,scheduled,0,0
 376361,2027-01-02T20:00:00.000Z,Alabama State,Mississippi Valley State,False,scheduled,0,0
-373346,2027-01-02T20:00:00.000Z,Georgia Southern,Southern Miss,False,scheduled,0,0
 373360,2027-01-02T20:00:00.000Z,Central Michigan,Toledo,False,scheduled,0,0
-373383,2027-01-02T20:30:00.000Z,LSU,South Carolina,False,scheduled,0,0
+376312,2027-01-02T20:00:00.000Z,Valparaiso,Southern Illinois,False,scheduled,0,0
+373346,2027-01-02T20:00:00.000Z,Georgia Southern,Southern Miss,False,scheduled,0,0
 373369,2027-01-02T20:30:00.000Z,Sam Houston,Florida International,False,scheduled,0,0
-376338,2027-01-02T20:30:00.000Z,Wake Forest,Virginia Tech,False,scheduled,0,0
 376300,2027-01-02T20:30:00.000Z,Florida A&M,Bethune-Cookman,False,scheduled,0,0
+376338,2027-01-02T20:30:00.000Z,Wake Forest,Virginia Tech,False,scheduled,0,0
+373383,2027-01-02T20:30:00.000Z,LSU,South Carolina,False,scheduled,0,0
 376319,2027-01-02T20:45:00.000Z,Nebraska,Michigan State,False,scheduled,0,0
-378335,2027-01-02T21:00:00.000Z,George Washington,Saint Joseph's,False,scheduled,0,0
+373341,2027-01-02T21:00:00.000Z,Bryant,Maine,False,scheduled,0,0
 373343,2027-01-02T21:00:00.000Z,Marshall,Arkansas State,False,scheduled,0,0
-373334,2027-01-02T21:00:00.000Z,Montana,Portland State,False,scheduled,0,0
 376354,2027-01-02T21:00:00.000Z,UC Riverside,UC Santa Barbara,False,scheduled,0,0
 376337,2027-01-02T21:00:00.000Z,Boston College,North Carolina,False,scheduled,0,0
 376327,2027-01-02T21:00:00.000Z,Alcorn State,Jackson State,False,scheduled,0,0
-376363,2027-01-02T21:00:00.000Z,Alabama A&M,Arkansas-Pine Bluff,False,scheduled,0,0
-376305,2027-01-02T21:00:00.000Z,UCF,Utah,False,scheduled,0,0
+373334,2027-01-02T21:00:00.000Z,Montana,Portland State,False,scheduled,0,0
+378338,2027-01-02T21:00:00.000Z,La Salle,Fordham,False,scheduled,0,0
+378335,2027-01-02T21:00:00.000Z,George Washington,Saint Joseph's,False,scheduled,0,0
+378334,2027-01-02T21:00:00.000Z,Saint Louis,St. Bonaventure,False,scheduled,0,0
+378333,2027-01-02T21:00:00.000Z,UAB,East Carolina,False,scheduled,0,0
 376370,2027-01-02T21:00:00.000Z,Utah Valley,Cal State Northridge,False,scheduled,0,0
-373341,2027-01-02T21:00:00.000Z,Bryant,Maine,False,scheduled,0,0
+376305,2027-01-02T21:00:00.000Z,UCF,Utah,False,scheduled,0,0
+376363,2027-01-02T21:00:00.000Z,Alabama A&M,Arkansas-Pine Bluff,False,scheduled,0,0
 373351,2027-01-02T21:00:00.000Z,Furman,Tennessee Tech,False,scheduled,0,0
 373366,2027-01-02T21:00:00.000Z,New Mexico State,Missouri State,False,scheduled,0,0
 373372,2027-01-02T21:00:00.000Z,Charleston,North Carolina A&T,False,scheduled,0,0
 373384,2027-01-02T21:00:00.000Z,Arkansas,Missouri,False,scheduled,0,0
-378333,2027-01-02T21:00:00.000Z,UAB,East Carolina,False,scheduled,0,0
-378334,2027-01-02T21:00:00.000Z,Saint Louis,St. Bonaventure,False,scheduled,0,0
-378338,2027-01-02T21:00:00.000Z,La Salle,Fordham,False,scheduled,0,0
-373385,2027-01-02T21:30:00.000Z,Lindenwood,UT Martin,False,scheduled,0,0
-376298,2027-01-02T21:30:00.000Z,Howard,South Carolina State,False,scheduled,0,0
 378337,2027-01-02T21:30:00.000Z,Rhode Island,George Mason,False,scheduled,0,0
+373385,2027-01-02T21:30:00.000Z,Lindenwood,UT Martin,False,scheduled,0,0
 376301,2027-01-02T21:30:00.000Z,Northwestern State,New Orleans,False,scheduled,0,0
-376365,2027-01-02T21:30:00.000Z,Houston Christian,Incarnate Word,False,scheduled,0,0
-373355,2027-01-02T21:30:00.000Z,Western Illinois,SIU Edwardsville,False,scheduled,0,0
-373354,2027-01-02T21:30:00.000Z,Southeast Missouri State,Southern Indiana,False,scheduled,0,0
+376298,2027-01-02T21:30:00.000Z,Howard,South Carolina State,False,scheduled,0,0
 373386,2027-01-02T21:30:00.000Z,Eastern Illinois,Tennessee State,False,scheduled,0,0
-378331,2027-01-02T22:00:00.000Z,Texas Southern,Southern,False,scheduled,0,0
-376325,2027-01-02T22:00:00.000Z,Loyola Maryland,Army,False,scheduled,0,0
-376368,2027-01-02T22:00:00.000Z,Lipscomb,North Alabama,False,scheduled,0,0
-373352,2027-01-02T22:00:00.000Z,Samford,East Tennessee State,False,scheduled,0,0
-373368,2027-01-02T22:00:00.000Z,Jacksonville State,Western Kentucky,False,scheduled,0,0
-373336,2027-01-02T22:00:00.000Z,Idaho,Southern Utah,False,scheduled,0,0
-373337,2027-01-02T22:00:00.000Z,Eastern Washington,Utah Tech,False,scheduled,0,0
-376315,2027-01-02T22:00:00.000Z,Tarleton State,North Florida,False,scheduled,0,0
+373355,2027-01-02T21:30:00.000Z,Western Illinois,SIU Edwardsville,False,scheduled,0,0
+376365,2027-01-02T21:30:00.000Z,Houston Christian,Incarnate Word,False,scheduled,0,0
+373354,2027-01-02T21:30:00.000Z,Southeast Missouri State,Southern Indiana,False,scheduled,0,0
 373358,2027-01-02T22:00:00.000Z,San José State,Hawai'i,False,scheduled,0,0
 376366,2027-01-02T22:00:00.000Z,Coppin State,Delaware State,False,scheduled,0,0
 376313,2027-01-02T22:00:00.000Z,Illinois State,Indiana State,False,scheduled,0,0
+373337,2027-01-02T22:00:00.000Z,Eastern Washington,Utah Tech,False,scheduled,0,0
+373336,2027-01-02T22:00:00.000Z,Idaho,Southern Utah,False,scheduled,0,0
+373368,2027-01-02T22:00:00.000Z,Jacksonville State,Western Kentucky,False,scheduled,0,0
+373352,2027-01-02T22:00:00.000Z,Samford,East Tennessee State,False,scheduled,0,0
+376368,2027-01-02T22:00:00.000Z,Lipscomb,North Alabama,False,scheduled,0,0
+376325,2027-01-02T22:00:00.000Z,Loyola Maryland,Army,False,scheduled,0,0
+378331,2027-01-02T22:00:00.000Z,Texas Southern,Southern,False,scheduled,0,0
+376315,2027-01-02T22:00:00.000Z,Tarleton State,North Florida,False,scheduled,0,0
 376297,2027-01-02T22:30:00.000Z,Prairie View A&M,Grambling,False,scheduled,0,0
 376331,2027-01-02T22:30:00.000Z,Stephen F. Austin,SE Louisiana,False,scheduled,0,0
 376369,2027-01-02T22:30:00.000Z,UT Rio Grande Valley,Texas A&M-Corpus Christi,False,scheduled,0,0
-376329,2027-01-02T23:00:00.000Z,East Texas A&M,Nicholls,False,scheduled,0,0
+373382,2027-01-02T23:00:00.000Z,Mississippi State,Alabama,False,scheduled,0,0
 373335,2027-01-02T23:00:00.000Z,Idaho State,Northern Arizona,False,scheduled,0,0
 376342,2027-01-02T23:00:00.000Z,Virginia,SMU,False,scheduled,0,0
 376343,2027-01-02T23:00:00.000Z,Louisville,Stanford,False,scheduled,0,0
 373377,2027-01-02T23:00:00.000Z,Texas,Florida,False,scheduled,0,0
 376321,2027-01-02T23:00:00.000Z,Maryland,UCLA,False,scheduled,0,0
 378336,2027-01-02T23:00:00.000Z,Richmond,Loyola Chicago,False,scheduled,0,0
+376329,2027-01-02T23:00:00.000Z,East Texas A&M,Nicholls,False,scheduled,0,0
 373370,2027-01-02T23:00:00.000Z,Liberty,Delaware,False,scheduled,0,0
-373382,2027-01-02T23:00:00.000Z,Mississippi State,Alabama,False,scheduled,0,0
-376345,2027-01-03T00:00:00.000Z,Abilene Christian,Jacksonville,False,scheduled,0,0
+376355,2027-01-03T00:00:00.000Z,Cal State Fullerton,UC Irvine,False,scheduled,0,0
 376350,2027-01-03T00:00:00.000Z,Pacific,Santa Clara,False,scheduled,0,0
 373376,2027-01-03T00:00:00.000Z,UNC Wilmington,Northeastern,False,scheduled,0,0
-376355,2027-01-03T00:00:00.000Z,Cal State Fullerton,UC Irvine,False,scheduled,0,0
 376348,2027-01-03T00:00:00.000Z,San Francisco,Denver,False,scheduled,0,0
-376349,2027-01-03T01:00:00.000Z,Portland,Pepperdine,False,scheduled,0,0
-376302,2027-01-03T01:00:00.000Z,UNLV,North Dakota,False,scheduled,0,0
+376345,2027-01-03T00:00:00.000Z,Abilene Christian,Jacksonville,False,scheduled,0,0
+376309,2027-01-03T01:00:00.000Z,Oklahoma State,Colorado,False,scheduled,0,0
 373333,2027-01-03T01:00:00.000Z,Montana State,Northern Colorado,False,scheduled,0,0
 376371,2027-01-03T01:00:00.000Z,California Baptist,Cal Poly,False,scheduled,0,0
-373359,2027-01-03T01:00:00.000Z,UC Davis,Grand Canyon,False,scheduled,0,0
 373356,2027-01-03T01:00:00.000Z,UTEP,New Mexico,False,scheduled,0,0
 376316,2027-01-03T01:00:00.000Z,Little Rock,Florida Gulf Coast,False,scheduled,0,0
-376309,2027-01-03T01:00:00.000Z,Oklahoma State,Colorado,False,scheduled,0,0
+376302,2027-01-03T01:00:00.000Z,UNLV,North Dakota,False,scheduled,0,0
 376367,2027-01-03T01:00:00.000Z,McNeese,Lamar,False,scheduled,0,0
 376307,2027-01-03T01:00:00.000Z,Houston,TCU,False,scheduled,0,0
 376323,2027-01-03T01:00:00.000Z,Wisconsin,Illinois,False,scheduled,0,0
+376349,2027-01-03T01:00:00.000Z,Portland,Pepperdine,False,scheduled,0,0
+373359,2027-01-03T01:00:00.000Z,UC Davis,Grand Canyon,False,scheduled,0,0
 373357,2027-01-03T01:15:00.000Z,Wyoming,Nevada,False,scheduled,0,0
 373380,2027-01-03T01:30:00.000Z,Texas A&M,Auburn,False,scheduled,0,0
 376353,2027-01-03T02:00:00.000Z,Long Beach State,UC San Diego,False,scheduled,0,0
+376310,2027-01-03T03:00:00.000Z,Arizona State,BYU,False,scheduled,0,0
 376372,2027-01-03T03:00:00.000Z,Sacramento State,Cal State Bakersfield,False,scheduled,0,0
 376351,2027-01-03T03:00:00.000Z,Seattle U,Loyola Marymount,False,scheduled,0,0
 376352,2027-01-03T03:00:00.000Z,Saint Mary's,San Diego,False,scheduled,0,0
-376310,2027-01-03T03:00:00.000Z,Arizona State,BYU,False,scheduled,0,0
 376376,2027-01-03T17:00:00.000Z,Georgetown,Villanova,False,scheduled,0,0
-378345,2027-01-03T18:00:00.000Z,South Florida,Memphis,False,scheduled,0,0
 376383,2027-01-03T18:00:00.000Z,Iona,Fairfield,False,scheduled,0,0
-376382,2027-01-03T18:00:00.000Z,Merrimack,Quinnipiac,False,scheduled,0,0
 376384,2027-01-03T18:00:00.000Z,Detroit Mercy,Green Bay,False,scheduled,0,0
-376389,2027-01-03T19:00:00.000Z,Mount St. Mary's,Manhattan,False,scheduled,0,0
-378346,2027-01-03T19:00:00.000Z,Tulsa,Florida Atlantic,False,scheduled,0,0
-376380,2027-01-03T19:00:00.000Z,Wright State,Purdue Fort Wayne,False,scheduled,0,0
+378345,2027-01-03T18:00:00.000Z,South Florida,Memphis,False,scheduled,0,0
+376382,2027-01-03T18:00:00.000Z,Merrimack,Quinnipiac,False,scheduled,0,0
+376386,2027-01-03T19:00:00.000Z,Marist,Niagara,False,scheduled,0,0
 376381,2027-01-03T19:00:00.000Z,Robert Morris,Northern Illinois,False,scheduled,0,0
+376380,2027-01-03T19:00:00.000Z,Wright State,Purdue Fort Wayne,False,scheduled,0,0
+376379,2027-01-03T19:00:00.000Z,Northern Kentucky,Cleveland State,False,scheduled,0,0
 376390,2027-01-03T19:00:00.000Z,Sacred Heart,Canisius,False,scheduled,0,0
+376389,2027-01-03T19:00:00.000Z,Mount St. Mary's,Manhattan,False,scheduled,0,0
 376388,2027-01-03T19:00:00.000Z,High Point,South Carolina Upstate,False,scheduled,0,0
 376387,2027-01-03T19:00:00.000Z,UNC Asheville,Winthrop,False,scheduled,0,0
-376386,2027-01-03T19:00:00.000Z,Marist,Niagara,False,scheduled,0,0
-376385,2027-01-03T19:00:00.000Z,Saint Peter's,Rider,False,scheduled,0,0
+378346,2027-01-03T19:00:00.000Z,Tulsa,Florida Atlantic,False,scheduled,0,0
 376378,2027-01-03T19:00:00.000Z,Creighton,UConn,False,scheduled,0,0
-376379,2027-01-03T19:00:00.000Z,Northern Kentucky,Cleveland State,False,scheduled,0,0
-376393,2027-01-03T20:00:00.000Z,Oakland,Milwaukee,False,scheduled,0,0
-376391,2027-01-03T20:00:00.000Z,IU Indianapolis,Youngstown State,False,scheduled,0,0
-376392,2027-01-03T20:00:00.000Z,Longwood,Presbyterian,False,scheduled,0,0
+376385,2027-01-03T19:00:00.000Z,Saint Peter's,Rider,False,scheduled,0,0
 378347,2027-01-03T20:00:00.000Z,Charlotte,Wichita State,False,scheduled,0,0
-376374,2027-01-03T21:00:00.000Z,Radford,Charleston Southern,False,scheduled,0,0
+376391,2027-01-03T20:00:00.000Z,IU Indianapolis,Youngstown State,False,scheduled,0,0
+376393,2027-01-03T20:00:00.000Z,Oakland,Milwaukee,False,scheduled,0,0
+376392,2027-01-03T20:00:00.000Z,Longwood,Presbyterian,False,scheduled,0,0
 378343,2027-01-03T21:00:00.000Z,Fresno State,Washington State,False,scheduled,0,0
-378344,2027-01-03T22:00:00.000Z,Tulane,Rice,False,scheduled,0,0
+376374,2027-01-03T21:00:00.000Z,Radford,Charleston Southern,False,scheduled,0,0
 376377,2027-01-03T22:00:00.000Z,Butler,St. John's,False,scheduled,0,0
+378344,2027-01-03T22:00:00.000Z,Tulane,Rice,False,scheduled,0,0
 376375,2027-01-04T00:30:00.000Z,Northwestern,Minnesota,False,scheduled,0,0
 378348,2027-01-04T05:00:00.000Z,Texas Southern,Grambling,False,scheduled,0,0
 376399,2027-01-04T18:00:00.000Z,New Haven,Long Island University,False,scheduled,0,0
 373387,2027-01-04T23:00:00.000Z,Princeton,Pennsylvania,False,scheduled,0,0
 376402,2027-01-04T23:30:00.000Z,Dartmouth,Harvard,False,scheduled,0,0
-376404,2027-01-05T00:00:00.000Z,Lamar,SE Louisiana,False,scheduled,0,0
-376401,2027-01-05T00:00:00.000Z,Central Connecticut,Wagner,False,scheduled,0,0
 373388,2027-01-05T00:00:00.000Z,Yale,Brown,False,scheduled,0,0
-376403,2027-01-05T00:00:00.000Z,Alabama State,Arkansas-Pine Bluff,False,scheduled,0,0
-376405,2027-01-05T00:00:00.000Z,Le Moyne,Mercyhurst,False,scheduled,0,0
 376396,2027-01-05T00:00:00.000Z,Incarnate Word,UT Rio Grande Valley,False,scheduled,0,0
+376404,2027-01-05T00:00:00.000Z,Lamar,SE Louisiana,False,scheduled,0,0
 376400,2027-01-05T00:00:00.000Z,Stonehill,Fairleigh Dickinson,False,scheduled,0,0
-376398,2027-01-05T00:30:00.000Z,East Texas A&M,New Orleans,False,scheduled,0,0
-376397,2027-01-05T00:30:00.000Z,Bradley,Murray State,False,scheduled,0,0
-376395,2027-01-05T00:30:00.000Z,Nicholls,Northwestern State,False,scheduled,0,0
-376406,2027-01-05T00:30:00.000Z,Alabama A&M,Mississippi Valley State,False,scheduled,0,0
+376401,2027-01-05T00:00:00.000Z,Central Connecticut,Wagner,False,scheduled,0,0
+376405,2027-01-05T00:00:00.000Z,Le Moyne,Mercyhurst,False,scheduled,0,0
+376403,2027-01-05T00:00:00.000Z,Alabama State,Arkansas-Pine Bluff,False,scheduled,0,0
 376407,2027-01-05T00:30:00.000Z,McNeese,Stephen F. Austin,False,scheduled,0,0
-376408,2027-01-05T01:00:00.000Z,Texas A&M-Corpus Christi,Houston Christian,False,scheduled,0,0
+376395,2027-01-05T00:30:00.000Z,Nicholls,Northwestern State,False,scheduled,0,0
+376398,2027-01-05T00:30:00.000Z,East Texas A&M,New Orleans,False,scheduled,0,0
+376406,2027-01-05T00:30:00.000Z,Alabama A&M,Mississippi Valley State,False,scheduled,0,0
+376397,2027-01-05T00:30:00.000Z,Bradley,Murray State,False,scheduled,0,0
 376394,2027-01-05T01:00:00.000Z,Prairie View A&M,Southern,False,scheduled,0,0
-376419,2027-01-05T23:00:00.000Z,Rutgers,UCLA,False,scheduled,0,0
+376408,2027-01-05T01:00:00.000Z,Texas A&M-Corpus Christi,Houston Christian,False,scheduled,0,0
 376410,2027-01-05T23:00:00.000Z,West Virginia,Oklahoma State,False,scheduled,0,0
+376419,2027-01-05T23:00:00.000Z,Rutgers,UCLA,False,scheduled,0,0
 376421,2027-01-05T23:30:00.000Z,Michigan State,Washington,False,scheduled,0,0
-378349,2027-01-05T23:30:00.000Z,Temple,UAB,False,scheduled,0,0
 373398,2027-01-05T23:30:00.000Z,Buffalo,Massachusetts,False,scheduled,0,0
+378349,2027-01-05T23:30:00.000Z,Temple,UAB,False,scheduled,0,0
+373399,2027-01-06T00:00:00.000Z,Ohio,Akron,False,scheduled,0,0
+373407,2027-01-06T00:00:00.000Z,Alabama,LSU,False,scheduled,0,0
+376428,2027-01-06T00:00:00.000Z,Georgia Tech,Miami,False,scheduled,0,0
+376426,2027-01-06T00:00:00.000Z,Syracuse,Duke,False,scheduled,0,0
 376434,2027-01-06T00:00:00.000Z,Columbia,Cornell,False,scheduled,0,0
-373404,2027-01-06T00:00:00.000Z,Kentucky,Ole Miss,False,scheduled,0,0
 376420,2027-01-06T00:00:00.000Z,Nebraska,Michigan,False,scheduled,0,0
 376415,2027-01-06T00:00:00.000Z,Northern Iowa,Valparaiso,False,scheduled,0,0
 376416,2027-01-06T00:00:00.000Z,UIC,Southern Illinois,False,scheduled,0,0
@@ -2596,129 +2599,126 @@ id,start,home,away,neutral,status,home_points,away_points
 373395,2027-01-06T00:00:00.000Z,Western Michigan,Eastern Michigan,False,scheduled,0,0
 373396,2027-01-06T00:00:00.000Z,Toledo,Miami (OH),False,scheduled,0,0
 373397,2027-01-06T00:00:00.000Z,Ball State,Kent State,False,scheduled,0,0
-373399,2027-01-06T00:00:00.000Z,Ohio,Akron,False,scheduled,0,0
-373407,2027-01-06T00:00:00.000Z,Alabama,LSU,False,scheduled,0,0
-376428,2027-01-06T00:00:00.000Z,Georgia Tech,Miami,False,scheduled,0,0
-376426,2027-01-06T00:00:00.000Z,Syracuse,Duke,False,scheduled,0,0
+373404,2027-01-06T00:00:00.000Z,Kentucky,Ole Miss,False,scheduled,0,0
 376417,2027-01-06T00:30:00.000Z,Drake,Belmont,False,scheduled,0,0
-376424,2027-01-06T01:00:00.000Z,Marquette,Providence,False,scheduled,0,0
-376414,2027-01-06T01:00:00.000Z,Evansville,Indiana State,False,scheduled,0,0
-376413,2027-01-06T01:00:00.000Z,TCU,Arizona State,False,scheduled,0,0
 376422,2027-01-06T01:00:00.000Z,Maryland,USC,False,scheduled,0,0
-373390,2027-01-06T01:30:00.000Z,Air Force,San José State,False,scheduled,0,0
+376424,2027-01-06T01:00:00.000Z,Marquette,Providence,False,scheduled,0,0
+376413,2027-01-06T01:00:00.000Z,TCU,Arizona State,False,scheduled,0,0
+376414,2027-01-06T01:00:00.000Z,Evansville,Indiana State,False,scheduled,0,0
 376412,2027-01-06T01:30:00.000Z,Kansas State,Houston,False,scheduled,0,0
-376423,2027-01-06T02:00:00.000Z,Illinois,Purdue,False,scheduled,0,0
-373392,2027-01-06T02:00:00.000Z,UC Davis,Hawai'i,False,scheduled,0,0
-373401,2027-01-06T02:00:00.000Z,Georgia,Texas,False,scheduled,0,0
-376425,2027-01-06T02:00:00.000Z,Louisville,North Carolina,False,scheduled,0,0
-373402,2027-01-06T02:00:00.000Z,Missouri,Texas A&M,False,scheduled,0,0
+373390,2027-01-06T01:30:00.000Z,Air Force,San José State,False,scheduled,0,0
 376427,2027-01-06T02:00:00.000Z,Boston College,Clemson,False,scheduled,0,0
+376425,2027-01-06T02:00:00.000Z,Louisville,North Carolina,False,scheduled,0,0
+373392,2027-01-06T02:00:00.000Z,UC Davis,Hawai'i,False,scheduled,0,0
+376423,2027-01-06T02:00:00.000Z,Illinois,Purdue,False,scheduled,0,0
 373389,2027-01-06T02:00:00.000Z,UTEP,Wyoming,False,scheduled,0,0
+373402,2027-01-06T02:00:00.000Z,Missouri,Texas A&M,False,scheduled,0,0
+373401,2027-01-06T02:00:00.000Z,Georgia,Texas,False,scheduled,0,0
 373391,2027-01-06T03:00:00.000Z,New Mexico,Nevada,False,scheduled,0,0
 373393,2027-01-06T03:30:00.000Z,Grand Canyon,UNLV,False,scheduled,0,0
 376411,2027-01-06T04:00:00.000Z,Colorado,Iowa State,False,scheduled,0,0
 376463,2027-01-06T16:00:00.000Z,Charleston Southern,Gardner-Webb,False,scheduled,0,0
+376454,2027-01-06T23:00:00.000Z,Seton Hall,Creighton,False,scheduled,0,0
+378362,2027-01-06T23:00:00.000Z,VCU,Davidson,False,scheduled,0,0
+376436,2027-01-06T23:00:00.000Z,Army,Lehigh,False,scheduled,0,0
 373409,2027-01-06T23:00:00.000Z,Mercer,Western Carolina,False,scheduled,0,0
 376439,2027-01-06T23:00:00.000Z,Boston University,Bucknell,False,scheduled,0,0
-378362,2027-01-06T23:00:00.000Z,VCU,Davidson,False,scheduled,0,0
-376454,2027-01-06T23:00:00.000Z,Seton Hall,Creighton,False,scheduled,0,0
-376436,2027-01-06T23:00:00.000Z,Army,Lehigh,False,scheduled,0,0
 376437,2027-01-06T23:30:00.000Z,South Carolina Upstate,Radford,False,scheduled,0,0
 376444,2027-01-06T23:30:00.000Z,Ohio State,Northwestern,False,scheduled,0,0
 376453,2027-01-06T23:30:00.000Z,UConn,DePaul,False,scheduled,0,0
 376462,2027-01-06T23:30:00.000Z,Winthrop,Longwood,False,scheduled,0,0
 376455,2027-01-06T23:30:00.000Z,Youngstown State,Oakland,False,scheduled,0,0
 373410,2027-01-06T23:30:00.000Z,Furman,Samford,False,scheduled,0,0
-376458,2027-01-07T00:00:00.000Z,Notre Dame,Virginia Tech,False,scheduled,0,0
-376451,2027-01-07T00:00:00.000Z,Xavier,Villanova,False,scheduled,0,0
-378360,2027-01-07T00:00:00.000Z,La Salle,George Washington,False,scheduled,0,0
-378359,2027-01-07T00:00:00.000Z,Dayton,Loyola Chicago,False,scheduled,0,0
+373403,2027-01-07T00:00:00.000Z,Vanderbilt,Mississippi State,False,scheduled,0,0
 378358,2027-01-07T00:00:00.000Z,Duquesne,Rhode Island,False,scheduled,0,0
 378357,2027-01-07T00:00:00.000Z,St. Bonaventure,Saint Joseph's,False,scheduled,0,0
-373403,2027-01-07T00:00:00.000Z,Vanderbilt,Mississippi State,False,scheduled,0,0
-373411,2027-01-07T00:00:00.000Z,The Citadel,Wofford,False,scheduled,0,0
 376438,2027-01-07T00:00:00.000Z,Presbyterian,High Point,False,scheduled,0,0
-376456,2027-01-07T00:00:00.000Z,Robert Morris,Detroit Mercy,False,scheduled,0,0
-373412,2027-01-07T00:00:00.000Z,West Georgia,North Alabama,False,scheduled,0,0
-376459,2027-01-07T00:00:00.000Z,NC State,Pittsburgh,False,scheduled,0,0
 376448,2027-01-07T00:00:00.000Z,Lafayette,Loyola Maryland,False,scheduled,0,0
+376451,2027-01-07T00:00:00.000Z,Xavier,Villanova,False,scheduled,0,0
+376458,2027-01-07T00:00:00.000Z,Notre Dame,Virginia Tech,False,scheduled,0,0
+373406,2027-01-07T00:00:00.000Z,Auburn,Tennessee,False,scheduled,0,0
+376459,2027-01-07T00:00:00.000Z,NC State,Pittsburgh,False,scheduled,0,0
 376452,2027-01-07T00:00:00.000Z,St. John's,Georgetown,False,scheduled,0,0
 373408,2027-01-07T00:00:00.000Z,Troy,Georgia State,False,scheduled,0,0
 376457,2027-01-07T00:00:00.000Z,Wright State,IU Indianapolis,False,scheduled,0,0
+373412,2027-01-07T00:00:00.000Z,West Georgia,North Alabama,False,scheduled,0,0
+373411,2027-01-07T00:00:00.000Z,The Citadel,Wofford,False,scheduled,0,0
+376456,2027-01-07T00:00:00.000Z,Robert Morris,Detroit Mercy,False,scheduled,0,0
 376450,2027-01-07T00:00:00.000Z,Colgate,American University,False,scheduled,0,0
-373406,2027-01-07T00:00:00.000Z,Auburn,Tennessee,False,scheduled,0,0
 376449,2027-01-07T00:00:00.000Z,Holy Cross,Navy,False,scheduled,0,0
 378361,2027-01-07T00:00:00.000Z,George Mason,Fordham,False,scheduled,0,0
+378360,2027-01-07T00:00:00.000Z,La Salle,George Washington,False,scheduled,0,0
+378359,2027-01-07T00:00:00.000Z,Dayton,Loyola Chicago,False,scheduled,0,0
+373414,2027-01-07T01:00:00.000Z,Tarleton State,Central Arkansas,False,scheduled,0,0
+378354,2027-01-07T01:00:00.000Z,Memphis,Rice,False,scheduled,0,0
+378356,2027-01-07T01:00:00.000Z,Richmond,Saint Louis,False,scheduled,0,0
 378352,2027-01-07T01:00:00.000Z,Colorado State,Texas State,False,scheduled,0,0
 378355,2027-01-07T01:00:00.000Z,North Texas,Florida Atlantic,False,scheduled,0,0
-378354,2027-01-07T01:00:00.000Z,Memphis,Rice,False,scheduled,0,0
-373414,2027-01-07T01:00:00.000Z,Tarleton State,Central Arkansas,False,scheduled,0,0
-376443,2027-01-07T01:00:00.000Z,Texas Tech,Baylor,False,scheduled,0,0
 373415,2027-01-07T01:00:00.000Z,Abilene Christian,Little Rock,False,scheduled,0,0
-378356,2027-01-07T01:00:00.000Z,Richmond,Saint Louis,False,scheduled,0,0
-376445,2027-01-07T01:30:00.000Z,Minnesota,Penn State,False,scheduled,0,0
-376446,2027-01-07T01:30:00.000Z,Iowa,Wisconsin,False,scheduled,0,0
+376443,2027-01-07T01:00:00.000Z,Texas Tech,Baylor,False,scheduled,0,0
 373413,2027-01-07T01:30:00.000Z,Austin Peay,Eastern Kentucky,False,scheduled,0,0
+376446,2027-01-07T01:30:00.000Z,Iowa,Wisconsin,False,scheduled,0,0
+376445,2027-01-07T01:30:00.000Z,Minnesota,Penn State,False,scheduled,0,0
 376460,2027-01-07T02:00:00.000Z,Stanford,Virginia,False,scheduled,0,0
-378350,2027-01-07T02:00:00.000Z,Washington State,Gonzaga,False,scheduled,0,0
-376432,2027-01-07T02:00:00.000Z,Denver,Saint Mary's,False,scheduled,0,0
 376461,2027-01-07T02:00:00.000Z,California,Florida State,False,scheduled,0,0
+376432,2027-01-07T02:00:00.000Z,Denver,Saint Mary's,False,scheduled,0,0
 373400,2027-01-07T02:00:00.000Z,South Carolina,Arkansas,False,scheduled,0,0
 376442,2027-01-07T02:00:00.000Z,Arizona,UCF,False,scheduled,0,0
 373405,2027-01-07T02:00:00.000Z,Florida,Oklahoma,False,scheduled,0,0
-378351,2027-01-07T03:00:00.000Z,Oregon State,San Diego State,False,scheduled,0,0
-376430,2027-01-07T03:00:00.000Z,Portland,Pacific,False,scheduled,0,0
+378350,2027-01-07T02:00:00.000Z,Washington State,Gonzaga,False,scheduled,0,0
 376435,2027-01-07T03:00:00.000Z,Loyola Marymount,San Diego,False,scheduled,0,0
-378353,2027-01-07T03:00:00.000Z,Utah State,Boise State,False,scheduled,0,0
+378351,2027-01-07T03:00:00.000Z,Oregon State,San Diego State,False,scheduled,0,0
 376433,2027-01-07T03:00:00.000Z,Seattle U,Pepperdine,False,scheduled,0,0
+378353,2027-01-07T03:00:00.000Z,Utah State,Boise State,False,scheduled,0,0
+376430,2027-01-07T03:00:00.000Z,Portland,Pacific,False,scheduled,0,0
 376441,2027-01-07T03:30:00.000Z,BYU,Cincinnati,False,scheduled,0,0
 376447,2027-01-07T03:30:00.000Z,Oregon,Indiana,False,scheduled,0,0
 376440,2027-01-07T04:00:00.000Z,Utah,Kansas,False,scheduled,0,0
-373422,2027-01-07T23:00:00.000Z,New Hampshire,UMBC,False,scheduled,0,0
-373445,2027-01-07T23:00:00.000Z,Drexel,Charleston,False,scheduled,0,0
 373423,2027-01-07T23:00:00.000Z,Maine,NJIT,False,scheduled,0,0
+373445,2027-01-07T23:00:00.000Z,Drexel,Charleston,False,scheduled,0,0
+373422,2027-01-07T23:00:00.000Z,New Hampshire,UMBC,False,scheduled,0,0
 373421,2027-01-07T23:30:00.000Z,UAlbany,Bryant,False,scheduled,0,0
-373451,2027-01-08T00:00:00.000Z,Vermont,UMass Lowell,False,scheduled,0,0
-378365,2027-01-08T00:00:00.000Z,South Florida,Charlotte,False,scheduled,0,0
-378364,2027-01-08T00:00:00.000Z,East Carolina,Tulane,False,scheduled,0,0
-373431,2027-01-08T00:00:00.000Z,Chattanooga,UNC Greensboro,False,scheduled,0,0
-373448,2027-01-08T00:00:00.000Z,Monmouth,Hampton,False,scheduled,0,0
-373449,2027-01-08T00:00:00.000Z,Northeastern,William & Mary,False,scheduled,0,0
-373450,2027-01-08T00:00:00.000Z,Towson,Hofstra,False,scheduled,0,0
-373447,2027-01-08T00:00:00.000Z,Campbell,Elon,False,scheduled,0,0
-373446,2027-01-08T00:00:00.000Z,North Carolina A&T,UNC Wilmington,False,scheduled,0,0
 373444,2027-01-08T00:00:00.000Z,North Florida,Bellarmine,False,scheduled,0,0
 373443,2027-01-08T00:00:00.000Z,Jacksonville,Lipscomb,False,scheduled,0,0
-373439,2027-01-08T00:30:00.000Z,Western Kentucky,New Mexico State,False,scheduled,0,0
+373451,2027-01-08T00:00:00.000Z,Vermont,UMass Lowell,False,scheduled,0,0
+378365,2027-01-08T00:00:00.000Z,South Florida,Charlotte,False,scheduled,0,0
+373431,2027-01-08T00:00:00.000Z,Chattanooga,UNC Greensboro,False,scheduled,0,0
+373450,2027-01-08T00:00:00.000Z,Towson,Hofstra,False,scheduled,0,0
+378364,2027-01-08T00:00:00.000Z,East Carolina,Tulane,False,scheduled,0,0
+373447,2027-01-08T00:00:00.000Z,Campbell,Elon,False,scheduled,0,0
+373448,2027-01-08T00:00:00.000Z,Monmouth,Hampton,False,scheduled,0,0
+373449,2027-01-08T00:00:00.000Z,Northeastern,William & Mary,False,scheduled,0,0
+373446,2027-01-08T00:00:00.000Z,North Carolina A&T,UNC Wilmington,False,scheduled,0,0
 373440,2027-01-08T00:30:00.000Z,Middle Tennessee,Sam Houston,False,scheduled,0,0
+373439,2027-01-08T00:30:00.000Z,Western Kentucky,New Mexico State,False,scheduled,0,0
 373425,2027-01-08T00:30:00.000Z,UL Monroe,Marshall,False,scheduled,0,0
-373430,2027-01-08T00:30:00.000Z,Tennessee Tech,VMI,False,scheduled,0,0
 376470,2027-01-08T00:30:00.000Z,Green Bay,Northern Kentucky,False,scheduled,0,0
 373426,2027-01-08T00:30:00.000Z,Louisiana Tech,James Madison,False,scheduled,0,0
+373430,2027-01-08T00:30:00.000Z,Tennessee Tech,VMI,False,scheduled,0,0
 373434,2027-01-08T00:45:00.000Z,Morehead State,Eastern Illinois,False,scheduled,0,0
-373435,2027-01-08T01:00:00.000Z,Kansas City,South Dakota State,False,scheduled,0,0
-373418,2027-01-08T01:00:00.000Z,Weber State,Montana,False,scheduled,0,0
-373428,2027-01-08T01:00:00.000Z,Southern Miss,Coastal Carolina,False,scheduled,0,0
-373424,2027-01-08T01:00:00.000Z,Louisiana,Old Dominion,False,scheduled,0,0
-373438,2027-01-08T01:00:00.000Z,Omaha,North Dakota,False,scheduled,0,0
-373442,2027-01-08T01:00:00.000Z,Missouri State,Delaware,False,scheduled,0,0
-373436,2027-01-08T01:00:00.000Z,Oral Roberts,South Dakota,False,scheduled,0,0
-373427,2027-01-08T01:00:00.000Z,South Alabama,Georgia Southern,False,scheduled,0,0
-373437,2027-01-08T01:00:00.000Z,St. Thomas-Minnesota,North Dakota State,False,scheduled,0,0
 376466,2027-01-08T01:00:00.000Z,Milwaukee,Purdue Fort Wayne,False,scheduled,0,0
-378363,2027-01-08T01:00:00.000Z,UTSA,Tulsa,False,scheduled,0,0
+373437,2027-01-08T01:00:00.000Z,St. Thomas-Minnesota,North Dakota State,False,scheduled,0,0
 373429,2027-01-08T01:00:00.000Z,Arkansas State,App State,False,scheduled,0,0
-373433,2027-01-08T01:30:00.000Z,Southern Indiana,Lindenwood,False,scheduled,0,0
+373435,2027-01-08T01:00:00.000Z,Kansas City,South Dakota State,False,scheduled,0,0
+373442,2027-01-08T01:00:00.000Z,Missouri State,Delaware,False,scheduled,0,0
+373438,2027-01-08T01:00:00.000Z,Omaha,North Dakota,False,scheduled,0,0
+373436,2027-01-08T01:00:00.000Z,Oral Roberts,South Dakota,False,scheduled,0,0
+373428,2027-01-08T01:00:00.000Z,Southern Miss,Coastal Carolina,False,scheduled,0,0
+373427,2027-01-08T01:00:00.000Z,South Alabama,Georgia Southern,False,scheduled,0,0
+373424,2027-01-08T01:00:00.000Z,Louisiana,Old Dominion,False,scheduled,0,0
+373418,2027-01-08T01:00:00.000Z,Weber State,Montana,False,scheduled,0,0
+378363,2027-01-08T01:00:00.000Z,UTSA,Tulsa,False,scheduled,0,0
 373417,2027-01-08T01:30:00.000Z,Southern Utah,Northern Colorado,False,scheduled,0,0
 373452,2027-01-08T01:30:00.000Z,Tennessee State,Western Illinois,False,scheduled,0,0
-376469,2027-01-08T02:00:00.000Z,UC Santa Barbara,Cal State Fullerton,False,scheduled,0,0
+373433,2027-01-08T01:30:00.000Z,Southern Indiana,Lindenwood,False,scheduled,0,0
 373441,2027-01-08T02:00:00.000Z,Florida International,Liberty,False,scheduled,0,0
-376468,2027-01-08T02:00:00.000Z,Cal Poly,Long Beach State,False,scheduled,0,0
-373420,2027-01-08T02:00:00.000Z,Eastern Washington,Northern Arizona,False,scheduled,0,0
 373416,2027-01-08T02:00:00.000Z,Utah Tech,Portland State,False,scheduled,0,0
-373419,2027-01-08T02:00:00.000Z,Idaho State,Montana State,False,scheduled,0,0
+376469,2027-01-08T02:00:00.000Z,UC Santa Barbara,Cal State Fullerton,False,scheduled,0,0
 376465,2027-01-08T02:00:00.000Z,Northern Illinois,Cleveland State,False,scheduled,0,0
 373432,2027-01-08T02:00:00.000Z,UT Martin,Southeast Missouri State,False,scheduled,0,0
+376468,2027-01-08T02:00:00.000Z,Cal Poly,Long Beach State,False,scheduled,0,0
+373419,2027-01-08T02:00:00.000Z,Idaho State,Montana State,False,scheduled,0,0
+373420,2027-01-08T02:00:00.000Z,Eastern Washington,Northern Arizona,False,scheduled,0,0
 376471,2027-01-08T02:30:00.000Z,Cal State Bakersfield,UC Riverside,False,scheduled,0,0
 376472,2027-01-08T03:00:00.000Z,Cal State Northridge,California Baptist,False,scheduled,0,0
 376473,2027-01-08T03:00:00.000Z,UC Irvine,Sacramento State,False,scheduled,0,0
@@ -2726,151 +2726,151 @@ id,start,home,away,neutral,status,home_points,away_points
 376431,2027-01-08T04:00:00.000Z,Santa Clara,San Francisco,False,scheduled,0,0
 376483,2027-01-08T18:00:00.000Z,New Haven,Wagner,False,scheduled,0,0
 376478,2027-01-08T23:30:00.000Z,Niagara,Iona,False,scheduled,0,0
-373453,2027-01-09T00:00:00.000Z,Brown,Pennsylvania,False,scheduled,0,0
-373483,2027-01-09T00:00:00.000Z,Toledo,Buffalo,False,scheduled,0,0
+373487,2027-01-09T00:00:00.000Z,Akron,Miami (OH),False,scheduled,0,0
 376485,2027-01-09T00:00:00.000Z,Merrimack,Marist,False,scheduled,0,0
 376484,2027-01-09T00:00:00.000Z,Siena,Sacred Heart,False,scheduled,0,0
 376476,2027-01-09T00:00:00.000Z,Rutgers,USC,False,scheduled,0,0
 376486,2027-01-09T00:00:00.000Z,Manhattan,Quinnipiac,False,scheduled,0,0
 376487,2027-01-09T00:00:00.000Z,Canisius,Saint Peter's,False,scheduled,0,0
-373487,2027-01-09T00:00:00.000Z,Akron,Miami (OH),False,scheduled,0,0
 376480,2027-01-09T00:00:00.000Z,Mercyhurst,Stonehill,False,scheduled,0,0
 376481,2027-01-09T00:00:00.000Z,Fairleigh Dickinson,Chicago State,False,scheduled,0,0
 376482,2027-01-09T00:00:00.000Z,Le Moyne,Central Connecticut,False,scheduled,0,0
+373453,2027-01-09T00:00:00.000Z,Brown,Pennsylvania,False,scheduled,0,0
+373483,2027-01-09T00:00:00.000Z,Toledo,Buffalo,False,scheduled,0,0
 376479,2027-01-09T00:00:00.000Z,Rider,Mount St. Mary's,False,scheduled,0,0
 376475,2027-01-09T01:00:00.000Z,Belmont,Illinois State,False,scheduled,0,0
 376477,2027-01-09T01:00:00.000Z,Michigan,Purdue,False,scheduled,0,0
 376474,2027-01-09T02:00:00.000Z,Valparaiso,UIC,False,scheduled,0,0
 373480,2027-01-09T02:00:00.000Z,Nevada,Hawai'i,False,scheduled,0,0
 378366,2027-01-09T02:00:00.000Z,Wichita State,UAB,False,scheduled,0,0
-378369,2027-01-09T05:00:00.000Z,Southern,Florida A&M,False,scheduled,0,0
-378368,2027-01-09T05:00:00.000Z,Arkansas-Pine Bluff,Texas Southern,False,scheduled,0,0
 376490,2027-01-09T05:00:00.000Z,Mississippi Valley State,Prairie View A&M,False,scheduled,0,0
-376489,2027-01-09T05:00:00.000Z,Howard,Maryland Eastern Shore,False,scheduled,0,0
+378368,2027-01-09T05:00:00.000Z,Arkansas-Pine Bluff,Texas Southern,False,scheduled,0,0
 376493,2027-01-09T05:00:00.000Z,Alcorn State,Alabama A&M,False,scheduled,0,0
 373479,2027-01-09T05:00:00.000Z,San José State,UNLV,False,scheduled,0,0
+376489,2027-01-09T05:00:00.000Z,Howard,Maryland Eastern Shore,False,scheduled,0,0
+378369,2027-01-09T05:00:00.000Z,Southern,Florida A&M,False,scheduled,0,0
 373512,2027-01-09T16:00:00.000Z,Florida,Vanderbilt,False,scheduled,0,0
-376522,2027-01-09T17:00:00.000Z,Georgetown,Creighton,False,scheduled,0,0
-376528,2027-01-09T17:00:00.000Z,Clemson,Wake Forest,False,scheduled,0,0
 376529,2027-01-09T17:00:00.000Z,North Carolina,NC State,False,scheduled,0,0
+376517,2027-01-09T17:00:00.000Z,Boston University,Navy,False,scheduled,0,0
+376528,2027-01-09T17:00:00.000Z,Clemson,Wake Forest,False,scheduled,0,0
 376514,2027-01-09T17:00:00.000Z,Wisconsin,Minnesota,False,scheduled,0,0
 376507,2027-01-09T17:00:00.000Z,Kansas State,Arizona,False,scheduled,0,0
-373511,2027-01-09T17:00:00.000Z,Ole Miss,Texas,False,scheduled,0,0
+376522,2027-01-09T17:00:00.000Z,Georgetown,Creighton,False,scheduled,0,0
 373461,2027-01-09T17:00:00.000Z,New Hampshire,NJIT,False,scheduled,0,0
-376517,2027-01-09T17:00:00.000Z,Boston University,Navy,False,scheduled,0,0
-376530,2027-01-09T17:30:00.000Z,Georgia Tech,Notre Dame,False,scheduled,0,0
+373511,2027-01-09T17:00:00.000Z,Ole Miss,Texas,False,scheduled,0,0
 373462,2027-01-09T17:30:00.000Z,Maine,UMBC,False,scheduled,0,0
-378375,2027-01-09T18:00:00.000Z,Rhode Island,La Salle,False,scheduled,0,0
+376530,2027-01-09T17:30:00.000Z,Georgia Tech,Notre Dame,False,scheduled,0,0
 376509,2027-01-09T18:00:00.000Z,Indiana State,Northern Iowa,False,scheduled,0,0
 376520,2027-01-09T18:00:00.000Z,Providence,Xavier,False,scheduled,0,0
-376500,2027-01-09T18:00:00.000Z,Gardner-Webb,Presbyterian,False,scheduled,0,0
-373504,2027-01-09T18:00:00.000Z,Monmouth,Charleston,False,scheduled,0,0
 376504,2027-01-09T18:00:00.000Z,BYU,Kansas,False,scheduled,0,0
+376500,2027-01-09T18:00:00.000Z,Gardner-Webb,Presbyterian,False,scheduled,0,0
+378375,2027-01-09T18:00:00.000Z,Rhode Island,La Salle,False,scheduled,0,0
+373504,2027-01-09T18:00:00.000Z,Monmouth,Charleston,False,scheduled,0,0
 373516,2027-01-09T18:00:00.000Z,Auburn,Georgia,False,scheduled,0,0
 373486,2027-01-09T18:30:00.000Z,Ball State,Central Michigan,False,scheduled,0,0
-373508,2027-01-09T19:00:00.000Z,Hofstra,William & Mary,False,scheduled,0,0
 373472,2027-01-09T19:00:00.000Z,Wofford,Mercer,False,scheduled,0,0
-378372,2027-01-09T19:00:00.000Z,George Washington,VCU,False,scheduled,0,0
-376502,2027-01-09T19:00:00.000Z,TCU,Texas Tech,False,scheduled,0,0
-373517,2027-01-09T19:00:00.000Z,Arkansas,Alabama,False,scheduled,0,0
-373494,2027-01-09T19:00:00.000Z,Omaha,North Dakota State,False,scheduled,0,0
+376546,2027-01-09T19:00:00.000Z,Dartmouth,Cornell,False,scheduled,0,0
+376533,2027-01-09T19:00:00.000Z,Duke,Pittsburgh,False,scheduled,0,0
+378377,2027-01-09T19:00:00.000Z,Loyola Chicago,Duquesne,False,scheduled,0,0
+376496,2027-01-09T19:00:00.000Z,Bucknell,Lehigh,False,scheduled,0,0
+376543,2027-01-09T19:00:00.000Z,Yale,Princeton,False,scheduled,0,0
+376498,2027-01-09T19:00:00.000Z,South Carolina Upstate,Winthrop,False,scheduled,0,0
+376544,2027-01-09T19:00:00.000Z,UNC Asheville,Charleston Southern,False,scheduled,0,0
+376519,2027-01-09T19:00:00.000Z,Colgate,Army,False,scheduled,0,0
+376545,2027-01-09T19:00:00.000Z,Harvard,Columbia,False,scheduled,0,0
+373508,2027-01-09T19:00:00.000Z,Hofstra,William & Mary,False,scheduled,0,0
 373507,2027-01-09T19:00:00.000Z,Northeastern,Hampton,False,scheduled,0,0
 373506,2027-01-09T19:00:00.000Z,Campbell,North Carolina A&T,False,scheduled,0,0
 373502,2027-01-09T19:00:00.000Z,North Florida,Lipscomb,False,scheduled,0,0
+376516,2027-01-09T19:00:00.000Z,Loyola Maryland,Holy Cross,False,scheduled,0,0
+376503,2027-01-09T19:00:00.000Z,Iowa State,Oklahoma State,False,scheduled,0,0
 373500,2027-01-09T19:00:00.000Z,Stetson,Florida Gulf Coast,False,scheduled,0,0
 373499,2027-01-09T19:00:00.000Z,Florida International,Delaware,False,scheduled,0,0
 373498,2027-01-09T19:00:00.000Z,Kennesaw State,Jacksonville State,False,scheduled,0,0
+376502,2027-01-09T19:00:00.000Z,TCU,Texas Tech,False,scheduled,0,0
 373485,2027-01-09T19:00:00.000Z,Western Michigan,Kent State,False,scheduled,0,0
 373482,2027-01-09T19:00:00.000Z,Ohio,Massachusetts,False,scheduled,0,0
-376516,2027-01-09T19:00:00.000Z,Loyola Maryland,Holy Cross,False,scheduled,0,0
 373478,2027-01-09T19:00:00.000Z,Air Force,UTEP,False,scheduled,0,0
 376549,2027-01-09T19:00:00.000Z,Green Bay,Purdue Fort Wayne,False,scheduled,0,0
+373517,2027-01-09T19:00:00.000Z,Arkansas,Alabama,False,scheduled,0,0
+373494,2027-01-09T19:00:00.000Z,Omaha,North Dakota State,False,scheduled,0,0
+378372,2027-01-09T19:00:00.000Z,George Washington,VCU,False,scheduled,0,0
+373470,2027-01-09T19:00:00.000Z,Chattanooga,VMI,False,scheduled,0,0
+373459,2027-01-09T19:00:00.000Z,UMass Lowell,Bryant,False,scheduled,0,0
 376548,2027-01-09T19:00:00.000Z,Youngstown State,Detroit Mercy,False,scheduled,0,0
+378373,2027-01-09T19:00:00.000Z,Fordham,St. Bonaventure,False,scheduled,0,0
 376525,2027-01-09T19:00:00.000Z,Robert Morris,Oakland,False,scheduled,0,0
 376547,2027-01-09T19:00:00.000Z,IU Indianapolis,Cleveland State,False,scheduled,0,0
-376533,2027-01-09T19:00:00.000Z,Duke,Pittsburgh,False,scheduled,0,0
-378373,2027-01-09T19:00:00.000Z,Fordham,St. Bonaventure,False,scheduled,0,0
-373459,2027-01-09T19:00:00.000Z,UMass Lowell,Bryant,False,scheduled,0,0
-373470,2027-01-09T19:00:00.000Z,Chattanooga,VMI,False,scheduled,0,0
-376503,2027-01-09T19:00:00.000Z,Iowa State,Oklahoma State,False,scheduled,0,0
-376546,2027-01-09T19:00:00.000Z,Dartmouth,Cornell,False,scheduled,0,0
-376545,2027-01-09T19:00:00.000Z,Harvard,Columbia,False,scheduled,0,0
-376519,2027-01-09T19:00:00.000Z,Colgate,Army,False,scheduled,0,0
-376544,2027-01-09T19:00:00.000Z,UNC Asheville,Charleston Southern,False,scheduled,0,0
-376498,2027-01-09T19:00:00.000Z,South Carolina Upstate,Winthrop,False,scheduled,0,0
-376543,2027-01-09T19:00:00.000Z,Yale,Princeton,False,scheduled,0,0
-376496,2027-01-09T19:00:00.000Z,Bucknell,Lehigh,False,scheduled,0,0
-378377,2027-01-09T19:00:00.000Z,Loyola Chicago,Duquesne,False,scheduled,0,0
 376534,2027-01-09T19:15:00.000Z,SMU,Louisville,False,scheduled,0,0
+373501,2027-01-09T19:30:00.000Z,West Florida,Queens University,False,scheduled,0,0
 378374,2027-01-09T19:30:00.000Z,Davidson,Richmond,False,scheduled,0,0
 376499,2027-01-09T19:30:00.000Z,Radford,High Point,False,scheduled,0,0
-373501,2027-01-09T19:30:00.000Z,West Florida,Queens University,False,scheduled,0,0
-376526,2027-01-09T20:00:00.000Z,Northern Illinois,Wright State,False,scheduled,0,0
+373490,2027-01-09T20:00:00.000Z,UT Arlington,Central Arkansas,False,scheduled,0,0
 376515,2027-01-09T20:00:00.000Z,Washington,Indiana,False,scheduled,0,0
+373469,2027-01-09T20:00:00.000Z,UL Monroe,App State,False,scheduled,0,0
+373493,2027-01-09T20:00:00.000Z,Kansas City,South Dakota,False,scheduled,0,0
+373466,2027-01-09T20:00:00.000Z,Arkansas State,Georgia State,False,scheduled,0,0
 376532,2027-01-09T20:00:00.000Z,Miami,Syracuse,False,scheduled,0,0
 373463,2027-01-09T20:00:00.000Z,Southern Miss,Old Dominion,False,scheduled,0,0
-373490,2027-01-09T20:00:00.000Z,UT Arlington,Central Arkansas,False,scheduled,0,0
-373469,2027-01-09T20:00:00.000Z,UL Monroe,App State,False,scheduled,0,0
+376526,2027-01-09T20:00:00.000Z,Northern Illinois,Wright State,False,scheduled,0,0
 376501,2027-01-09T20:00:00.000Z,Colorado,West Virginia,False,scheduled,0,0
-373466,2027-01-09T20:00:00.000Z,Arkansas State,Georgia State,False,scheduled,0,0
-373493,2027-01-09T20:00:00.000Z,Kansas City,South Dakota,False,scheduled,0,0
 373497,2027-01-09T20:00:00.000Z,Missouri State,Liberty,False,scheduled,0,0
 373477,2027-01-09T20:30:00.000Z,Morehead State,Lindenwood,False,scheduled,0,0
 373510,2027-01-09T20:30:00.000Z,South Carolina,Texas A&M,False,scheduled,0,0
-373484,2027-01-09T20:30:00.000Z,Eastern Michigan,Bowling Green,False,scheduled,0,0
 373518,2027-01-09T20:30:00.000Z,Tennessee State,SIU Edwardsville,False,scheduled,0,0
 376492,2027-01-09T20:30:00.000Z,Jackson State,Alabama State,False,scheduled,0,0
-376513,2027-01-09T21:00:00.000Z,Illinois,Ohio State,False,scheduled,0,0
-376524,2027-01-09T21:00:00.000Z,DePaul,Butler,False,scheduled,0,0
-376550,2027-01-09T21:00:00.000Z,American University,Lafayette,False,scheduled,0,0
-373514,2027-01-09T21:00:00.000Z,Missouri,Kentucky,False,scheduled,0,0
-373495,2027-01-09T21:00:00.000Z,Western Kentucky,Sam Houston,False,scheduled,0,0
-373488,2027-01-09T21:00:00.000Z,Eastern Kentucky,West Georgia,False,scheduled,0,0
-373468,2027-01-09T21:00:00.000Z,South Alabama,Coastal Carolina,False,scheduled,0,0
-373465,2027-01-09T21:00:00.000Z,Louisiana,James Madison,False,scheduled,0,0
-373464,2027-01-09T21:00:00.000Z,Louisiana Tech,Marshall,False,scheduled,0,0
+373484,2027-01-09T20:30:00.000Z,Eastern Michigan,Bowling Green,False,scheduled,0,0
 376488,2027-01-09T21:00:00.000Z,South Carolina State,Morgan State,False,scheduled,0,0
 373509,2027-01-09T21:00:00.000Z,Stony Brook,Towson,False,scheduled,0,0
+376513,2027-01-09T21:00:00.000Z,Illinois,Ohio State,False,scheduled,0,0
+376536,2027-01-09T21:00:00.000Z,California,Virginia,False,scheduled,0,0
+376524,2027-01-09T21:00:00.000Z,DePaul,Butler,False,scheduled,0,0
+373464,2027-01-09T21:00:00.000Z,Louisiana Tech,Marshall,False,scheduled,0,0
+373465,2027-01-09T21:00:00.000Z,Louisiana,James Madison,False,scheduled,0,0
+373468,2027-01-09T21:00:00.000Z,South Alabama,Coastal Carolina,False,scheduled,0,0
+373488,2027-01-09T21:00:00.000Z,Eastern Kentucky,West Georgia,False,scheduled,0,0
+373495,2027-01-09T21:00:00.000Z,Western Kentucky,Sam Houston,False,scheduled,0,0
+376550,2027-01-09T21:00:00.000Z,American University,Lafayette,False,scheduled,0,0
+373514,2027-01-09T21:00:00.000Z,Missouri,Kentucky,False,scheduled,0,0
 376506,2027-01-09T21:00:00.000Z,Arizona State,UCF,False,scheduled,0,0
 376539,2027-01-09T21:00:00.000Z,San Diego,Portland,False,scheduled,0,0
 373460,2027-01-09T21:00:00.000Z,UAlbany,Binghamton,False,scheduled,0,0
 373473,2027-01-09T21:00:00.000Z,East Tennessee State,Western Carolina,False,scheduled,0,0
-376536,2027-01-09T21:00:00.000Z,California,Virginia,False,scheduled,0,0
+373467,2027-01-09T21:30:00.000Z,Troy,Georgia Southern,False,scheduled,0,0
+378376,2027-01-09T21:30:00.000Z,Saint Joseph's,George Mason,False,scheduled,0,0
+376554,2027-01-09T21:30:00.000Z,SE Louisiana,McNeese,False,scheduled,0,0
+376553,2027-01-09T21:30:00.000Z,Houston Christian,Stephen F. Austin,False,scheduled,0,0
 373475,2027-01-09T21:30:00.000Z,UT Martin,Southern Indiana,False,scheduled,0,0
+376551,2027-01-09T21:30:00.000Z,Norfolk State,Delaware State,False,scheduled,0,0
 376552,2027-01-09T21:30:00.000Z,Texas A&M-Corpus Christi,Northwestern State,False,scheduled,0,0
 373481,2027-01-09T21:30:00.000Z,Grand Canyon,Wyoming,False,scheduled,0,0
 373476,2027-01-09T21:30:00.000Z,Southeast Missouri State,Western Illinois,False,scheduled,0,0
-378376,2027-01-09T21:30:00.000Z,Saint Joseph's,George Mason,False,scheduled,0,0
-376553,2027-01-09T21:30:00.000Z,Houston Christian,Stephen F. Austin,False,scheduled,0,0
-376554,2027-01-09T21:30:00.000Z,SE Louisiana,McNeese,False,scheduled,0,0
-376551,2027-01-09T21:30:00.000Z,Norfolk State,Delaware State,False,scheduled,0,0
-373467,2027-01-09T21:30:00.000Z,Troy,Georgia Southern,False,scheduled,0,0
 376521,2027-01-09T22:00:00.000Z,Villanova,Marquette,False,scheduled,0,0
-376495,2027-01-09T22:00:00.000Z,Incarnate Word,Lamar,False,scheduled,0,0
 376555,2027-01-09T22:00:00.000Z,North Carolina Central,Coppin State,False,scheduled,0,0
-376556,2027-01-09T22:00:00.000Z,Cal State Bakersfield,California Baptist,False,scheduled,0,0
-373458,2027-01-09T22:00:00.000Z,Idaho,Northern Arizona,False,scheduled,0,0
 373474,2027-01-09T22:00:00.000Z,Samford,The Citadel,False,scheduled,0,0
+376495,2027-01-09T22:00:00.000Z,Incarnate Word,Lamar,False,scheduled,0,0
+373458,2027-01-09T22:00:00.000Z,Idaho,Northern Arizona,False,scheduled,0,0
+376556,2027-01-09T22:00:00.000Z,Cal State Bakersfield,California Baptist,False,scheduled,0,0
 373491,2027-01-09T22:15:00.000Z,Tarleton State,Little Rock,False,scheduled,0,0
 376518,2027-01-09T22:30:00.000Z,UT Rio Grande Valley,East Texas A&M,False,scheduled,0,0
 376535,2027-01-09T22:30:00.000Z,Stanford,Florida State,False,scheduled,0,0
 376491,2027-01-09T22:30:00.000Z,Grambling,Bethune-Cookman,False,scheduled,0,0
+373456,2027-01-09T23:00:00.000Z,Weber State,Montana State,False,scheduled,0,0
+373513,2027-01-09T23:00:00.000Z,Oklahoma,Mississippi State,False,scheduled,0,0
 373496,2027-01-09T23:00:00.000Z,Middle Tennessee,New Mexico State,False,scheduled,0,0
-373457,2027-01-09T23:00:00.000Z,Idaho State,Montana,False,scheduled,0,0
 373503,2027-01-09T23:00:00.000Z,Jacksonville,Bellarmine,False,scheduled,0,0
 373489,2027-01-09T23:00:00.000Z,North Alabama,Austin Peay,False,scheduled,0,0
-373513,2027-01-09T23:00:00.000Z,Oklahoma,Mississippi State,False,scheduled,0,0
 376512,2027-01-09T23:00:00.000Z,Iowa,Maryland,False,scheduled,0,0
 376494,2027-01-09T23:00:00.000Z,New Orleans,Nicholls,False,scheduled,0,0
 378378,2027-01-09T23:00:00.000Z,Saint Louis,Dayton,False,scheduled,0,0
-373456,2027-01-09T23:00:00.000Z,Weber State,Montana State,False,scheduled,0,0
+373457,2027-01-09T23:00:00.000Z,Idaho State,Montana,False,scheduled,0,0
 378367,2027-01-09T23:30:00.000Z,Gonzaga,Colorado State,False,scheduled,0,0
 376497,2027-01-09T23:45:00.000Z,New Mexico,UC Davis,False,scheduled,0,0
-376505,2027-01-10T00:00:00.000Z,Utah,Cincinnati,False,scheduled,0,0
-376538,2027-01-10T00:00:00.000Z,Denver,Seattle U,False,scheduled,0,0
-376540,2027-01-10T00:00:00.000Z,Cal Poly,Cal State Fullerton,False,scheduled,0,0
-376523,2027-01-10T00:00:00.000Z,Seton Hall,UConn,False,scheduled,0,0
 376508,2027-01-10T00:00:00.000Z,Southern Illinois,Bradley,False,scheduled,0,0
+376540,2027-01-10T00:00:00.000Z,Cal Poly,Cal State Fullerton,False,scheduled,0,0
+376505,2027-01-10T00:00:00.000Z,Utah,Cincinnati,False,scheduled,0,0
+376523,2027-01-10T00:00:00.000Z,Seton Hall,UConn,False,scheduled,0,0
+376538,2027-01-10T00:00:00.000Z,Denver,Seattle U,False,scheduled,0,0
 373471,2027-01-10T00:30:00.000Z,Tennessee Tech,UNC Greensboro,False,scheduled,0,0
 376557,2027-01-10T01:00:00.000Z,Cal State Northridge,UC Riverside,False,scheduled,0,0
 376511,2027-01-10T01:00:00.000Z,UCLA,Michigan State,False,scheduled,0,0

@@ -73,16 +73,16 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 373275,2026-12-28T22:00:00.000Z,Old Dominion,Charleston Southern,False,12.5,145.0,13.5,144.5,,,12.9,143.9,12.8
 373274,2026-12-29T00:00:00.000Z,Kentucky,Gardner-Webb,False,21.4,148.0,30.5,147.5,,,24.7,147.3,22.7
 376180,2026-12-29T00:00:00.000Z,Ole Miss,Jackson State,False,28.7,144.7,34.5,142.5,,,32.8,141.8,29.8
-376188,2026-12-29T00:30:00.000Z,Central Arkansas,Stetson,False,14.7,158.4,14.0,156.5,,,15.1,159.7,14.6
+376188,2026-12-29T00:30:00.000Z,Central Arkansas,Stetson,False,14.7,158.4,13.75,156.5,,,15.1,159.7,14.6
 376179,2026-12-29T00:30:00.000Z,Texas Tech,Mississippi Valley State,False,28.7,135.5,,,,,29.6,129.4,30.0
-373280,2026-12-29T00:30:00.000Z,Mississippi State,Campbell,False,12.0,153.3,16.25,153.25,,,14.0,154.2,13.3
+373280,2026-12-29T00:30:00.000Z,Mississippi State,Campbell,False,12.0,153.3,16.5,153.5,,,14.0,154.2,13.2
 376176,2026-12-29T01:00:00.000Z,Tarleton State,West Florida,False,9.8,150.2,7.5,143.5,,,8.9,149.8,10.0
-376178,2026-12-29T01:00:00.000Z,LSU,Washington State,False,17.4,154.8,20.25,152.75,,,20.8,155.0,17.8
-373279,2026-12-29T01:00:00.000Z,Oklahoma,UL Monroe,False,18.3,144.7,26.0,145.0,,,18.0,142.2,19.0
+376178,2026-12-29T01:00:00.000Z,LSU,Washington State,False,17.4,154.8,20.5,152.5,,,20.8,155.0,17.8
+373279,2026-12-29T01:00:00.000Z,Oklahoma,UL Monroe,False,18.3,144.7,26.5,144.5,,,18.0,142.2,19.0
 373278,2026-12-29T02:00:00.000Z,Arizona,Incarnate Word,False,31.5,149.1,36.5,150.5,,,33.3,148.9,33.0
-376186,2026-12-29T03:00:00.000Z,Washington,Cornell,False,12.8,160.0,14.0,159.25,,,6.8,157.3,14.3
+376186,2026-12-29T03:00:00.000Z,Washington,Cornell,False,12.8,160.0,14.5,159.5,,,6.8,157.3,14.3
 376204,2026-12-30T00:00:00.000Z,Indiana State,Drake,False,-0.4,142.0,,,,,-3.3,144.0,-0.2
-376222,2026-12-29T17:00:00.000Z,Clemson,Virginia,False,-10.1,141.3,-10.5,140.5,,,-12.6,141.0,-10.1
+376222,2026-12-29T17:00:00.000Z,Clemson,Virginia,False,-10.1,141.3,-10.5,140.0,,,-12.6,141.0,-10.1
 376216,2026-12-29T19:00:00.000Z,Bryant,Harvard,False,6.9,135.0,,,,,3.1,132.7,6.4
 376221,2026-12-29T19:00:00.000Z,Oklahoma State,Houston Christian,False,16.4,162.4,,,,,16.5,163.3,18.2
 376217,2026-12-29T19:00:00.000Z,Dartmouth,Stonehill,False,8.1,147.9,,,,,7.5,146.7,8.0
@@ -91,7 +91,7 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 373300,2026-12-29T23:00:00.000Z,Brown,Maine,False,8.3,138.4,,,,,7.8,135.6,8.5
 376192,2026-12-29T23:00:00.000Z,Rutgers,Delaware State,False,18.7,151.6,,,,,21.8,148.8,20.6
 376206,2026-12-29T23:00:00.000Z,South Carolina,South Carolina State,False,16.2,141.8,,,,,20.8,138.4,17.9
-376224,2026-12-29T23:00:00.000Z,Florida State,Syracuse,False,-0.6,156.6,-0.0,160.5,,,-3.8,156.8,-0.5
+376224,2026-12-29T23:00:00.000Z,Florida State,Syracuse,False,-0.6,156.6,-0.0,159.5,,,-3.8,156.8,-0.5
 376231,2026-12-29T23:00:00.000Z,UMBC,Coppin State,False,4.7,132.9,,,,,4.2,128.7,4.5
 373298,2026-12-29T23:00:00.000Z,Florida,Long Island University,False,25.7,145.7,,,,,28.6,147.1,27.2
 373282,2026-12-29T23:30:00.000Z,Maryland,Radford,False,13.5,145.5,,,,,12.7,145.2,14.7
@@ -134,7 +134,7 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 376227,2026-12-30T03:00:00.000Z,Saint Mary's,Princeton,False,10.4,154.6,,,,,13.0,153.3,11.1
 373299,2026-12-30T03:00:00.000Z,Alabama,Samford,False,18.3,168.9,,,,,17.0,168.3,20.1
 373286,2026-12-30T03:00:00.000Z,Utah,Air Force,False,8.2,159.4,,,,,4.9,158.5,9.1
-376191,2026-12-30T03:00:00.000Z,UCLA,San Diego State,False,5.4,153.8,9.5,148.5,,,9.3,152.4,5.5
+376191,2026-12-30T03:00:00.000Z,UCLA,San Diego State,False,5.4,153.8,9.5,149.0,,,9.3,152.4,5.5
 376210,2026-12-30T03:00:00.000Z,San Francisco,Yale,False,8.3,136.6,,,,,5.5,132.8,8.6
 373285,2026-12-30T03:00:00.000Z,Nevada,South Dakota State,False,12.0,143.6,,,,,9.4,143.2,12.8
 376240,2026-12-30T17:00:00.000Z,Michigan,Toledo,False,16.0,159.7,,,,,14.8,158.7,17.2
@@ -153,12 +153,12 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 373306,2026-12-30T23:00:00.000Z,Mercer,East Tennessee State,False,1.2,154.8,,,,,2.9,153.4,1.5
 373303,2026-12-30T23:00:00.000Z,Wofford,Tennessee Tech,False,-13.3,176.0,,,,,-13.8,178.3,-13.6
 376243,2026-12-30T23:00:00.000Z,Purdue,USC,False,-4.9,147.0,,,,,-4.7,145.8,-4.7
-376251,2026-12-30T23:00:00.000Z,Providence,St. John's,False,-2.6,145.9,,,,,-5.7,143.6,-2.7
+376251,2026-12-30T23:00:00.000Z,Providence,St. John's,False,-2.6,145.9,,,,,-5.7,143.6,-2.6
 373305,2026-12-30T23:00:00.000Z,VMI,Furman,False,-4.3,155.9,,,,,-5.5,154.1,-4.2
 373307,2026-12-31T00:00:00.000Z,UNC Greensboro,The Citadel,False,9.3,149.8,,,,,7.1,148.8,9.4
-376255,2026-12-31T00:00:00.000Z,Northern Kentucky,IU Indianapolis,False,0.2,157.9,,,,,-1.1,154.5,0.2
+376255,2026-12-31T00:00:00.000Z,Northern Kentucky,IU Indianapolis,False,0.2,158.0,,,,,-1.1,154.5,0.2
 376250,2026-12-31T00:00:00.000Z,Bucknell,Colgate,False,-4.3,141.7,,,,,-5.7,138.8,-4.3
-378318,2026-12-31T00:00:00.000Z,Duquesne,Davidson,False,-2.1,136.8,,,,,-7.1,138.5,-2.3
+378318,2026-12-31T00:00:00.000Z,Duquesne,Davidson,False,-2.1,137.4,,,,,-7.2,139.2,-2.3
 378316,2026-12-31T00:00:00.000Z,Dayton,La Salle,False,9.8,152.0,,,,,11.6,149.6,9.7
 378315,2026-12-31T00:00:00.000Z,Saint Joseph's,Rhode Island,False,5.7,145.9,,,,,2.7,140.3,5.8
 378314,2026-12-31T00:00:00.000Z,George Mason,Richmond,False,8.6,148.0,,,,,5.2,146.5,8.2
@@ -200,7 +200,7 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 376273,2026-12-31T21:00:00.000Z,Abilene Christian,North Florida,False,5.8,158.8,,,,,3.2,158.6,5.7
 376281,2026-12-31T21:00:00.000Z,West Florida,Eastern Kentucky,False,-1.6,156.4,,,,,-0.2,157.1,-2.1
 376280,2026-12-31T21:00:00.000Z,Utah Valley,Cal State Bakersfield,False,0.2,150.7,,,,,-1.0,149.2,0.2
-373310,2026-12-31T21:00:00.000Z,Weber State,Northern Arizona,False,-5.7,164.5,,,,,-6.7,165.6,-6.1
+373310,2026-12-31T21:00:00.000Z,Weber State,Northern Arizona,False,-5.7,164.6,,,,,-6.7,165.6,-6.1
 373316,2026-12-31T21:00:00.000Z,Marshall,South Alabama,False,12.7,141.5,,,,,11.9,138.4,12.9
 373331,2026-12-31T21:00:00.000Z,Charleston,Northeastern,False,5.4,165.4,,,,,3.6,162.9,5.3
 373322,2026-12-31T21:30:00.000Z,Eastern Illinois,Southeast Missouri State,False,-1.3,150.0,,,,,-1.4,153.3,-0.9
@@ -219,7 +219,7 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 373311,2026-12-31T21:00:00.000Z,Montana State,Portland State,False,4.3,155.8,,,,,5.5,153.4,4.4
 376282,2027-01-01T02:00:00.000Z,California Baptist,UC Santa Barbara,False,-6.6,149.2,,,,,-13.8,144.1,-6.6
 376283,2026-12-31T23:00:00.000Z,Long Beach State,UC Irvine,False,-5.2,149.6,,,,,-5.8,152.4,-5.1
-373313,2027-01-01T02:00:00.000Z,Idaho,Utah Tech,False,8.0,163.5,,,,,5.8,162.3,7.9
+373313,2027-01-01T02:00:00.000Z,Idaho,Utah Tech,False,8.1,163.5,,,,,5.8,162.3,7.9
 376285,2027-01-01T19:00:00.000Z,South Carolina Upstate,UNC Asheville,False,4.3,147.0,,,,,0.7,146.3,4.3
 376293,2027-01-01T19:00:00.000Z,Winthrop,Gardner-Webb,False,4.9,163.8,,,,,7.0,163.1,4.7
 376294,2027-01-01T19:00:00.000Z,Marist,Canisius,False,12.9,135.7,,,,,12.0,129.7,13.0
@@ -240,14 +240,14 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 376297,2027-01-02T22:30:00.000Z,Prairie View A&M,Grambling,False,-4.5,153.0,,,,,-2.7,150.0,-4.0
 376322,2027-01-02T17:00:00.000Z,Iowa,Ohio State,False,3.4,146.4,,,,,6.0,146.1,3.3
 373373,2027-01-02T17:00:00.000Z,Campbell,Towson,False,4.0,144.3,,,,,2.6,143.2,4.2
-376339,2027-01-02T17:00:00.000Z,Syracuse,Georgia Tech,False,20.4,154.9,,,,,21.0,154.9,20.4
+376339,2027-01-02T17:00:00.000Z,Syracuse,Georgia Tech,False,20.5,154.9,,,,,21.0,154.9,20.4
 373381,2027-01-02T17:00:00.000Z,Oklahoma,Kentucky,False,-1.3,145.5,,,,,-1.7,143.2,-1.5
 373339,2027-01-02T17:00:00.000Z,UMass Lowell,New Hampshire,False,4.9,137.2,,,,,7.3,131.0,5.0
 376333,2027-01-02T17:00:00.000Z,Xavier,Seton Hall,False,2.9,139.8,,,,,1.2,136.1,2.9
 376317,2027-01-02T17:00:00.000Z,Purdue,Rutgers,False,4.5,155.1,,,,,3.1,151.6,4.7
 376308,2027-01-02T17:00:00.000Z,Baylor,Kansas State,False,12.9,153.4,,,,,14.8,150.6,12.8
 376306,2027-01-02T17:00:00.000Z,Cincinnati,Texas Tech,False,-0.7,136.4,,,,,-0.8,132.0,-1.0
-378339,2027-01-02T17:30:00.000Z,VCU,Duquesne,False,11.7,146.3,,,,,14.4,149.9,11.9
+378339,2027-01-02T17:30:00.000Z,VCU,Duquesne,False,11.8,147.0,,,,,14.5,150.7,12.0
 373353,2027-01-02T18:00:00.000Z,The Citadel,Chattanooga,False,-4.3,153.1,,,,,-3.7,152.8,-4.0
 373348,2027-01-02T18:00:00.000Z,App State,South Alabama,False,10.1,135.6,,,,,11.7,130.5,10.4
 376332,2027-01-02T18:00:00.000Z,Lafayette,Colgate,False,1.7,136.0,,,,,-2.4,135.9,1.5
@@ -360,7 +360,7 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 376367,2027-01-03T01:00:00.000Z,McNeese,Lamar,False,1.2,163.4,,,,,6.3,164.2,1.4
 376311,2027-01-02T17:00:00.000Z,Iowa State,Arizona,False,-0.7,144.6,,,,,-0.7,144.0,-1.3
 376307,2027-01-03T01:00:00.000Z,Houston,TCU,False,12.9,148.2,,,,,11.8,148.9,13.3
-376323,2027-01-03T01:00:00.000Z,Wisconsin,Illinois,False,-15.4,164.9,,,,,-19.7,160.1,-15.5
+376323,2027-01-03T01:00:00.000Z,Wisconsin,Illinois,False,-15.3,164.9,,,,,-19.7,160.1,-15.5
 373359,2027-01-03T01:00:00.000Z,UC Davis,Grand Canyon,False,-12.0,157.4,,,,,-11.6,150.7,-12.5
 373357,2027-01-03T01:15:00.000Z,Wyoming,Nevada,False,1.2,150.7,,,,,2.7,147.9,1.1
 373380,2027-01-03T01:30:00.000Z,Texas A&M,Auburn,False,0.7,154.6,,,,,2.1,156.5,0.5
@@ -391,7 +391,7 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 376391,2027-01-03T20:00:00.000Z,IU Indianapolis,Youngstown State,False,4.7,159.6,,,,,3.1,156.9,4.4
 376374,2027-01-03T21:00:00.000Z,Radford,Charleston Southern,False,5.1,145.1,,,,,3.8,144.7,5.4
 378343,2027-01-03T21:00:00.000Z,Fresno State,Washington State,False,-5.1,143.4,,,,,-1.4,142.8,-5.5
-378344,2027-01-03T22:00:00.000Z,Tulane,Rice,False,-2.2,156.0,,,,,-1.1,155.7,-2.3
+378344,2027-01-03T22:00:00.000Z,Tulane,Rice,False,-2.2,156.1,,,,,-1.1,155.7,-2.3
 376377,2027-01-03T22:00:00.000Z,Butler,St. John's,False,-6.8,159.3,,,,,-5.5,156.7,-7.0
 376375,2027-01-04T00:30:00.000Z,Northwestern,Minnesota,False,-4.0,144.0,,,,,-10.5,143.2,-3.9
 378348,2027-01-04T05:00:00.000Z,Texas Southern,Grambling,False,-2.4,155.6,,,,,-2.4,151.4,-2.1
@@ -430,7 +430,7 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 373396,2027-01-06T00:00:00.000Z,Toledo,Miami (OH),False,-1.7,154.6,,,,,-4.4,152.2,-1.7
 373397,2027-01-06T00:00:00.000Z,Ball State,Kent State,False,-5.3,144.1,,,,,-5.8,138.5,-5.1
 373399,2027-01-06T00:00:00.000Z,Ohio,Akron,False,-3.7,151.4,,,,,-0.9,148.1,-3.8
-376428,2027-01-06T00:00:00.000Z,Georgia Tech,Miami,False,-20.4,154.5,,,,,-19.8,156.9,-20.5
+376428,2027-01-06T00:00:00.000Z,Georgia Tech,Miami,False,-20.5,154.5,,,,,-19.8,156.9,-20.5
 376426,2027-01-06T00:00:00.000Z,Syracuse,Duke,False,0.4,150.7,,,,,-1.3,145.6,-0.2
 376417,2027-01-06T00:30:00.000Z,Drake,Belmont,False,3.6,142.7,,,,,2.1,140.9,3.5
 376424,2027-01-06T01:00:00.000Z,Marquette,Providence,False,9.0,136.7,,,,,12.9,134.3,8.8
@@ -465,9 +465,9 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 376451,2027-01-07T00:00:00.000Z,Xavier,Villanova,False,5.9,146.7,,,,,4.1,143.6,5.9
 378360,2027-01-07T00:00:00.000Z,La Salle,George Washington,False,-12.7,150.6,,,,,-14.3,149.0,-12.5
 378359,2027-01-07T00:00:00.000Z,Dayton,Loyola Chicago,False,-1.3,141.7,,,,,0.1,140.4,-1.3
-378358,2027-01-07T00:00:00.000Z,Duquesne,Rhode Island,False,4.3,146.1,,,,,-3.1,145.4,4.2
+378358,2027-01-07T00:00:00.000Z,Duquesne,Rhode Island,False,4.2,146.8,,,,,-3.1,146.1,4.2
 378357,2027-01-07T00:00:00.000Z,St. Bonaventure,Saint Joseph's,False,5.3,141.3,,,,,3.1,138.7,5.3
-373403,2027-01-07T00:00:00.000Z,Vanderbilt,Mississippi State,False,10.0,144.1,,,,,12.6,142.0,9.8
+373403,2027-01-07T00:00:00.000Z,Vanderbilt,Mississippi State,False,10.1,144.1,,,,,12.6,142.0,9.8
 373411,2027-01-07T00:00:00.000Z,The Citadel,Wofford,False,-1.8,157.3,,,,,-0.2,157.8,-1.7
 376438,2027-01-07T00:00:00.000Z,Presbyterian,High Point,False,-9.4,152.5,,,,,-8.2,150.7,-9.1
 376456,2027-01-07T00:00:00.000Z,Robert Morris,Detroit Mercy,False,3.1,149.1,,,,,4.4,142.4,2.9
@@ -512,7 +512,7 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 373421,2027-01-07T23:30:00.000Z,UAlbany,Bryant,False,-1.7,140.0,,,,,-2.0,138.7,-1.9
 373451,2027-01-08T00:00:00.000Z,Vermont,UMass Lowell,False,8.6,146.3,,,,,2.2,146.5,8.6
 378365,2027-01-08T00:00:00.000Z,South Florida,Charlotte,False,4.8,157.6,,,,,3.6,159.1,4.8
-378364,2027-01-08T00:00:00.000Z,East Carolina,Tulane,False,0.1,146.8,,,,,-1.1,147.7,0.0
+378364,2027-01-08T00:00:00.000Z,East Carolina,Tulane,False,0.1,146.8,,,,,-1.1,147.7,0.1
 373431,2027-01-08T00:00:00.000Z,Chattanooga,UNC Greensboro,False,3.8,154.3,,,,,5.5,154.6,3.5
 373448,2027-01-08T00:00:00.000Z,Monmouth,Hampton,False,7.9,142.1,,,,,7.6,132.3,8.2
 373449,2027-01-08T00:00:00.000Z,Northeastern,William & Mary,False,-2.5,164.2,,,,,-0.4,162.0,-2.4
@@ -610,7 +610,7 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 373459,2027-01-09T19:00:00.000Z,UMass Lowell,Bryant,False,-0.5,140.1,,,,,5.8,136.9,-0.7
 378373,2027-01-09T19:00:00.000Z,Fordham,St. Bonaventure,False,-0.7,145.3,,,,,1.6,145.6,-0.7
 376533,2027-01-09T19:00:00.000Z,Duke,Pittsburgh,False,8.9,147.4,,,,,10.3,143.6,9.2
-378377,2027-01-09T19:00:00.000Z,Loyola Chicago,Duquesne,False,7.1,138.0,,,,,10.5,139.6,7.5
+378377,2027-01-09T19:00:00.000Z,Loyola Chicago,Duquesne,False,7.2,138.6,,,,,10.5,140.3,7.5
 376496,2027-01-09T19:00:00.000Z,Bucknell,Lehigh,False,2.3,147.9,,,,,2.3,144.6,2.4
 376543,2027-01-09T19:00:00.000Z,Yale,Princeton,False,-0.9,142.2,,,,,0.8,137.6,-0.7
 376498,2027-01-09T19:00:00.000Z,South Carolina Upstate,Winthrop,False,1.9,163.8,,,,,-0.5,161.8,1.6
@@ -823,13 +823,13 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 373539,2027-01-14T00:00:00.000Z,Old Dominion,App State,False,7.2,138.2,,,,,5.9,135.4,7.1
 376631,2027-01-14T00:00:00.000Z,Florida State,North Carolina,False,4.9,155.8,,,,,3.1,158.1,4.6
 376624,2027-01-14T00:00:00.000Z,Wisconsin,Penn State,False,8.8,145.9,,,,,7.2,141.1,9.0
-376628,2027-01-14T00:00:00.000Z,St. John's,Providence,False,8.6,145.9,,,,,11.7,143.6,8.7
+376628,2027-01-14T00:00:00.000Z,St. John's,Providence,False,8.6,145.9,,,,,11.7,143.6,8.6
 376633,2027-01-14T00:00:00.000Z,Louisville,California,False,7.5,154.6,,,,,4.9,152.2,7.8
 376616,2027-01-14T00:00:00.000Z,Saint Peter's,Merrimack,False,-1.1,128.4,,,,,-3.8,124.9,-1.2
 378398,2027-01-14T00:00:00.000Z,Rhode Island,George Washington,False,-7.0,148.7,,,,,-4.1,145.8,-7.2
 378396,2027-01-14T00:00:00.000Z,Saint Louis,Loyola Chicago,False,3.9,150.6,,,,,6.6,150.4,3.8
 373545,2027-01-14T00:45:00.000Z,Morehead State,Southern Indiana,False,3.3,149.4,,,,,2.1,147.4,3.2
-373548,2027-01-14T01:00:00.000Z,Eastern Kentucky,Tarleton State,False,0.1,154.3,,,,,0.1,153.0,0.4
+373548,2027-01-14T01:00:00.000Z,Eastern Kentucky,Tarleton State,False,0.1,154.4,,,,,0.1,153.0,0.4
 376630,2027-01-14T01:00:00.000Z,Virginia,Boston College,False,11.3,146.9,,,,,14.3,143.1,11.7
 376621,2027-01-14T01:00:00.000Z,UCF,Baylor,False,-3.2,157.8,,,,,-2.6,154.4,-3.1
 373546,2027-01-14T01:00:00.000Z,Little Rock,West Georgia,False,7.1,161.0,,,,,5.8,163.9,7.0
@@ -859,7 +859,7 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 373558,2027-01-14T23:00:00.000Z,Bryant,UMBC,False,11.1,136.3,,,,,8.3,132.9,11.2
 373577,2027-01-14T23:30:00.000Z,Elon,Hofstra,False,4.6,141.8,,,,,6.7,141.7,4.6
 378401,2027-01-14T23:30:00.000Z,Temple,South Florida,False,-3.9,163.7,,,,,-2.2,163.6,-3.9
-376649,2027-01-14T23:30:00.000Z,IU Indianapolis,Northern Kentucky,False,5.8,157.9,,,,,7.1,154.5,5.8
+376649,2027-01-14T23:30:00.000Z,IU Indianapolis,Northern Kentucky,False,5.8,158.0,,,,,7.1,154.5,5.8
 376642,2027-01-15T00:00:00.000Z,Wagner,Mercyhurst,False,-2.8,136.8,,,,,0.3,131.0,-2.4
 376646,2027-01-15T00:00:00.000Z,Purdue Fort Wayne,Oakland,False,-3.5,152.0,,,,,1.8,154.3,-4.3
 376645,2027-01-15T00:00:00.000Z,Wright State,Robert Morris,False,19.3,145.2,,,,,22.6,141.6,19.3
@@ -919,7 +919,7 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 373598,2027-01-16T15:00:00.000Z,VMI,The Citadel,False,8.5,149.6,,,,,7.8,146.8,8.3
 376699,2027-01-16T16:00:00.000Z,Syracuse,Louisville,False,6.3,152.4,,,,,7.6,151.0,5.7
 373621,2027-01-16T17:00:00.000Z,Liberty,Western Kentucky,False,-1.0,155.1,,,,,0.4,159.0,-1.4
-373637,2027-01-16T17:00:00.000Z,Tennessee,Arkansas,False,2.3,142.0,,,,,3.8,143.0,2.5
+373637,2027-01-16T17:00:00.000Z,Tennessee,Arkansas,False,2.2,142.0,,,,,3.8,143.0,2.5
 373636,2027-01-16T17:00:00.000Z,Texas,Oklahoma,False,17.6,144.8,,,,,16.4,144.9,17.5
 376704,2027-01-16T17:00:00.000Z,Virginia Tech,SMU,False,4.6,136.9,,,,,2.8,143.0,4.6
 376672,2027-01-16T17:00:00.000Z,West Virginia,Cincinnati,False,8.6,146.2,,,,,9.0,144.9,8.8
@@ -960,7 +960,7 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 373625,2027-01-16T19:00:00.000Z,Delaware,Middle Tennessee,False,2.6,146.7,,,,,5.7,146.1,2.6
 373614,2027-01-16T19:00:00.000Z,Central Arkansas,West Georgia,False,12.0,155.6,,,,,15.2,157.1,12.3
 373597,2027-01-16T19:00:00.000Z,UNC Greensboro,East Tennessee State,False,-2.2,148.3,,,,,-1.3,148.7,-2.1
-373605,2027-01-16T19:00:00.000Z,Pennsylvania,Harvard,False,8.6,145.1,,,,,10.3,143.7,8.4
+373605,2027-01-16T19:00:00.000Z,Pennsylvania,Harvard,False,8.6,145.1,,,,,10.3,143.7,8.3
 376717,2027-01-16T19:00:00.000Z,Saint Peter's,Siena,False,-6.6,154.5,,,,,-9.2,149.7,-6.7
 373626,2027-01-16T19:00:00.000Z,West Florida,Jacksonville,False,-1.1,155.6,,,,,0.4,155.2,-2.0
 376720,2027-01-16T19:00:00.000Z,Princeton,Dartmouth,False,5.6,150.0,,,,,5.3,148.5,5.9
@@ -976,7 +976,7 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 373627,2027-01-16T20:00:00.000Z,Queens University,North Florida,False,8.1,170.4,,,,,5.5,169.6,8.1
 376695,2027-01-16T20:00:00.000Z,Merrimack,Canisius,False,17.6,139.4,,,,,17.5,136.0,17.7
 373608,2027-01-16T20:30:00.000Z,Massachusetts,Central Michigan,False,6.3,149.3,,,,,8.4,143.5,6.1
-376693,2027-01-16T20:30:00.000Z,Creighton,St. John's,False,-3.9,156.2,,,,,-3.5,154.7,-3.8
+376693,2027-01-16T20:30:00.000Z,Creighton,St. John's,False,-3.9,156.3,,,,,-3.5,154.7,-3.8
 373623,2027-01-16T20:30:00.000Z,Sam Houston,Jacksonville State,False,13.5,150.2,,,,,12.9,151.0,13.8
 373589,2027-01-16T20:30:00.000Z,Arkansas State,Southern Miss,False,9.4,163.6,,,,,12.7,162.0,8.9
 373639,2027-01-16T20:30:00.000Z,Georgia,Mississippi State,False,-0.5,151.9,,,,,-0.1,150.1,-0.7
@@ -1031,7 +1031,7 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 373591,2027-01-17T00:00:00.000Z,Marshall,Georgia Southern,False,12.3,155.9,,,,,11.7,151.4,12.5
 376731,2027-01-17T00:00:00.000Z,Purdue Fort Wayne,IU Indianapolis,False,-5.2,155.3,,,,,-4.5,154.3,-5.3
 373616,2027-01-17T00:00:00.000Z,Abilene Christian,UT Arlington,False,6.0,159.1,,,,,4.6,161.1,6.0
-378412,2027-01-17T00:00:00.000Z,Duquesne,Fordham,False,3.5,143.9,,,,,-1.5,145.7,3.3
+378412,2027-01-17T00:00:00.000Z,Duquesne,Fordham,False,3.5,144.5,,,,,-1.5,146.5,3.3
 376697,2027-01-17T00:00:00.000Z,Fairleigh Dickinson,Mercyhurst,False,3.3,141.6,,,,,4.3,139.7,3.5
 376710,2027-01-17T00:00:00.000Z,Pacific,Seattle U,False,-4.1,140.6,,,,,-3.8,137.8,-4.1
 373603,2027-01-17T00:00:00.000Z,UC Davis,San José State,False,-0.7,149.6,,,,,0.7,148.6,-0.9
@@ -1161,7 +1161,7 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 376810,2027-01-21T00:00:00.000Z,Notre Dame,Pittsburgh,False,-0.4,149.4,,,,,0.9,151.7,-0.4
 378433,2027-01-21T00:00:00.000Z,La Salle,Saint Louis,False,-9.3,161.2,,,,,-12.4,160.0,-9.2
 376815,2027-01-21T00:00:00.000Z,Cleveland State,Green Bay,False,-6.2,150.2,,,,,-6.0,149.1,-6.1
-378435,2027-01-21T00:00:00.000Z,Richmond,Duquesne,False,3.2,149.6,,,,,9.1,151.6,3.5
+378435,2027-01-21T00:00:00.000Z,Richmond,Duquesne,False,3.2,150.3,,,,,9.1,152.4,3.6
 378434,2027-01-21T00:00:00.000Z,Davidson,Fordham,False,8.3,140.4,,,,,8.8,140.2,8.3
 376807,2027-01-21T00:00:00.000Z,Robert Morris,Purdue Fort Wayne,False,1.5,140.5,,,,,0.6,138.3,1.7
 376800,2027-01-21T00:00:00.000Z,Loyola Maryland,Lafayette,False,-6.6,134.6,,,,,-5.3,134.1,-6.8
@@ -1185,7 +1185,7 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 373686,2027-01-21T01:00:00.000Z,Grand Canyon,Hawai'i,False,12.9,153.8,,,,,16.3,148.1,13.3
 378429,2027-01-21T01:00:00.000Z,Rice,UTSA,False,12.6,158.3,,,,,13.1,156.6,12.7
 373682,2027-01-21T01:00:00.000Z,Southern Miss,UL Monroe,False,7.8,153.6,,,,,4.2,152.1,7.5
-373678,2027-01-21T01:30:00.000Z,Mississippi State,Kentucky,False,5.5,153.4,,,,,3.6,150.2,5.3
+373678,2027-01-21T01:30:00.000Z,Mississippi State,Kentucky,False,5.4,153.4,,,,,3.6,150.2,5.3
 376798,2027-01-21T01:30:00.000Z,Minnesota,Indiana,False,-7.0,152.7,,,,,-2.9,150.7,-7.1
 373690,2027-01-21T01:45:00.000Z,North Alabama,Abilene Christian,False,1.2,153.2,,,,,-1.3,157.3,1.3
 376794,2027-01-21T02:00:00.000Z,Utah,West Virginia,False,-14.6,142.7,,,,,-18.7,142.5,-14.9
@@ -1219,7 +1219,7 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 376822,2027-01-22T00:00:00.000Z,Long Island University,Mercyhurst,False,2.2,137.4,,,,,2.3,135.3,2.4
 376824,2027-01-22T00:00:00.000Z,Wright State,Detroit Mercy,False,20.0,158.8,,,,,24.7,153.7,19.8
 376818,2027-01-22T00:00:00.000Z,Indiana State,Southern Illinois,False,-2.2,148.1,,,,,-5.1,150.7,-2.0
-376825,2027-01-22T00:00:00.000Z,Northern Kentucky,Northern Illinois,False,-4.6,152.0,,,,,-7.5,149.3,-4.8
+376825,2027-01-22T00:00:00.000Z,Northern Kentucky,Northern Illinois,False,-4.7,152.0,,,,,-7.5,149.3,-4.8
 373716,2027-01-22T00:00:00.000Z,Monmouth,UNC Wilmington,False,-6.4,156.3,,,,,-8.9,150.8,-6.1
 373701,2027-01-22T00:00:00.000Z,East Tennessee State,Chattanooga,False,7.7,152.5,,,,,5.1,153.6,7.9
 373714,2027-01-22T00:00:00.000Z,Florida Gulf Coast,West Florida,False,13.1,154.3,,,,,11.9,155.4,13.4
@@ -1282,7 +1282,7 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 376873,2027-01-23T18:00:00.000Z,Central Connecticut,Fairleigh Dickinson,False,-1.6,138.1,,,,,-1.4,136.0,-2.0
 376871,2027-01-23T18:00:00.000Z,Long Island University,New Haven,False,7.9,134.8,,,,,7.0,131.2,8.2
 376845,2027-01-23T18:00:00.000Z,Lafayette,American University,False,0.9,139.1,,,,,-0.5,140.0,0.9
-378454,2027-01-23T18:00:00.000Z,Rhode Island,Duquesne,False,2.1,146.1,,,,,9.1,145.4,2.2
+378454,2027-01-23T18:00:00.000Z,Rhode Island,Duquesne,False,2.2,146.8,,,,,9.1,146.1,2.2
 373741,2027-01-23T18:00:00.000Z,The Citadel,Samford,False,-4.6,154.4,,,,,-4.0,152.7,-4.4
 376859,2027-01-23T18:00:00.000Z,Ohio State,Michigan State,False,1.5,154.7,,,,,-1.4,155.0,1.7
 376864,2027-01-23T18:30:00.000Z,Army,Navy,False,1.9,136.6,,,,,5.6,136.1,2.0
@@ -1354,7 +1354,7 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 376842,2027-01-23T21:30:00.000Z,Northwestern State,Nicholls,False,11.2,139.5,,,,,12.4,138.5,11.4
 376883,2027-01-23T21:30:00.000Z,SMU,Georgia Tech,False,15.3,152.3,,,,,16.8,156.2,15.5
 373758,2027-01-23T21:30:00.000Z,West Georgia,Abilene Christian,False,-1.9,154.7,,,,,-2.6,156.8,-1.7
-378442,2027-01-23T21:30:00.000Z,Fresno State,Texas State,False,-10.4,142.5,,,,,-10.6,142.9,-10.4
+378442,2027-01-23T21:30:00.000Z,Fresno State,Texas State,False,-10.4,142.5,,,,,-10.6,142.9,-10.3
 376874,2027-01-23T21:30:00.000Z,Youngstown State,Purdue Fort Wayne,False,9.5,149.4,,,,,10.3,148.6,9.9
 373748,2027-01-23T21:30:00.000Z,New Mexico,Grand Canyon,False,5.3,161.4,,,,,1.6,158.5,5.3
 373743,2027-01-23T21:30:00.000Z,Eastern Illinois,UT Martin,False,-9.3,148.3,,,,,-12.6,150.3,-8.9
