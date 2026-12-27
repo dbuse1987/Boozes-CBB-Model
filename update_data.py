@@ -21,7 +21,7 @@ stats = {s["team"]: s for s in cbbd("/stats/team/season")}
 pace = {t: s.get("pace") for t, s in stats.items()}
 teams = pd.DataFrame([{"team": x["team"], "conference": x.get("conference"),
                        "adj_off": x.get("offensiveRating"), "adj_def": x.get("defensiveRating"),
-                       "tempo": pace.get(x["team"]), "updated": dt.date.today().isoformat()}
+                       "tempo": pace.get(x["team"]), "updated": dt.datetime.now(dt.timezone.utc).isoformat()}
                       for x in cbbd("/ratings/adjusted")]).dropna()
 assert len(teams) > 300, f"Only {len(teams)} teams returned; files left unchanged"
 
