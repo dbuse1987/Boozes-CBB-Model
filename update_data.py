@@ -4,6 +4,7 @@ import re
 import pandas as pd
 import requests
 from model import predict, OFF_K, DEF_K
+import sos
 
 API, SEASON = "https://api.collegebasketballdata.com", 2027
 KEY, ODDS_KEY = os.environ["CBBD_API_KEY"], os.environ.get("ODDS_API_KEY")
@@ -98,6 +99,7 @@ odds.to_csv("odds.csv", index=False)
 # Track record: save picks before tip-off, grade finished games
 log = pd.read_csv("predictions.csv") if os.path.exists("predictions.csv") else pd.DataFrame()
 saved = {int(x["id"]): x for x in log.to_dict("records")}
+strength = sos.ratings(T, games)
 for g in games.itertuples():
     if pd.Timestamp(g.start) > now:
         m, t, _ = predict(T, games, g.home, g.away, g.neutral, start=g.start)
@@ -105,11 +107,12 @@ for g in games.itertuples():
         line = odds[(odds.home == g.home) & (odds.away == g.away) & (odds.kind == "book")]
         saved[g.id] = {"id": g.id, "start": g.start, "home": g.home, "away": g.away, "neutral": g.neutral,
                        "pred": round(m, 1), "pred_total": round(t, 1),
+                       "pred_sos": round(m + sos.adjustment(T, strength, g.home, g.away), 1),
                        "pred_old": round(old_m, 1), "pred_total_old": round(old_t, 1),
                        "line_margin": -line.spread.median(), "line_total": line.total.median()}
     elif g.id in saved and g.status == "final":
         saved[g.id]["actual"] = g.home_points - g.away_points
         saved[g.id]["actual_total"] = g.home_points + g.away_points
 pd.DataFrame(saved.values(), columns=["id", "start", "home", "away", "neutral", "pred", "pred_total",
-             "line_margin", "line_total", "actual", "actual_total", "pred_old", "pred_total_old"]).to_csv("predictions.csv", index=False)
+             "line_margin", "line_total", "actual", "actual_total", "pred_old", "pred_total_old", "pred_sos"]).to_csv("predictions.csv", index=False)
 print(f"{len(teams)} teams, {len(games)} games, {len(odds)} lines")
