@@ -1,6 +1,7 @@
 import pandas as pd
 import streamlit as st
 import picks
+import sos
 from model import predict, win_prob, H2H_WEIGHT
 
 st.title("College basketball predictor")
@@ -11,6 +12,11 @@ chosen = st.multiselect("Conferences", confs, default=confs) or confs
 pool = sorted(teams[teams.conference.isin(chosen)].index)
 weight = st.slider("Head-to-head weight", 0.0, 0.5, H2H_WEIGHT, 0.05)
 
+strength = sos.ratings(teams, games)
+with st.expander("Strength of schedule test settings"):
+    team_w = st.slider("Team SOS weight", 0.0, 0.25, sos.TEAM_WEIGHT, 0.01)
+    conf_w = st.slider("Conference strength weight", 0.0, 0.25, sos.CONF_WEIGHT, 0.01)
+
 def lines(home, away, kind):
     x = odds[(odds.home == home) & (odds.away == away) & (odds.kind == kind)]
     s, t = x.spread.median(), x.total.median()
@@ -20,7 +26,8 @@ def row(home, away, neutral, start=None):
     m, t, n = predict(teams, games, home, away, neutral, weight, start=start)
     book, market = lines(home, away, "book"), lines(home, away, "market")
     return {"Game": f"{away} {'vs' if neutral else 'at'} {home}",
-            "Model spread": f"{home} {-m:+.1f}", "Book spread": book[0], "Market spread": market[0],
+            "Model spread": f"{home} {-m:+.1f}",
+            "SOS test spread": f"{home} {-(m + sos.adjustment(teams, strength, home, away, team_w, conf_w)):+.1f}", "Book spread": book[0], "Market spread": market[0],
             "Model total": f"{t:.1f}", "Book total": book[1], "Market total": market[1],
             "Home win": f"{win_prob(m):.0%}", "Meetings": n}
 
@@ -137,6 +144,18 @@ else:
         section("pred", "line_margin", "actual", spread_min)
     with totals:
         section("pred_total", "line_total", "actual_total", total_min)
+
+st.subheader("SOS test")
+test = done.dropna(subset=["pred_sos", "line_margin"]) if "pred_sos" in done else done.iloc[0:0]
+if test.empty:
+    st.info("No graded SOS picks yet.")
+else:
+    rows = []
+    for name, col in (("Current model", "pred"), ("With SOS", "pred_sos")):
+        row_ = summary(name, test, col, "line_margin", "actual")
+        row_["Avg miss"] = f"{(test[col] - test.actual).abs().mean():.2f}"
+        rows.append(row_)
+    st.dataframe(pd.DataFrame(rows).rename(columns={"Edge": "Model"}), hide_index=True)
 
 st.subheader("My track record")
 mine, _ = picks.load()
