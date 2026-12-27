@@ -32,63 +32,97 @@ def row(home, away, neutral, start=None):
             "Home win": f"{win_prob(m):.0%}", "Meetings": n}
 
 st.subheader("Upcoming games")
-st.caption("Spreads are for the home team. Lines are from the last daily update.")
-days = st.slider("Days ahead", 1, 14, 7)
+stamp = str(teams["updated"].iloc[0])
+if len(stamp) > 10:
+    stamp = pd.Timestamp(stamp).tz_convert("America/Chicago").strftime("%a %b %d, %I:%M %p CT")
+st.caption(f"Last updated: {stamp}. Times are Central. Spreads are for the home team.")
+
+with st.expander("Filters and sorting"):
+    days = st.slider("Days ahead", 1, 14, 7)
+    search = st.text_input("Search team").strip().lower()
+    order = st.selectbox("Sort by", ["Tip time", "Biggest spread edge", "Biggest total edge"])
+    spread_min = st.slider("Spread edge threshold (points)", 2.5, 8.0, 3.5, 0.5)
+    total_min = st.slider("Total edge threshold (points)", 2.5, 8.0, 5.0, 0.5)
+    only_flagged = st.checkbox("Show only flagged games")
+
 when = pd.to_datetime(games.start, utc=True)
 now = pd.Timestamp.now(tz="UTC")
 up = games[(when > now) & (when < now + pd.Timedelta(days=days))
            & (games.home.isin(pool) | games.away.isin(pool))].sort_values("start")
-spread_min = st.slider("Spread edge threshold (points)", 2.5, 8.0, 3.5, 0.5)
-total_min = st.slider("Total edge threshold (points)", 2.5, 8.0, 5.0, 0.5)
-only_flagged = st.checkbox("Show only flagged games")
-rows, info = [], []
+if search:
+    up = up[up.home.str.lower().str.contains(search, regex=False)
+            | up.away.str.lower().str.contains(search, regex=False)]
+
+slate = []
 for g in up.itertuples():
-    date = pd.Timestamp(g.start).tz_convert("America/New_York").strftime("%a %b %d")
     m, t, _ = predict(teams, games, g.home, g.away, g.neutral, weight, start=g.start)
     x = odds[(odds.home == g.home) & (odds.away == g.away) & (odds.kind == "book")]
-    se, te = m + x.spread.median(), t - x.total.median()  # NaN when there is no line
-    spread_hit, total_hit = abs(se) >= spread_min, abs(te) >= total_min
-    if only_flagged and not (spread_hit or total_hit):
+    s, tot = x.spread.median(), x.total.median()
+    se, te = m + s, t - tot  # NaN when there is no line
+    if only_flagged and not (abs(se) >= spread_min or abs(te) >= total_min):
         continue
-    rows.append({"Spread pick": None, "Total pick": None,
-                 "Spread edge": "-" if pd.isna(se) else f"{'Home' if se > 0 else 'Away'} {abs(se):.1f}",
-                 "Total edge": "-" if pd.isna(te) else f"{'Over' if te > 0 else 'Under'} {abs(te):.1f}",
-                 "Date": date, **row(g.home, g.away, g.neutral, g.start)})
-    info.append(g)
-table = pd.DataFrame(rows)
+    slate.append((g, s, tot, se, te))
+if order != "Tip time":
+    i = 3 if order == "Biggest spread edge" else 4
+    slate.sort(key=lambda r: -1 if pd.isna(r[i]) else abs(r[i]), reverse=True)
 
-def highlight(col):
-    limit = spread_min if col.name == "Spread edge" else total_min
-    return ["background-color: #ffd54f; color: black" if v != "-" and float(v.split()[1]) >= limit else ""
-            for v in col]
+def edge_text(label, side, edge, limit):
+    text = f"{label} edge: {side} {abs(edge):.1f}"
+    return f":orange-background[**{text}**]" if abs(edge) >= limit else text
 
-styled = table.style.apply(highlight, subset=["Spread edge", "Total edge"]) if rows else table
-edited = st.data_editor(
-    styled, hide_index=True,
-    key=f"picks_{days}_{'_'.join(chosen)}_{'_'.join(str(g.id) for g in info)}",
-    disabled=[c for c in table.columns if c not in ("Spread pick", "Total pick")],
-    column_config={"Spread pick": st.column_config.SelectboxColumn(options=["Home", "Away"]),
-                   "Total pick": st.column_config.SelectboxColumn(options=["Over", "Under"])})
-code = st.text_input("Passcode", type="password")
-if st.button("Save picks"):
+show_n = st.session_state.get("show_n", 20)
+with st.form("picks_form", border=False):
+    chosen_picks = []
+    for g, s, tot, se, te in slate[:show_n]:
+        r = row(g.home, g.away, g.neutral, g.start)
+        tip = pd.Timestamp(g.start).tz_convert("America/Chicago")
+        # Midnight Eastern is how an unannounced tip time usually arrives
+        clock = "time TBD" if tip.tz_convert("America/New_York").strftime("%H:%M") == "00:00" else tip.strftime("%I:%M %p").lstrip("0")
+        with st.container(border=True):
+            st.markdown(f"**{r['Game']}**  \n{tip.strftime('%a %b %d')}, {clock}")
+            st.markdown(f"Spread: model {r['Model spread']} | book {r['Book spread']}  \n"
+                        f"Total: model {r['Model total']} | book {r['Book total']}")
+            sp = tp = None
+            if not pd.isna(s):
+                st.markdown(edge_text("Spread", g.home if se > 0 else g.away, se, spread_min))
+                sp = st.radio("Spread pick", ["Home", "Away"], index=None, horizontal=True, key=f"s{g.id}",
+                              format_func={"Home": f"{g.home} {s:+.1f}", "Away": f"{g.away} {-s:+.1f}"}.get)
+            if not pd.isna(tot):
+                st.markdown(edge_text("Total", "Over" if te > 0 else "Under", te, total_min))
+                tp = st.radio("Total pick", ["Over", "Under"], index=None, horizontal=True, key=f"t{g.id}",
+                              format_func={v: f"{v} {tot:.1f}" for v in ("Over", "Under")}.get)
+            if pd.isna(s) and pd.isna(tot):
+                st.caption("No book line yet")
+            with st.popover("Details"):
+                st.write(f"SOS test spread: {r['SOS test spread']}")
+                st.write(f"Market spread: {r['Market spread']}, total: {r['Market total']}")
+                st.write(f"Home win chance: {r['Home win']}")
+            chosen_picks.append((g, r["Game"], s, tot, sp, tp))
+    if not slate:
+        st.write("No games match these filters.")
+    code = st.text_input("Passcode", type="password")
+    submitted = st.form_submit_button("Save picks", type="primary", use_container_width=True)
+
+if len(slate) > show_n and st.button(f"Show more games ({len(slate) - show_n} left)", use_container_width=True):
+    st.session_state["show_n"] = show_n + 20
+    st.rerun()
+
+if submitted:
     new = []
-    for g, (_, r) in zip(info, edited.iterrows()):
-        x = odds[(odds.home == g.home) & (odds.away == g.away) & (odds.kind == "book")]
-        for kind, col, line in (("Spread", "Spread pick", x.spread.median()), ("Total", "Total pick", x.total.median())):
-            side = r[col]
-            if pd.isna(side):
-                continue
-            if pd.isna(line):
-                st.warning(f"No book line yet, not saved: {r['Game']} ({kind})")
+    for g, game, s, tot, sp, tp in chosen_picks:
+        for kind, side, line in (("Spread", sp, s), ("Total", tp, tot)):
+            if side is None:
                 continue
             if kind == "Spread":
                 label = f"{g.home} {line:+.1f}" if side == "Home" else f"{g.away} {-line:+.1f}"
             else:
                 label = f"{side} {line:.1f}"
-            new.append({"id": g.id, "start": g.start, "game": r["Game"], "type": kind, "pick": label,
+            new.append({"id": g.id, "start": g.start, "game": game, "type": kind, "pick": label,
                         "side": side, "line": line, "saved_at": pd.Timestamp.now(tz="UTC").isoformat()})
     if code != st.secrets["PASSCODE"]:
         st.error("Wrong passcode.")
+    elif not new:
+        st.warning("No picks selected.")
     else:
         st.success(f"Saved {picks.save(new)} picks.")
 
