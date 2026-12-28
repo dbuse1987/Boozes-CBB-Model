@@ -6,6 +6,9 @@ H2H_WEIGHT = 0.2  # share of the past-meeting surprise to carry forward
 # Starting assumptions, not fitted values: tune them against the track record
 OFF_K, DEF_K = 250, 800  # higher = pull 3P% harder toward expected
 REST_POINTS, REST_CAP = 0.4, 4  # points per extra day of rest, days counted
+FORM_WEIGHT = 0.25  # share of recent over/under-performance applied; 0 turns it off
+FORM_HALF_LIFE = 30  # days for a game to count half as much
+FORM_PRIOR = 5  # phantom "as expected" games, keeps small samples near zero
 
 def rest_days(games, team, start):
     start = pd.Timestamp(start)
@@ -23,7 +26,26 @@ def base(h, a, neutral, avg):
     total = (h["adj_off"] + h["adj_def"] + a["adj_off"] + a["adj_def"] - 2 * avg) * poss / 100
     return margin + (0 if neutral else HOME_EDGE), total
 
-def predict(teams, games, home, away, neutral, weight=H2H_WEIGHT, start=None, extras=True):
+def recent_form(teams, games, team, start, avg):
+    """Recency-weighted points a team has beaten (+) or missed (-) its rating by."""
+    start = pd.Timestamp(start)
+    mine = games[(games.status == "final") & ((games.home == team) | (games.away == team))]
+    total = weights = 0.0
+    for g in mine.itertuples():
+        played = pd.to_datetime(g.start, utc=True)
+        if played >= start or g.home not in teams.index or g.away not in teams.index:
+            continue
+        expected, _ = base(teams.loc[g.home], teams.loc[g.away], g.neutral, avg)
+        miss = g.home_points - g.away_points - expected
+        if g.away == team:
+            miss = -miss
+        w = 0.5 ** ((start - played).days / FORM_HALF_LIFE)
+        total += w * miss
+        weights += w
+    return total / (weights + FORM_PRIOR)
+
+def predict(teams, games, home, away, neutral, weight=H2H_WEIGHT, start=None, extras=True,
+            shift_weight=1.0, form_weight=FORM_WEIGHT):
     """teams: DataFrame indexed by team. games: this season's games."""
     avg = teams["adj_off"].mean()
     margin, total = base(teams.loc[home], teams.loc[away], neutral, avg)
@@ -46,10 +68,13 @@ def predict(teams, games, home, away, neutral, weight=H2H_WEIGHT, start=None, ex
             return {"adj_off": r["adj_off"] + r["off_shift"], "adj_def": r["adj_def"] + r["def_shift"], "tempo": r["tempo"]}
         new_m, new_t = base(shifted(h), shifted(a), neutral, avg)
         old_m, old_t = base(h, a, neutral, avg)
-        margin += new_m - old_m
-        total += new_t - old_t
+        margin += shift_weight * (new_m - old_m)
+        total += shift_weight * (new_t - old_t)
         if start is not None:
             margin += REST_POINTS * (rest_days(games, home, start) - rest_days(games, away, start))
+            if form_weight:
+                margin += form_weight * (recent_form(teams, games, home, start, avg)
+                                         - recent_form(teams, games, away, start, avg))
     return margin, total, n
 
 def win_prob(margin):
