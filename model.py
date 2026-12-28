@@ -9,6 +9,7 @@ REST_POINTS, REST_CAP = 0.4, 4  # points per extra day of rest, days counted
 FORM_WEIGHT = 0.25  # share of recent over/under-performance applied; 0 turns it off
 FORM_HALF_LIFE = 30  # days for a game to count half as much
 FORM_PRIOR = 5  # phantom "as expected" games, keeps small samples near zero
+MARGIN_SCALE = 1.15  # stretches margins that run short on favorites; 1.0 turns it off
 
 def rest_days(games, team, start):
     start = pd.Timestamp(start)
@@ -45,7 +46,7 @@ def recent_form(teams, games, team, start, avg):
     return total / (weights + FORM_PRIOR)
 
 def predict(teams, games, home, away, neutral, weight=H2H_WEIGHT, start=None, extras=True,
-            shift_weight=1.0, form_weight=FORM_WEIGHT):
+            shift_weight=1.0, form_weight=FORM_WEIGHT, scale=MARGIN_SCALE):
     """teams: DataFrame indexed by team. games: this season's games."""
     avg = teams["adj_off"].mean()
     margin, total = base(teams.loc[home], teams.loc[away], neutral, avg)
@@ -75,6 +76,8 @@ def predict(teams, games, home, away, neutral, weight=H2H_WEIGHT, start=None, ex
             if form_weight:
                 margin += form_weight * (recent_form(teams, games, home, start, avg)
                                          - recent_form(teams, games, away, start, avg))
+    if extras:  # extras=False stays unscaled, as the comparison model
+        margin *= scale
     return margin, total, n
 
 def win_prob(margin):
