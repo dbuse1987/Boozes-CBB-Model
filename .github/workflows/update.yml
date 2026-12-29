@@ -1,8 +1,9 @@
 name: Update stats
 on:
-  schedule:
-        - cron: "17 15,21 * * *"   # about 9:17 a.m. and 3:17 p.m. CST
-  workflow_dispatch:        # adds a manual "Run workflow" button
+    schedule:
+    - cron: "0 5 * * *"       # 5:00 a.m. Central
+      timezone: "America/Chicago"
+    - cron: "17 21 * * *"     # about 3:17 p.m. CST (unchanged)
 permissions:
   contents: write
 jobs:
