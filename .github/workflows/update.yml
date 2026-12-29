@@ -1,6 +1,5 @@
 name: Update stats
 on:
-    on:
   schedule:
     - cron: "0 5 * * *"       # 5:00 a.m. Central
       timezone: "America/Chicago"
