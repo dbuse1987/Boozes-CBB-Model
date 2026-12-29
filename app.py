@@ -70,9 +70,56 @@ def edge_text(label, side, edge, limit):
     text = f"{label} edge: {side} {abs(edge):.1f}"
     return f":orange-background[**{text}**]" if abs(edge) >= limit else text
 
-show_n = st.session_state.get("show_n", 20)
-with st.form("picks_form", border=False):
-    chosen_picks = []
+PAGE = 7  # game cards shown at a time
+slip = st.session_state.setdefault("slip", {})  # selections waiting to be saved
+
+def choose(g, game, kind, printed, names):
+    """Pick a side, then adjust the number to match your book. printed: side -> listed line."""
+    key = f"{kind}{g.id}"
+    held = slip.get(key)
+    if key not in st.session_state:  # restore after the card was filtered or paged away
+        st.session_state[key] = held["side"] if held else None
+    side = st.radio(f"{kind} pick", list(printed), horizontal=True, key=key, format_func=names.get)
+    if side is None:
+        slip.pop(key, None)
+        return
+    line_key = f"line_{key}_{side}"
+    if line_key not in st.session_state:
+        st.session_state[line_key] = held["number"] if held and held["side"] == side else printed[side]
+    number = st.number_input(f"Your book's {kind.lower()} for {names[side].rsplit(' ', 1)[0]}",
+                             step=0.5, format="%.1f", key=line_key)
+    if kind == "Spread":
+        label = f"{g.home if side == 'Home' else g.away} {number:+.1f}"
+        line = -number if side == "Away" else number  # always stored as the home spread
+    else:
+        label, line = f"{side} {number:.1f}", number
+    slip[key] = {"id": g.id, "start": g.start, "game": game, "type": kind, "pick": label,
+                 "side": side, "line": line, "number": number}
+
+def remove(key):
+    slip.pop(key, None)
+    st.session_state[key] = None
+    for k in [k for k in st.session_state if str(k).startswith(f"line_{key}_")]:
+        del st.session_state[k]
+
+def save_slip():
+    now = pd.Timestamp.now(tz="UTC")
+    open_keys = [k for k, p in slip.items() if pd.Timestamp(p["start"]) > now]
+    if st.session_state.get("code") != st.secrets["PASSCODE"]:
+        st.session_state["notice"] = ("error", "Wrong passcode.")
+        return
+    new = [{**{k: v for k, v in slip[key].items() if k != "number"}, "saved_at": now.isoformat()}
+           for key in open_keys]
+    text = f"Saved {picks.save(new)} picks." if new else "No open picks to save."
+    skipped = len(slip) - len(new)
+    if skipped:
+        text += f" Skipped {skipped} that already started."
+    for key in list(slip):
+        remove(key)
+    st.session_state["notice"] = ("success", text)
+
+show_n = st.session_state.get("show_n", PAGE)
+with st.container():
     for g, s, tot, se, te in slate[:show_n]:
         r = row(g.home, g.away, g.neutral, g.start)
         tip = pd.Timestamp(g.start).tz_convert("America/Chicago")
@@ -82,49 +129,42 @@ with st.form("picks_form", border=False):
             st.markdown(f"**{r['Game']}**  \n{tip.strftime('%a %b %d')}, {clock}")
             st.markdown(f"Spread: model {r['Model spread']} | book {r['Book spread']}  \n"
                         f"Total: model {r['Model total']} | book {r['Book total']}")
-            sp = tp = None
             if not pd.isna(s):
                 st.markdown(edge_text("Spread", g.home if se > 0 else g.away, se, spread_min))
-                sp = st.radio("Spread pick", ["Home", "Away"], index=None, horizontal=True, key=f"s{g.id}",
-                              format_func={"Home": f"{g.home} {s:+.1f}", "Away": f"{g.away} {-s:+.1f}"}.get)
+                h = round(s * 2) / 2
+                choose(g, r["Game"], "Spread", {"Home": h, "Away": -h},
+                       {"Home": f"{g.home} {h:+.1f}", "Away": f"{g.away} {-h:+.1f}"})
             if not pd.isna(tot):
                 st.markdown(edge_text("Total", "Over" if te > 0 else "Under", te, total_min))
-                tp = st.radio("Total pick", ["Over", "Under"], index=None, horizontal=True, key=f"t{g.id}",
-                              format_func={v: f"{v} {tot:.1f}" for v in ("Over", "Under")}.get)
+                n = round(tot * 2) / 2
+                choose(g, r["Game"], "Total", {"Over": n, "Under": n},
+                       {v: f"{v} {n:.1f}" for v in ("Over", "Under")})
             if pd.isna(s) and pd.isna(tot):
                 st.caption("No book line yet")
             with st.popover("Details"):
                 st.write(f"SOS test spread: {r['SOS test spread']}")
                 st.write(f"Market spread: {r['Market spread']}, total: {r['Market total']}")
                 st.write(f"Home win chance: {r['Home win']}")
-            chosen_picks.append((g, r["Game"], s, tot, sp, tp))
     if not slate:
         st.write("No games match these filters.")
-    code = st.text_input("Passcode", type="password")
-    submitted = st.form_submit_button("Save picks", type="primary", use_container_width=True)
 
 if len(slate) > show_n and st.button(f"Show more games ({len(slate) - show_n} left)", use_container_width=True):
-    st.session_state["show_n"] = show_n + 20
+    st.session_state["show_n"] = show_n + PAGE
     st.rerun()
 
-if submitted:
-    new = []
-    for g, game, s, tot, sp, tp in chosen_picks:
-        for kind, side, line in (("Spread", sp, s), ("Total", tp, tot)):
-            if side is None:
-                continue
-            if kind == "Spread":
-                label = f"{g.home} {line:+.1f}" if side == "Home" else f"{g.away} {-line:+.1f}"
-            else:
-                label = f"{side} {line:.1f}"
-            new.append({"id": g.id, "start": g.start, "game": game, "type": kind, "pick": label,
-                        "side": side, "line": line, "saved_at": pd.Timestamp.now(tz="UTC").isoformat()})
-    if code != st.secrets["PASSCODE"]:
-        st.error("Wrong passcode.")
-    elif not new:
-        st.warning("No picks selected.")
-    else:
-        st.success(f"Saved {picks.save(new)} picks.")
+st.subheader(f"Your selections ({len(slip)})")
+if "notice" in st.session_state:
+    level, text = st.session_state.pop("notice")
+    getattr(st, level)(text)
+for key, p in list(slip.items()):
+    left, right = st.columns([5, 1])
+    left.markdown(f"**{p['pick']}**  \n{p['game']}")
+    right.button("Remove", key=f"rm_{key}", on_click=remove, args=(key,))
+if slip:
+    st.text_input("Passcode", type="password", key="code")
+    st.button("Save picks", type="primary", use_container_width=True, on_click=save_slip)
+else:
+    st.caption("Pick a side on any game and it will show up here.")
 
 st.subheader("Any matchup")
 home = st.selectbox("Home team", pool, index=0)
