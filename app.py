@@ -282,11 +282,21 @@ else:
         st.write(f"{kind}s: {n.get('Win', 0)} wins, {n.get('Loss', 0)} losses, {n.get('Push', 0)} pushes, {n.get('Pending', 0)} pending")
     mine["when"] = pd.to_datetime(mine.start, utc=True, format="mixed")
 
-    def tip_label(t):  # Central time; midnight Eastern means the time isn't set
-        local = t.tz_convert("America/Chicago")
-        if t.tz_convert("America/New_York").strftime("%H:%M") == "00:00":
-            return t.tz_convert("America/New_York").strftime("%a %b %d") + ", TBD"
-        return local.strftime("%a %b %d, %I:%M %p")
+    eastern = mine.when.dt.tz_convert("America/New_York")
+    tbd = eastern.dt.strftime("%H:%M") == "00:00"  # midnight Eastern means the time isn't set
+    central = mine.when.dt.tz_convert("America/Chicago")
+    mine["date"] = central.dt.strftime("%a %b %d").where(~tbd, eastern.dt.strftime("%a %b %d"))
+    mine["time (CT)"] = central.dt.strftime("%I:%M %p").where(~tbd, "TBD")
 
-    mine["tip (CT)"] = mine.when.map(tip_label)
-    st.dataframe(mine.sort_values("when", ascending=False)[["tip (CT)", "game", "type", "pick", "result"]], hide_index=True)
+    table = mine.sort_values("when", ascending=False)
+    shown = table
+    boxes = st.columns(3)
+    for box, (column, label) in zip(boxes, [("date", "Date"), ("time (CT)", "Time (CT)"), ("result", "Result")]):
+        options = list(table[column].unique())
+        if column == "time (CT)":  # clock order, TBD last
+            options.sort(key=lambda t: pd.Timestamp.max if t == "TBD" else pd.to_datetime(t, format="%I:%M %p"))
+        chosen = box.multiselect(label, options, placeholder="All")
+        if chosen:  # nothing chosen means no filter
+            shown = shown[shown[column].isin(chosen)]
+    st.caption(f"Showing {len(shown)} of {len(table)} picks")
+    st.dataframe(shown[["date", "time (CT)", "game", "type", "pick", "result"]], hide_index=True)
