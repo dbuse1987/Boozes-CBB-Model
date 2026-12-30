@@ -40,7 +40,7 @@ st.caption(f"Last updated: {stamp}. Times are Central. Spreads are for the home 
 with st.expander("Filters and sorting"):
     days = st.slider("Days ahead", 1, 14, 3)
     search = st.text_input("Search team").strip().lower()
-    order = st.selectbox("Sort by", ["Tip time", "Biggest spread edge", "Biggest total edge"])
+    order = st.selectbox("Sort by", ["Tip time", "Biggest spread edge", "Biggest total edge", "Best ML value"])
     spread_min = st.slider("Spread edge threshold (points)", 2.5, 8.0, 6.0, 0.5)
     total_min = st.slider("Total edge threshold (points)", 2.5, 8.0, 7.0, 0.5)
     only_flagged = st.checkbox("Show only flagged games")
@@ -58,6 +58,37 @@ def net_adjust(game_id):
     """Points added to the home margin."""
     return adjust.get((game_id, "home"), 0.0) - adjust.get((game_id, "away"), 0.0)
 
+def decimal_odds(a):  # American odds to total payout per 1 staked
+    return 1 + (a / 100 if a > 0 else 100 / -a)
+
+def american(d):
+    return f"+{(d - 1) * 100:.0f}" if d >= 2 else f"{-100 / (d - 1):.0f}"
+
+has_ml = {"home_ml", "away_ml"} <= set(odds.columns)
+card_books = sorted(odds[(odds.kind == "book") & odds.home_ml.notna()].source.unique()) if has_ml else []
+ml_book = st.selectbox("Moneyline prices on game cards", ["Best price"] + card_books)
+max_dog = st.slider("Longest underdog counted in ML value sort", 100, 1000, 400, 50)
+
+def ml_prices(g):
+    """side -> (listed price, book); empty when no moneyline is posted."""
+    found = {}
+    if has_ml:
+        x = odds[(odds.home == g.home) & (odds.away == g.away) & (odds.kind == "book")]
+        if ml_book != "Best price":
+            x = x[x.source == ml_book]
+        for side, column in (("Home", "home_ml"), ("Away", "away_ml")):
+            y = x.dropna(subset=[column])
+            if len(y):
+                best = y.loc[y[column].map(decimal_odds).idxmax()]
+                found[side] = (int(best[column]), best.source)
+    return found
+
+def best_ml_value(g):
+    p = win_prob(predict(teams, games, g.home, g.away, g.neutral, weight, start=g.start)[0] + net_adjust(g.id))
+    values = [(p if side == "Home" else 1 - p) * decimal_odds(price) - 1
+              for side, (price, _) in ml_prices(g).items() if price <= max_dog]
+    return max(values, default=float("-inf"))
+
 slate = []
 for g in up.itertuples():
     m, t, _ = predict(teams, games, g.home, g.away, g.neutral, weight, start=g.start)
@@ -67,7 +98,9 @@ for g in up.itertuples():
     if only_flagged and not (abs(se) >= spread_min or abs(te) >= total_min):
         continue
     slate.append((g, s, tot, se, te))
-if order != "Tip time":
+if order == "Best ML value":
+    slate.sort(key=lambda r: best_ml_value(r[0]), reverse=True)
+elif order != "Tip time":
     i = 3 if order == "Biggest spread edge" else 4
     slate.sort(key=lambda r: -1 if pd.isna(r[i]) else abs(r[i]), reverse=True)
 
@@ -130,6 +163,44 @@ def choose(g, game, kind, printed, names):
                                                      start=g.start)[0]), 2),
                  "adjustment": net_adjust(g.id)}
 
+def choose_ml(g, game):
+    """Show book vs. model moneyline and value, and let either side be selected."""
+    margin = float(predict(teams, games, g.home, g.away, g.neutral, weight, start=g.start)[0])
+    p_home = win_prob(margin + net_adjust(g.id))
+    teams_by_side = {"Home": g.home, "Away": g.away}
+    chance = {"Home": p_home, "Away": 1 - p_home}
+    listed = ml_prices(g)
+    st.markdown("**Moneyline**")
+    table = []
+    for side, team in teams_by_side.items():
+        price, book = listed.get(side, (None, None))
+        table.append({"Team": team,
+                      "Book": "-" if price is None else f"{price:+d} ({book})",
+                      "Model": american(1 / min(max(chance[side], 0.001), 0.999)),
+                      "Value": "-" if price is None else f"{chance[side] * decimal_odds(price) - 1:+.1%}"})
+    st.dataframe(pd.DataFrame(table), hide_index=True)
+    key = f"Moneyline{g.id}"
+    held = slip.get(key)
+    if key not in st.session_state:
+        st.session_state[key] = held["side"] if held else None
+    side = st.radio("Moneyline pick", list(teams_by_side), horizontal=True, key=key, format_func=teams_by_side.get)
+    if side is None:
+        slip.pop(key, None)
+        return
+    line_key = f"line_{key}_{side}"
+    if line_key not in st.session_state:
+        st.session_state[line_key] = (held["number"] if held and held["side"] == side
+                                      else listed.get(side, (None, None))[0])
+    price = st.number_input(f"Your book's moneyline for {teams_by_side[side]}", step=5, key=line_key)
+    if price is None or -100 < price < 100:
+        slip.pop(key, None)
+        st.caption("Enter a price of +100 or higher, or -100 or lower.")
+        return
+    st.caption(f"Value at your price: {chance[side] * decimal_odds(price) - 1:+.1%}")
+    slip[key] = {"id": g.id, "start": g.start, "game": game, "type": "Moneyline",
+                 "pick": f"{teams_by_side[side]} {price:+.0f}", "side": side, "line": price, "number": price,
+                 "model_margin": round(margin, 2), "adjustment": net_adjust(g.id)}
+
 def remove(key):
     slip.pop(key, None)
     st.session_state[key] = None
@@ -176,6 +247,7 @@ with st.container():
                 n = round(tot * 2) / 2
                 choose(g, r["Game"], "Total", {"Over": n, "Under": n},
                        {v: f"{v} {n:.1f}" for v in ("Over", "Under")})
+            choose_ml(g, r["Game"])
             player_panel(g)
             if pd.isna(s) and pd.isna(tot):
                 st.caption("No book line yet")
@@ -205,12 +277,6 @@ else:
     st.caption("Pick a side on any game and it will show up here.")
 
 st.subheader("2-team moneyline parlays")
-
-def decimal_odds(a):  # American odds to total payout per 1 staked
-    return 1 + (a / 100 if a > 0 else 100 / -a)
-
-def american(d):
-    return f"+{(d - 1) * 100:.0f}" if d >= 2 else f"{-100 / (d - 1):.0f}"
 
 if not {"home_ml", "away_ml"} <= set(odds.columns) or odds.home_ml.isna().all():
     st.caption("Moneylines appear after the next data update.")
@@ -384,6 +450,13 @@ else:
     for kind in ("Spread", "Total"):
         n = mine[mine.type == kind].result.value_counts()
         st.write(f"{kind}s: {n.get('Win', 0)} wins, {n.get('Loss', 0)} losses, {n.get('Push', 0)} pushes, {n.get('Pending', 0)} pending")
+    ml_mine = mine[mine.type == "Moneyline"]
+    if len(ml_mine):
+        n = ml_mine.result.value_counts()
+        units = sum(decimal_odds(p.line) - 1 if p.result == "Win" else -1 if p.result == "Loss" else 0
+                    for p in ml_mine.itertuples())
+        st.write(f"Moneylines: {n.get('Win', 0)} wins, {n.get('Loss', 0)} losses, {n.get('Pending', 0)} pending, "
+                 f"{units:+.2f} units at 1 unit each")
     mine["when"] = pd.to_datetime(mine.start, utc=True, format="mixed")
 
     eastern = mine.when.dt.tz_convert("America/New_York")
