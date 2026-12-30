@@ -280,4 +280,13 @@ else:
     for kind in ("Spread", "Total"):
         n = mine[mine.type == kind].result.value_counts()
         st.write(f"{kind}s: {n.get('Win', 0)} wins, {n.get('Loss', 0)} losses, {n.get('Push', 0)} pushes, {n.get('Pending', 0)} pending")
-    st.dataframe(mine.sort_values("start", ascending=False)[["game", "type", "pick", "result"]], hide_index=True)
+    mine["when"] = pd.to_datetime(mine.start, utc=True, format="mixed")
+
+    def tip_label(t):  # Central time; midnight Eastern means the time isn't set
+        local = t.tz_convert("America/Chicago")
+        if t.tz_convert("America/New_York").strftime("%H:%M") == "00:00":
+            return t.tz_convert("America/New_York").strftime("%a %b %d") + ", TBD"
+        return local.strftime("%a %b %d, %I:%M %p")
+
+    mine["tip (CT)"] = mine.when.map(tip_label)
+    st.dataframe(mine.sort_values("when", ascending=False)[["tip (CT)", "game", "type", "pick", "result"]], hide_index=True)
