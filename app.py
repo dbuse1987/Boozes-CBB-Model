@@ -204,6 +204,69 @@ if slip:
 else:
     st.caption("Pick a side on any game and it will show up here.")
 
+st.subheader("2-team moneyline parlays")
+
+def decimal_odds(a):  # American odds to total payout per 1 staked
+    return 1 + (a / 100 if a > 0 else 100 / -a)
+
+def american(d):
+    return f"+{(d - 1) * 100:.0f}" if d >= 2 else f"{-100 / (d - 1):.0f}"
+
+if not {"home_ml", "away_ml"} <= set(odds.columns) or odds.home_ml.isna().all():
+    st.caption("Moneylines appear after the next data update.")
+else:
+    ml = odds[(odds.kind == "book") & odds.home_ml.notna() & odds.away_ml.notna()]
+    ml = ml[pd.to_datetime(ml.start, utc=True) > pd.Timestamp.now(tz="UTC")]
+    books = sorted(ml.source.unique())
+    if not books:
+        st.caption("No upcoming moneylines posted.")
+    else:
+        book = st.selectbox("Sportsbook (both legs must be at the same book)", books)
+        trust = st.slider("Trust in model vs. the sportsbook (%)", 0, 100, 50, 5) / 100
+        longest = st.slider("Longest underdog leg allowed", 100, 600, 250, 25)
+        days = st.slider("Parlay days ahead", 1, 7, 1)
+        cutoff = pd.Timestamp.now(tz="UTC") + pd.Timedelta(days=days)
+        legs = []
+        for o in ml[ml.source == book].itertuples():
+            g = games[(games.home == o.home) & (games.away == o.away) & (games.status != "final")]
+            g = g[pd.to_datetime(g.start, utc=True) > pd.Timestamp.now(tz="UTC")]
+            if g.empty or pd.to_datetime(o.start, utc=True) > cutoff:
+                continue
+            g = next(g.itertuples())
+            margin = predict(teams, games, g.home, g.away, g.neutral, weight, start=g.start)[0]
+            model_p = win_prob(margin + net_adjust(g.id))
+            d_home, d_away = decimal_odds(o.home_ml), decimal_odds(o.away_ml)
+            book_p = (1 / d_home) / (1 / d_home + 1 / d_away)  # book's vig removed
+            p_home = trust * model_p + (1 - trust) * book_p
+            for team, price, d, p in ((g.home, o.home_ml, d_home, p_home),
+                                      (g.away, o.away_ml, d_away, 1 - p_home)):
+                if price <= longest and p * d > 1:  # each leg needs value on its own
+                    legs.append({"id": g.id, "name": f"{team} {price:+.0f}", "d": d, "p": p})
+        rows = [{"Leg 1": a["name"], "Leg 2": b["name"], "Payout": american(a["d"] * b["d"]),
+                 "Win chance": f"{a['p'] * b['p']:.0%}",
+                 "Expected value": a["p"] * b["p"] * a["d"] * b["d"] - 1}
+                for i, a in enumerate(legs) for b in legs[i + 1:] if a["id"] != b["id"]]
+        if rows:
+            top = pd.DataFrame(rows).nlargest(10, "Expected value")
+            top["Expected value"] = top["Expected value"].map("{:+.1%}".format)
+            st.dataframe(top, hide_index=True)
+        else:
+            st.caption("No two legs show value with these settings.")
+
+        with st.expander("Check my own parlay prices"):
+            chances = []
+            for n in (1, 2):
+                p = st.number_input(f"Leg {n} win chance (%)", 1, 99, 60, key=f"parlay_p{n}") / 100
+                price = st.number_input(f"Leg {n} moneyline", -5000, 5000, -110, 5, key=f"parlay_ml{n}")
+                chances.append((p, price))
+            if any(-100 < price < 100 for _, price in chances):
+                st.caption("Moneylines are +100 or higher, or -100 or lower.")
+            else:
+                d = decimal_odds(chances[0][1]) * decimal_odds(chances[1][1])
+                p = chances[0][0] * chances[1][0]
+                st.markdown(f"Pays {american(d)} · needs {1 / d:.0%} · you estimate {p:.0%} · "
+                            f"expected value {p * d - 1:+.1%}")
+
 st.subheader("Any matchup")
 home = st.selectbox("Home team", pool, index=0)
 away = st.selectbox("Away team", sorted(teams.index), index=1)
