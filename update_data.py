@@ -81,7 +81,7 @@ odds = []
 if ODDS_KEY:
     r = requests.get("https://api.the-odds-api.com/v4/sports/basketball_ncaab/odds", timeout=60,
                      params={"apiKey": ODDS_KEY, "regions": "us,us_ex",
-                             "markets": "spreads,totals", "oddsFormat": "american"})
+                             "markets": "h2h,spreads,totals", "oddsFormat": "american"})
     if r.ok:
         for e in r.json():
             home_name = e["home_team"]
@@ -96,6 +96,8 @@ if ODDS_KEY:
                        "kind": "market" if b["key"] in ("kalshi", "polymarket", "novig", "prophetx", "betopenly") else "book"}
                 for m in b["markets"]:
                     for o in m["outcomes"]:
+                        if m["key"] == "h2h":
+                            row["home_ml" if o["name"] == home_name else "away_ml"] = o["price"]
                         if m["key"] == "spreads" and o["name"] == home_name:
                             row["spread"] = o["point"]
                         if m["key"] == "totals" and o["name"] == "Over":
@@ -103,7 +105,7 @@ if ODDS_KEY:
                 odds.append(row)
     else:
         print("Odds request failed with status", r.status_code)  # never print the URL: it has the key
-odds = pd.DataFrame(odds, columns=["home", "away", "start", "source", "kind", "spread", "total"])
+odds = pd.DataFrame(odds, columns=["home", "away", "start", "source", "kind", "spread", "total", "home_ml", "away_ml"])
 odds.to_csv("odds.csv", index=False)
 
 # Track record: save picks before tip-off, grade finished games
