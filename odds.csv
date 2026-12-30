@@ -1,182 +1,191 @@
 home,away,start,source,kind,spread,total
-Michigan,Toledo,2026-12-30T17:00:00Z,BetOnline.ag,book,-24.5,166.5
-Michigan,Toledo,2026-12-30T17:00:00Z,LowVig.ag,book,-24.5,166.5
-Michigan,Toledo,2026-12-30T17:00:00Z,Kalshi,market,,165.5
+Michigan,Toledo,2026-12-30T17:00:00Z,BetOnline.ag,book,-25.0,168.5
+Michigan,Toledo,2026-12-30T17:00:00Z,LowVig.ag,book,-25.0,168.5
+Michigan,Toledo,2026-12-30T17:00:00Z,Kalshi,market,,170.5
 Michigan,Toledo,2026-12-30T17:00:00Z,Polymarket,market,-24.5,167.5
-Michigan,Toledo,2026-12-30T17:00:00Z,Novig,market,-24.5,167.5
-Michigan,Toledo,2026-12-30T17:00:00Z,FanDuel,book,-24.5,166.5
-Michigan,Toledo,2026-12-30T17:00:00Z,DraftKings,book,-24.5,167.5
-Michigan,Toledo,2026-12-30T17:00:00Z,BetMGM,book,-24.5,167.5
-Michigan,Toledo,2026-12-30T17:00:00Z,BetUS,book,-24.5,166.5
+Michigan,Toledo,2026-12-30T17:00:00Z,Novig,market,-25.5,168.5
+Michigan,Toledo,2026-12-30T17:00:00Z,FanDuel,book,-24.5,168.5
+Michigan,Toledo,2026-12-30T17:00:00Z,DraftKings,book,-25.5,168.5
+Michigan,Toledo,2026-12-30T17:00:00Z,BetMGM,book,-25.5,168.5
+Michigan,Toledo,2026-12-30T17:00:00Z,BetUS,book,-25.0,168.5
 Michigan,Toledo,2026-12-30T17:00:00Z,ProphetX,market,-24.5,166.5
-Michigan,Toledo,2026-12-30T17:00:00Z,BetRivers,book,-23.5,166.5
-Michigan,Toledo,2026-12-30T17:00:00Z,Bovada,book,-24.0,167.5
-Michigan,Toledo,2026-12-30T17:00:00Z,BetOpenly,market,-24.5,167.5
-Western Carolina,Chattanooga,2026-12-30T18:00:00Z,BetOnline.ag,book,-2.5,148.0
-Western Carolina,Chattanooga,2026-12-30T18:00:00Z,LowVig.ag,book,-2.5,148.0
-Western Carolina,Chattanooga,2026-12-30T18:00:00Z,Kalshi,market,-3.5,147.5
-Western Carolina,Chattanooga,2026-12-30T18:00:00Z,Polymarket,market,-2.5,147.5
-Western Carolina,Chattanooga,2026-12-30T18:00:00Z,Novig,market,-2.5,148.5
-Western Carolina,Chattanooga,2026-12-30T18:00:00Z,FanDuel,book,-2.5,147.5
-Western Carolina,Chattanooga,2026-12-30T18:00:00Z,MyBookie.ag,book,-3.0,147.5
-Western Carolina,Chattanooga,2026-12-30T18:00:00Z,DraftKings,book,-2.5,147.5
-Western Carolina,Chattanooga,2026-12-30T18:00:00Z,BetMGM,book,-2.5,147.5
-Western Carolina,Chattanooga,2026-12-30T18:00:00Z,BetUS,book,-2.5,148.0
-Western Carolina,Chattanooga,2026-12-30T18:00:00Z,ProphetX,market,-2.5,147.5
-Western Carolina,Chattanooga,2026-12-30T18:00:00Z,BetRivers,book,-2.5,147.5
-Western Carolina,Chattanooga,2026-12-30T18:00:00Z,Bovada,book,-2.5,147.5
-Holy Cross,Army,2026-12-30T19:00:00Z,BetOnline.ag,book,3.0,143.0
+Michigan,Toledo,2026-12-30T17:00:00Z,BetRivers,book,-25.5,167.5
+Michigan,Toledo,2026-12-30T17:00:00Z,Bovada,book,-25.0,168.0
+Michigan,Toledo,2026-12-30T17:00:00Z,BetOpenly,market,-25.5,168.5
+Western Carolina,Chattanooga,2026-12-30T18:00:00Z,BetOnline.ag,book,-3.0,149.5
+Western Carolina,Chattanooga,2026-12-30T18:00:00Z,LowVig.ag,book,-3.0,149.5
+Western Carolina,Chattanooga,2026-12-30T18:00:00Z,Kalshi,market,-3.5,149.5
+Western Carolina,Chattanooga,2026-12-30T18:00:00Z,Polymarket,market,-2.5,149.5
+Western Carolina,Chattanooga,2026-12-30T18:00:00Z,Novig,market,-2.5,149.5
+Western Carolina,Chattanooga,2026-12-30T18:00:00Z,FanDuel,book,-2.5,149.5
+Western Carolina,Chattanooga,2026-12-30T18:00:00Z,MyBookie.ag,book,-3.0,149.5
+Western Carolina,Chattanooga,2026-12-30T18:00:00Z,DraftKings,book,-2.5,149.5
+Western Carolina,Chattanooga,2026-12-30T18:00:00Z,BetMGM,book,-2.5,149.5
+Western Carolina,Chattanooga,2026-12-30T18:00:00Z,BetUS,book,-3.0,149.5
+Western Carolina,Chattanooga,2026-12-30T18:00:00Z,ProphetX,market,-2.5,149.5
+Western Carolina,Chattanooga,2026-12-30T18:00:00Z,BetRivers,book,-2.5,149.5
+Western Carolina,Chattanooga,2026-12-30T18:00:00Z,Bovada,book,-3.0,149.0
+Western Carolina,Chattanooga,2026-12-30T18:00:00Z,BetOpenly,market,-2.5,149.0
+Holy Cross,Army,2026-12-30T19:00:00Z,BetOnline.ag,book,2.0,143.0
 Holy Cross,Army,2026-12-30T19:00:00Z,Kalshi,market,3.5,144.5
-Holy Cross,Army,2026-12-30T19:00:00Z,Polymarket,market,3.5,143.5
-Holy Cross,Army,2026-12-30T19:00:00Z,Novig,market,3.5,143.5
-Holy Cross,Army,2026-12-30T19:00:00Z,LowVig.ag,book,3.0,143.0
-Holy Cross,Army,2026-12-30T19:00:00Z,FanDuel,book,3.5,142.5
-Holy Cross,Army,2026-12-30T19:00:00Z,DraftKings,book,3.5,143.5
-Holy Cross,Army,2026-12-30T19:00:00Z,BetMGM,book,3.5,143.5
-Holy Cross,Army,2026-12-30T19:00:00Z,ProphetX,market,3.5,142.5
-Holy Cross,Army,2026-12-30T19:00:00Z,BetRivers,book,3.5,143.5
-Holy Cross,Army,2026-12-30T19:00:00Z,Bovada,book,3.5,143.5
-Nebraska,New Haven,2026-12-30T19:00:00Z,BetOnline.ag,book,-38.0,141.5
+Holy Cross,Army,2026-12-30T19:00:00Z,Polymarket,market,2.5,144.5
+Holy Cross,Army,2026-12-30T19:00:00Z,Novig,market,1.5,143.5
+Holy Cross,Army,2026-12-30T19:00:00Z,LowVig.ag,book,2.0,143.0
+Holy Cross,Army,2026-12-30T19:00:00Z,FanDuel,book,2.5,143.5
+Holy Cross,Army,2026-12-30T19:00:00Z,MyBookie.ag,book,2.5,
+Holy Cross,Army,2026-12-30T19:00:00Z,DraftKings,book,1.5,143.5
+Holy Cross,Army,2026-12-30T19:00:00Z,BetMGM,book,1.5,143.5
+Holy Cross,Army,2026-12-30T19:00:00Z,ProphetX,market,2.5,143.5
+Holy Cross,Army,2026-12-30T19:00:00Z,BetRivers,book,2.5,143.5
+Holy Cross,Army,2026-12-30T19:00:00Z,Bovada,book,2.5,144.5
+Holy Cross,Army,2026-12-30T19:00:00Z,BetOpenly,market,2.5,143.5
+Nebraska,New Haven,2026-12-30T19:00:00Z,BetOnline.ag,book,-37.5,141.0
 Nebraska,New Haven,2026-12-30T19:00:00Z,Kalshi,market,,141.5
 Nebraska,New Haven,2026-12-30T19:00:00Z,Novig,market,-37.5,141.5
-Nebraska,New Haven,2026-12-30T19:00:00Z,LowVig.ag,book,-38.0,141.5
-Nebraska,New Haven,2026-12-30T19:00:00Z,FanDuel,book,-37.5,140.5
-Nebraska,New Haven,2026-12-30T19:00:00Z,DraftKings,book,-37.5,141.5
+Nebraska,New Haven,2026-12-30T19:00:00Z,LowVig.ag,book,-37.5,141.0
+Nebraska,New Haven,2026-12-30T19:00:00Z,FanDuel,book,-37.5,141.5
+Nebraska,New Haven,2026-12-30T19:00:00Z,DraftKings,book,-37.5,140.5
 Nebraska,New Haven,2026-12-30T19:00:00Z,Polymarket,market,-37.5,141.5
-Nebraska,New Haven,2026-12-30T19:00:00Z,BetMGM,book,-38.5,140.5
-Nebraska,New Haven,2026-12-30T19:00:00Z,ProphetX,market,-37.5,140.5
-Nebraska,New Haven,2026-12-30T19:00:00Z,BetRivers,book,-38.5,140.5
+Nebraska,New Haven,2026-12-30T19:00:00Z,BetMGM,book,-37.5,141.5
+Nebraska,New Haven,2026-12-30T19:00:00Z,ProphetX,market,-37.5,141.5
+Nebraska,New Haven,2026-12-30T19:00:00Z,BetRivers,book,-37.5,140.5
 Nebraska,New Haven,2026-12-30T19:00:00Z,Bovada,book,-37.5,141.5
-Notre Dame,Stanford,2026-12-30T19:00:00Z,FanDuel,book,-5.5,140.5
-Notre Dame,Stanford,2026-12-30T19:00:00Z,Kalshi,market,-5.5,140.5
+Nebraska,New Haven,2026-12-30T19:00:00Z,BetOpenly,market,-37.5,141.5
+Notre Dame,Stanford,2026-12-30T19:00:00Z,FanDuel,book,-5.5,141.5
+Notre Dame,Stanford,2026-12-30T19:00:00Z,Kalshi,market,-5.5,141.5
 Notre Dame,Stanford,2026-12-30T19:00:00Z,Novig,market,-5.5,141.5
-Notre Dame,Stanford,2026-12-30T19:00:00Z,Polymarket,market,-5.5,140.5
-Notre Dame,Stanford,2026-12-30T19:00:00Z,BetOnline.ag,book,-5.5,140.0
-Notre Dame,Stanford,2026-12-30T19:00:00Z,LowVig.ag,book,-5.5,140.0
-Notre Dame,Stanford,2026-12-30T19:00:00Z,MyBookie.ag,book,-5.5,140.5
-Notre Dame,Stanford,2026-12-30T19:00:00Z,DraftKings,book,-5.5,140.5
-Notre Dame,Stanford,2026-12-30T19:00:00Z,BetMGM,book,-5.5,140.5
-Notre Dame,Stanford,2026-12-30T19:00:00Z,BetUS,book,-5.5,140.0
-Notre Dame,Stanford,2026-12-30T19:00:00Z,ProphetX,market,-5.5,140.5
-Notre Dame,Stanford,2026-12-30T19:00:00Z,BetRivers,book,-5.5,140.5
-Notre Dame,Stanford,2026-12-30T19:00:00Z,Bovada,book,-5.5,140.5
-Rice,Temple,2026-12-30T19:00:00Z,BetOnline.ag,book,1.5,152.0
-Rice,Temple,2026-12-30T19:00:00Z,LowVig.ag,book,1.5,152.0
+Notre Dame,Stanford,2026-12-30T19:00:00Z,Polymarket,market,-5.5,141.5
+Notre Dame,Stanford,2026-12-30T19:00:00Z,BetOnline.ag,book,-5.0,141.5
+Notre Dame,Stanford,2026-12-30T19:00:00Z,LowVig.ag,book,-5.0,141.5
+Notre Dame,Stanford,2026-12-30T19:00:00Z,MyBookie.ag,book,-5.5,141.5
+Notre Dame,Stanford,2026-12-30T19:00:00Z,DraftKings,book,-5.5,141.5
+Notre Dame,Stanford,2026-12-30T19:00:00Z,BetMGM,book,-5.5,141.5
+Notre Dame,Stanford,2026-12-30T19:00:00Z,BetUS,book,-5.5,141.5
+Notre Dame,Stanford,2026-12-30T19:00:00Z,ProphetX,market,-5.5,141.5
+Notre Dame,Stanford,2026-12-30T19:00:00Z,BetRivers,book,-5.5,141.5
+Notre Dame,Stanford,2026-12-30T19:00:00Z,Bovada,book,-5.5,142.0
+Notre Dame,Stanford,2026-12-30T19:00:00Z,BetOpenly,market,-5.5,141.5
+Rice,Temple,2026-12-30T19:00:00Z,BetOnline.ag,book,1.0,152.5
+Rice,Temple,2026-12-30T19:00:00Z,LowVig.ag,book,1.0,152.5
 Rice,Temple,2026-12-30T19:00:00Z,Kalshi,market,1.5,151.5
 Rice,Temple,2026-12-30T19:00:00Z,Polymarket,market,1.5,152.5
 Rice,Temple,2026-12-30T19:00:00Z,Novig,market,1.5,152.5
 Rice,Temple,2026-12-30T19:00:00Z,FanDuel,book,1.5,152.5
-Rice,Temple,2026-12-30T19:00:00Z,MyBookie.ag,book,1.5,152.5
-Rice,Temple,2026-12-30T19:00:00Z,DraftKings,book,1.5,152.5
+Rice,Temple,2026-12-30T19:00:00Z,MyBookie.ag,book,1.5,152.0
+Rice,Temple,2026-12-30T19:00:00Z,DraftKings,book,1.5,151.5
 Rice,Temple,2026-12-30T19:00:00Z,BetMGM,book,1.5,152.5
 Rice,Temple,2026-12-30T19:00:00Z,BetRivers,book,1.5,151.5
-Rice,Temple,2026-12-30T19:00:00Z,BetUS,book,1.5,152.0
+Rice,Temple,2026-12-30T19:00:00Z,BetUS,book,1.0,152.5
 Rice,Temple,2026-12-30T19:00:00Z,ProphetX,market,1.5,152.5
-Rice,Temple,2026-12-30T19:00:00Z,Bovada,book,1.5,152.0
-North Carolina,California,2026-12-30T21:00:00Z,FanDuel,book,-5.5,154.5
-North Carolina,California,2026-12-30T21:00:00Z,Kalshi,market,-5.5,155.5
-North Carolina,California,2026-12-30T21:00:00Z,Novig,market,-5.5,155.5
+Rice,Temple,2026-12-30T19:00:00Z,Bovada,book,2.0,151.5
+Rice,Temple,2026-12-30T19:00:00Z,BetOpenly,market,1.5,152.0
+North Carolina,California,2026-12-30T21:00:00Z,FanDuel,book,-4.5,156.5
+North Carolina,California,2026-12-30T21:00:00Z,Kalshi,market,-5.5,157.5
+North Carolina,California,2026-12-30T21:00:00Z,Novig,market,-5.5,156.5
 North Carolina,California,2026-12-30T21:00:00Z,Polymarket,market,-5.5,155.5
-North Carolina,California,2026-12-30T21:00:00Z,BetOnline.ag,book,-6.0,155.0
-North Carolina,California,2026-12-30T21:00:00Z,LowVig.ag,book,-6.0,155.0
-North Carolina,California,2026-12-30T21:00:00Z,DraftKings,book,-5.5,154.5
-North Carolina,California,2026-12-30T21:00:00Z,BetRivers,book,-5.5,154.5
-North Carolina,California,2026-12-30T21:00:00Z,BetMGM,book,-5.5,154.5
-North Carolina,California,2026-12-30T21:00:00Z,BetUS,book,-6.0,155.0
-North Carolina,California,2026-12-30T21:00:00Z,ProphetX,market,-5.5,154.5
-North Carolina,California,2026-12-30T21:00:00Z,MyBookie.ag,book,-5.5,154.0
-North Carolina,California,2026-12-30T21:00:00Z,Bovada,book,-5.5,155.0
+North Carolina,California,2026-12-30T21:00:00Z,BetOnline.ag,book,-5.0,157.0
+North Carolina,California,2026-12-30T21:00:00Z,LowVig.ag,book,-5.0,157.0
+North Carolina,California,2026-12-30T21:00:00Z,DraftKings,book,-5.5,156.5
+North Carolina,California,2026-12-30T21:00:00Z,BetRivers,book,-4.5,157.5
+North Carolina,California,2026-12-30T21:00:00Z,BetMGM,book,-5.5,156.5
+North Carolina,California,2026-12-30T21:00:00Z,BetUS,book,-5.0,156.5
+North Carolina,California,2026-12-30T21:00:00Z,ProphetX,market,-4.5,156.5
+North Carolina,California,2026-12-30T21:00:00Z,MyBookie.ag,book,-5.0,157.0
+North Carolina,California,2026-12-30T21:00:00Z,Bovada,book,-5.0,156.0
+North Carolina,California,2026-12-30T21:00:00Z,BetOpenly,market,-5.5,156.5
 DePaul,Seton Hall,2026-12-30T21:00:00Z,FanDuel,book,-4.5,129.5
-DePaul,Seton Hall,2026-12-30T21:00:00Z,Kalshi,market,-4.5,129.5
+DePaul,Seton Hall,2026-12-30T21:00:00Z,Kalshi,market,-5.5,129.5
 DePaul,Seton Hall,2026-12-30T21:00:00Z,Novig,market,-5.5,129.5
 DePaul,Seton Hall,2026-12-30T21:00:00Z,Polymarket,market,-4.5,129.5
 DePaul,Seton Hall,2026-12-30T21:00:00Z,BetOnline.ag,book,-5.0,129.5
 DePaul,Seton Hall,2026-12-30T21:00:00Z,LowVig.ag,book,-5.0,129.5
 DePaul,Seton Hall,2026-12-30T21:00:00Z,DraftKings,book,-5.5,129.5
-DePaul,Seton Hall,2026-12-30T21:00:00Z,BetMGM,book,-5.5,129.5
+DePaul,Seton Hall,2026-12-30T21:00:00Z,BetMGM,book,-5.5,130.5
 DePaul,Seton Hall,2026-12-30T21:00:00Z,BetRivers,book,-4.5,130.5
 DePaul,Seton Hall,2026-12-30T21:00:00Z,BetUS,book,-5.0,129.5
 DePaul,Seton Hall,2026-12-30T21:00:00Z,ProphetX,market,-4.5,129.5
-DePaul,Seton Hall,2026-12-30T21:00:00Z,MyBookie.ag,book,-5.0,129.5
+DePaul,Seton Hall,2026-12-30T21:00:00Z,MyBookie.ag,book,-5.0,130.0
 DePaul,Seton Hall,2026-12-30T21:00:00Z,Bovada,book,-5.0,130.0
-Navy,Lafayette,2026-12-30T21:00:00Z,BetOnline.ag,book,2.0,135.0
-Navy,Lafayette,2026-12-30T21:00:00Z,Kalshi,market,1.5,134.5
-Navy,Lafayette,2026-12-30T21:00:00Z,Polymarket,market,1.5,134.5
-Navy,Lafayette,2026-12-30T21:00:00Z,Novig,market,1.5,133.5
-Navy,Lafayette,2026-12-30T21:00:00Z,LowVig.ag,book,2.0,135.0
-Navy,Lafayette,2026-12-30T21:00:00Z,FanDuel,book,-1.5,133.5
-Navy,Lafayette,2026-12-30T21:00:00Z,DraftKings,book,1.5,134.5
-Navy,Lafayette,2026-12-30T21:00:00Z,BetMGM,book,1.5,134.5
-Navy,Lafayette,2026-12-30T21:00:00Z,ProphetX,market,-1.5,133.5
-Navy,Lafayette,2026-12-30T21:00:00Z,BetRivers,book,-1.5,134.5
-Navy,Lafayette,2026-12-30T21:00:00Z,Bovada,book,1.5,134.5
-Navy,Lafayette,2026-12-30T21:00:00Z,BetOpenly,market,1.0,134.5
-Ohio State,Oregon,2026-12-30T21:00:00Z,FanDuel,book,-9.5,158.5
-Ohio State,Oregon,2026-12-30T21:00:00Z,Novig,market,-9.5,159.5
-Ohio State,Oregon,2026-12-30T21:00:00Z,Polymarket,market,-9.5,159.5
-Ohio State,Oregon,2026-12-30T21:00:00Z,Kalshi,market,-9.5,159.5
-Ohio State,Oregon,2026-12-30T21:00:00Z,BetOnline.ag,book,-9.5,159.0
-Ohio State,Oregon,2026-12-30T21:00:00Z,LowVig.ag,book,-9.5,159.0
-Ohio State,Oregon,2026-12-30T21:00:00Z,DraftKings,book,-9.5,159.5
-Ohio State,Oregon,2026-12-30T21:00:00Z,BetMGM,book,-9.5,159.5
-Ohio State,Oregon,2026-12-30T21:00:00Z,BetUS,book,-9.5,159.0
-Ohio State,Oregon,2026-12-30T21:00:00Z,ProphetX,market,-9.5,158.5
-Ohio State,Oregon,2026-12-30T21:00:00Z,BetRivers,book,-9.5,159.5
-Ohio State,Oregon,2026-12-30T21:00:00Z,MyBookie.ag,book,-9.5,160.0
-Ohio State,Oregon,2026-12-30T21:00:00Z,Bovada,book,-9.5,159.5
-Massachusetts,Akron,2026-12-30T23:00:00Z,BetOnline.ag,book,3.5,152.0
-Massachusetts,Akron,2026-12-30T23:00:00Z,Polymarket,market,4.5,151.5
+DePaul,Seton Hall,2026-12-30T21:00:00Z,BetOpenly,market,-5.5,129.5
+Navy,Lafayette,2026-12-30T21:00:00Z,BetOnline.ag,book,1.0,134.0
+Navy,Lafayette,2026-12-30T21:00:00Z,Kalshi,market,-1.5,134.5
+Navy,Lafayette,2026-12-30T21:00:00Z,Polymarket,market,-1.5,134.5
+Navy,Lafayette,2026-12-30T21:00:00Z,Novig,market,-1.5,134.5
+Navy,Lafayette,2026-12-30T21:00:00Z,LowVig.ag,book,1.0,134.0
+Navy,Lafayette,2026-12-30T21:00:00Z,FanDuel,book,1.5,133.5
+Navy,Lafayette,2026-12-30T21:00:00Z,DraftKings,book,1.5,133.5
+Navy,Lafayette,2026-12-30T21:00:00Z,BetMGM,book,1.5,133.5
+Navy,Lafayette,2026-12-30T21:00:00Z,ProphetX,market,1.5,133.5
+Navy,Lafayette,2026-12-30T21:00:00Z,BetRivers,book,-1.5,133.5
+Navy,Lafayette,2026-12-30T21:00:00Z,Bovada,book,-1.0,134.0
+Ohio State,Oregon,2026-12-30T21:00:00Z,FanDuel,book,-8.5,160.5
+Ohio State,Oregon,2026-12-30T21:00:00Z,Novig,market,-9.5,160.5
+Ohio State,Oregon,2026-12-30T21:00:00Z,Polymarket,market,-9.5,160.5
+Ohio State,Oregon,2026-12-30T21:00:00Z,Kalshi,market,-9.5,161.5
+Ohio State,Oregon,2026-12-30T21:00:00Z,BetOnline.ag,book,-9.5,160.5
+Ohio State,Oregon,2026-12-30T21:00:00Z,LowVig.ag,book,-9.5,160.5
+Ohio State,Oregon,2026-12-30T21:00:00Z,DraftKings,book,-9.5,161.5
+Ohio State,Oregon,2026-12-30T21:00:00Z,BetMGM,book,-9.5,161.5
+Ohio State,Oregon,2026-12-30T21:00:00Z,BetUS,book,-9.5,161.0
+Ohio State,Oregon,2026-12-30T21:00:00Z,ProphetX,market,-8.5,160.5
+Ohio State,Oregon,2026-12-30T21:00:00Z,BetRivers,book,-9.5,160.5
+Ohio State,Oregon,2026-12-30T21:00:00Z,MyBookie.ag,book,-9.0,161.5
+Ohio State,Oregon,2026-12-30T21:00:00Z,Bovada,book,-9.5,161.5
+Massachusetts,Akron,2026-12-30T23:00:00Z,BetOnline.ag,book,3.5,152.5
+Massachusetts,Akron,2026-12-30T23:00:00Z,Polymarket,market,3.5,152.5
 Massachusetts,Akron,2026-12-30T23:00:00Z,Kalshi,market,3.5,151.5
-Massachusetts,Akron,2026-12-30T23:00:00Z,Novig,market,5.5,152.5
-Massachusetts,Akron,2026-12-30T23:00:00Z,LowVig.ag,book,3.5,152.0
-Massachusetts,Akron,2026-12-30T23:00:00Z,FanDuel,book,4.5,151.5
-Massachusetts,Akron,2026-12-30T23:00:00Z,DraftKings,book,3.5,151.5
-Massachusetts,Akron,2026-12-30T23:00:00Z,BetMGM,book,3.5,151.5
-Massachusetts,Akron,2026-12-30T23:00:00Z,BetUS,book,3.5,152.0
-Massachusetts,Akron,2026-12-30T23:00:00Z,ProphetX,market,4.5,151.5
-Massachusetts,Akron,2026-12-30T23:00:00Z,BetRivers,book,3.5,151.5
-Massachusetts,Akron,2026-12-30T23:00:00Z,MyBookie.ag,book,4.0,151.5
-Mercer,East Tennessee State,2026-12-30T23:00:00Z,BetOnline.ag,book,0.0,155.0
+Massachusetts,Akron,2026-12-30T23:00:00Z,Novig,market,3.5,152.5
+Massachusetts,Akron,2026-12-30T23:00:00Z,LowVig.ag,book,3.5,152.5
+Massachusetts,Akron,2026-12-30T23:00:00Z,FanDuel,book,3.5,151.5
+Massachusetts,Akron,2026-12-30T23:00:00Z,DraftKings,book,3.5,152.5
+Massachusetts,Akron,2026-12-30T23:00:00Z,BetMGM,book,3.5,152.5
+Massachusetts,Akron,2026-12-30T23:00:00Z,BetUS,book,3.5,152.5
+Massachusetts,Akron,2026-12-30T23:00:00Z,ProphetX,market,3.5,151.5
+Massachusetts,Akron,2026-12-30T23:00:00Z,BetRivers,book,3.5,152.5
+Massachusetts,Akron,2026-12-30T23:00:00Z,MyBookie.ag,book,3.5,152.0
+Massachusetts,Akron,2026-12-30T23:00:00Z,BetOpenly,market,3.5,152.0
+Mercer,East Tennessee State,2026-12-30T23:00:00Z,BetOnline.ag,book,0.0,154.5
 Mercer,East Tennessee State,2026-12-30T23:00:00Z,Novig,market,-1.5,154.5
 Mercer,East Tennessee State,2026-12-30T23:00:00Z,Kalshi,market,-1.5,153.5
-Mercer,East Tennessee State,2026-12-30T23:00:00Z,Polymarket,market,1.5,154.5
-Mercer,East Tennessee State,2026-12-30T23:00:00Z,LowVig.ag,book,0.0,155.0
-Mercer,East Tennessee State,2026-12-30T23:00:00Z,FanDuel,book,1.5,153.5
-Mercer,East Tennessee State,2026-12-30T23:00:00Z,BetMGM,book,1.5,154.5
-Mercer,East Tennessee State,2026-12-30T23:00:00Z,BetRivers,book,1.5,153.5
-Mercer,East Tennessee State,2026-12-30T23:00:00Z,BetUS,book,0.0,155.0
+Mercer,East Tennessee State,2026-12-30T23:00:00Z,Polymarket,market,-1.5,154.5
+Mercer,East Tennessee State,2026-12-30T23:00:00Z,LowVig.ag,book,0.0,154.5
+Mercer,East Tennessee State,2026-12-30T23:00:00Z,FanDuel,book,-1.5,154.5
+Mercer,East Tennessee State,2026-12-30T23:00:00Z,BetMGM,book,-1.5,154.5
+Mercer,East Tennessee State,2026-12-30T23:00:00Z,BetRivers,book,-1.5,153.5
+Mercer,East Tennessee State,2026-12-30T23:00:00Z,BetUS,book,0.0,154.5
 Mercer,East Tennessee State,2026-12-30T23:00:00Z,DraftKings,book,-1.5,154.5
-Mercer,East Tennessee State,2026-12-30T23:00:00Z,ProphetX,market,1.5,153.5
-Mercer,East Tennessee State,2026-12-30T23:00:00Z,MyBookie.ag,book,-1.0,154.0
+Mercer,East Tennessee State,2026-12-30T23:00:00Z,ProphetX,market,1.5,154.5
+Mercer,East Tennessee State,2026-12-30T23:00:00Z,MyBookie.ag,book,-1.0,154.5
 Mercer,East Tennessee State,2026-12-30T23:00:00Z,Bovada,book,-1.0,154.0
-VMI,Furman,2026-12-30T23:00:00Z,BetOnline.ag,book,7.0,153.0
-VMI,Furman,2026-12-30T23:00:00Z,Polymarket,market,6.5,153.5
+Mercer,East Tennessee State,2026-12-30T23:00:00Z,BetOpenly,market,-1.5,154.5
+VMI,Furman,2026-12-30T23:00:00Z,BetOnline.ag,book,6.5,154.0
+VMI,Furman,2026-12-30T23:00:00Z,Polymarket,market,6.5,154.5
 VMI,Furman,2026-12-30T23:00:00Z,Kalshi,market,6.5,154.5
 VMI,Furman,2026-12-30T23:00:00Z,Novig,market,6.5,154.5
-VMI,Furman,2026-12-30T23:00:00Z,LowVig.ag,book,7.0,153.0
-VMI,Furman,2026-12-30T23:00:00Z,FanDuel,book,7.5,152.5
-VMI,Furman,2026-12-30T23:00:00Z,DraftKings,book,7.5,153.5
-VMI,Furman,2026-12-30T23:00:00Z,BetMGM,book,7.5,153.5
-VMI,Furman,2026-12-30T23:00:00Z,BetRivers,book,6.5,152.5
-VMI,Furman,2026-12-30T23:00:00Z,BetUS,book,7.0,153.0
-VMI,Furman,2026-12-30T23:00:00Z,ProphetX,market,7.5,152.5
-VMI,Furman,2026-12-30T23:00:00Z,MyBookie.ag,book,7.0,153.5
-VMI,Furman,2026-12-30T23:00:00Z,Bovada,book,7.0,154.0
-VMI,Furman,2026-12-30T23:00:00Z,BetOpenly,market,7.0,152.5
-Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,BetOnline.ag,book,1.5,145.0
-Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,Novig,market,1.5,145.5
-Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,Kalshi,market,1.5,144.5
-Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,Polymarket,market,1.5,145.5
-Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,LowVig.ag,book,1.5,145.0
-Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,FanDuel,book,1.5,144.5
-Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,DraftKings,book,1.5,145.5
-Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,BetMGM,book,1.5,145.5
-Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,BetUS,book,1.5,145.0
-Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,ProphetX,market,1.5,144.5
-Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,BetRivers,book,1.5,144.5
-Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,MyBookie.ag,book,1.5,145.5
-Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,Bovada,book,1.0,145.0
-Providence,St. John's,2026-12-30T23:00:00Z,FanDuel,book,4.5,152.5
+VMI,Furman,2026-12-30T23:00:00Z,LowVig.ag,book,6.5,154.0
+VMI,Furman,2026-12-30T23:00:00Z,FanDuel,book,6.5,154.5
+VMI,Furman,2026-12-30T23:00:00Z,DraftKings,book,6.5,154.5
+VMI,Furman,2026-12-30T23:00:00Z,BetMGM,book,6.5,154.5
+VMI,Furman,2026-12-30T23:00:00Z,BetRivers,book,6.5,153.5
+VMI,Furman,2026-12-30T23:00:00Z,BetUS,book,6.5,155.0
+VMI,Furman,2026-12-30T23:00:00Z,ProphetX,market,6.5,154.5
+VMI,Furman,2026-12-30T23:00:00Z,MyBookie.ag,book,6.5,156.0
+VMI,Furman,2026-12-30T23:00:00Z,Bovada,book,6.5,155.0
+VMI,Furman,2026-12-30T23:00:00Z,BetOpenly,market,6.5,155.0
+Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,BetOnline.ag,book,1.5,146.5
+Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,Novig,market,2.5,146.5
+Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,Kalshi,market,1.5,147.5
+Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,Polymarket,market,1.5,146.5
+Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,LowVig.ag,book,1.5,146.5
+Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,FanDuel,book,1.5,146.5
+Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,DraftKings,book,1.5,146.5
+Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,BetMGM,book,1.5,146.5
+Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,BetUS,book,1.5,147.0
+Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,ProphetX,market,1.5,146.5
+Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,BetRivers,book,2.5,146.5
+Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,MyBookie.ag,book,1.5,146.5
+Youngstown State,Northern Illinois,2026-12-30T23:00:00Z,Bovada,book,2.0,147.0
+Providence,St. John's,2026-12-30T23:00:00Z,FanDuel,book,3.5,152.5
 Providence,St. John's,2026-12-30T23:00:00Z,Kalshi,market,3.5,153.5
 Providence,St. John's,2026-12-30T23:00:00Z,Polymarket,market,3.5,153.5
 Providence,St. John's,2026-12-30T23:00:00Z,Novig,market,3.5,153.5
@@ -185,271 +194,266 @@ Providence,St. John's,2026-12-30T23:00:00Z,LowVig.ag,book,3.5,153.0
 Providence,St. John's,2026-12-30T23:00:00Z,DraftKings,book,3.5,153.5
 Providence,St. John's,2026-12-30T23:00:00Z,BetMGM,book,3.5,153.5
 Providence,St. John's,2026-12-30T23:00:00Z,BetUS,book,3.5,153.0
-Providence,St. John's,2026-12-30T23:00:00Z,ProphetX,market,4.5,152.5
-Providence,St. John's,2026-12-30T23:00:00Z,BetRivers,book,2.5,152.5
-Providence,St. John's,2026-12-30T23:00:00Z,MyBookie.ag,book,3.5,153.5
-Providence,St. John's,2026-12-30T23:00:00Z,Bovada,book,3.5,153.0
-Purdue,USC,2026-12-30T23:00:00Z,FanDuel,book,-2.5,144.5
-Purdue,USC,2026-12-30T23:00:00Z,Kalshi,market,-2.5,144.5
+Providence,St. John's,2026-12-30T23:00:00Z,ProphetX,market,3.5,152.5
+Providence,St. John's,2026-12-30T23:00:00Z,BetRivers,book,3.5,153.5
+Providence,St. John's,2026-12-30T23:00:00Z,MyBookie.ag,book,3.5,152.5
+Providence,St. John's,2026-12-30T23:00:00Z,Bovada,book,3.5,153.5
+Purdue,USC,2026-12-30T23:00:00Z,FanDuel,book,-2.5,143.5
+Purdue,USC,2026-12-30T23:00:00Z,Kalshi,market,-2.5,143.5
 Purdue,USC,2026-12-30T23:00:00Z,Polymarket,market,-2.5,144.5
-Purdue,USC,2026-12-30T23:00:00Z,Novig,market,-2.5,144.5
-Purdue,USC,2026-12-30T23:00:00Z,BetOnline.ag,book,-2.5,144.0
-Purdue,USC,2026-12-30T23:00:00Z,LowVig.ag,book,-2.5,144.0
+Purdue,USC,2026-12-30T23:00:00Z,Novig,market,-2.5,143.5
+Purdue,USC,2026-12-30T23:00:00Z,BetOnline.ag,book,-2.5,144.5
+Purdue,USC,2026-12-30T23:00:00Z,LowVig.ag,book,-2.5,144.5
 Purdue,USC,2026-12-30T23:00:00Z,DraftKings,book,-2.5,144.5
-Purdue,USC,2026-12-30T23:00:00Z,BetMGM,book,-2.5,144.5
+Purdue,USC,2026-12-30T23:00:00Z,BetMGM,book,-2.5,143.5
 Purdue,USC,2026-12-30T23:00:00Z,BetUS,book,-2.5,144.0
-Purdue,USC,2026-12-30T23:00:00Z,ProphetX,market,-2.5,144.5
-Purdue,USC,2026-12-30T23:00:00Z,BetRivers,book,-1.5,144.5
-Purdue,USC,2026-12-30T23:00:00Z,MyBookie.ag,book,-3.0,144.5
-Purdue,USC,2026-12-30T23:00:00Z,Bovada,book,-2.5,145.0
-Wofford,Tennessee Tech,2026-12-30T23:00:00Z,BetOnline.ag,book,10.0,175.0
-Wofford,Tennessee Tech,2026-12-30T23:00:00Z,Polymarket,market,10.5,173.5
-Wofford,Tennessee Tech,2026-12-30T23:00:00Z,Kalshi,market,9.5,174.5
-Wofford,Tennessee Tech,2026-12-30T23:00:00Z,Novig,market,10.5,173.5
-Wofford,Tennessee Tech,2026-12-30T23:00:00Z,LowVig.ag,book,10.0,175.0
-Wofford,Tennessee Tech,2026-12-30T23:00:00Z,FanDuel,book,10.5,174.5
-Wofford,Tennessee Tech,2026-12-30T23:00:00Z,DraftKings,book,10.5,174.5
-Wofford,Tennessee Tech,2026-12-30T23:00:00Z,BetMGM,book,10.5,174.5
-Wofford,Tennessee Tech,2026-12-30T23:00:00Z,BetUS,book,10.0,175.0
-Wofford,Tennessee Tech,2026-12-30T23:00:00Z,ProphetX,market,10.5,174.5
-Wofford,Tennessee Tech,2026-12-30T23:00:00Z,BetRivers,book,9.5,174.5
-Wofford,Tennessee Tech,2026-12-30T23:00:00Z,MyBookie.ag,book,10.5,174.5
-Wofford,Tennessee Tech,2026-12-30T23:00:00Z,Bovada,book,10.5,174.0
-Bucknell,Colgate,2026-12-31T00:00:00Z,BetOnline.ag,book,3.5,140.0
+Purdue,USC,2026-12-30T23:00:00Z,ProphetX,market,-2.5,143.5
+Purdue,USC,2026-12-30T23:00:00Z,BetRivers,book,-2.5,144.5
+Purdue,USC,2026-12-30T23:00:00Z,MyBookie.ag,book,-2.5,144.5
+Purdue,USC,2026-12-30T23:00:00Z,Bovada,book,-2.5,144.0
+Wofford,Tennessee Tech,2026-12-30T23:00:00Z,BetOnline.ag,book,11.0,173.5
+Wofford,Tennessee Tech,2026-12-30T23:00:00Z,Polymarket,market,11.5,173.5
+Wofford,Tennessee Tech,2026-12-30T23:00:00Z,Kalshi,market,9.5,172.5
+Wofford,Tennessee Tech,2026-12-30T23:00:00Z,Novig,market,11.5,173.5
+Wofford,Tennessee Tech,2026-12-30T23:00:00Z,LowVig.ag,book,11.0,173.5
+Wofford,Tennessee Tech,2026-12-30T23:00:00Z,FanDuel,book,11.5,173.5
+Wofford,Tennessee Tech,2026-12-30T23:00:00Z,DraftKings,book,11.5,173.5
+Wofford,Tennessee Tech,2026-12-30T23:00:00Z,BetMGM,book,10.5,173.5
+Wofford,Tennessee Tech,2026-12-30T23:00:00Z,BetUS,book,11.0,173.0
+Wofford,Tennessee Tech,2026-12-30T23:00:00Z,ProphetX,market,11.5,173.5
+Wofford,Tennessee Tech,2026-12-30T23:00:00Z,MyBookie.ag,book,11.5,173.5
+Wofford,Tennessee Tech,2026-12-30T23:00:00Z,Bovada,book,11.0,173.0
+Wofford,Tennessee Tech,2026-12-30T23:00:00Z,BetOpenly,market,11.0,173.0
+Bucknell,Colgate,2026-12-31T00:00:00Z,BetOnline.ag,book,2.5,138.0
 Bucknell,Colgate,2026-12-31T00:00:00Z,Kalshi,market,3.5,139.5
-Bucknell,Colgate,2026-12-31T00:00:00Z,Polymarket,market,3.5,139.5
-Bucknell,Colgate,2026-12-31T00:00:00Z,Novig,market,3.5,139.5
-Bucknell,Colgate,2026-12-31T00:00:00Z,LowVig.ag,book,3.5,140.0
-Bucknell,Colgate,2026-12-31T00:00:00Z,FanDuel,book,3.5,138.5
-Bucknell,Colgate,2026-12-31T00:00:00Z,DraftKings,book,3.5,138.5
-Bucknell,Colgate,2026-12-31T00:00:00Z,BetMGM,book,3.5,139.5
-Bucknell,Colgate,2026-12-31T00:00:00Z,ProphetX,market,3.5,138.5
+Bucknell,Colgate,2026-12-31T00:00:00Z,Polymarket,market,2.5,138.5
+Bucknell,Colgate,2026-12-31T00:00:00Z,Novig,market,2.5,138.5
+Bucknell,Colgate,2026-12-31T00:00:00Z,LowVig.ag,book,2.5,138.0
+Bucknell,Colgate,2026-12-31T00:00:00Z,FanDuel,book,2.5,137.5
+Bucknell,Colgate,2026-12-31T00:00:00Z,DraftKings,book,2.5,138.5
+Bucknell,Colgate,2026-12-31T00:00:00Z,BetMGM,book,2.5,138.5
+Bucknell,Colgate,2026-12-31T00:00:00Z,ProphetX,market,2.5,137.5
 Bucknell,Colgate,2026-12-31T00:00:00Z,BetRivers,book,2.5,138.5
-Bucknell,Colgate,2026-12-31T00:00:00Z,Bovada,book,3.5,138.5
-Cleveland State,Wright State,2026-12-31T00:00:00Z,BetOnline.ag,book,12.0,150.0
+Bucknell,Colgate,2026-12-31T00:00:00Z,Bovada,book,2.5,138.0
+Cleveland State,Wright State,2026-12-31T00:00:00Z,BetOnline.ag,book,11.5,149.5
 Cleveland State,Wright State,2026-12-31T00:00:00Z,Kalshi,market,10.5,150.5
 Cleveland State,Wright State,2026-12-31T00:00:00Z,Polymarket,market,11.5,149.5
-Cleveland State,Wright State,2026-12-31T00:00:00Z,Novig,market,11.5,149.5
-Cleveland State,Wright State,2026-12-31T00:00:00Z,LowVig.ag,book,12.0,150.0
+Cleveland State,Wright State,2026-12-31T00:00:00Z,Novig,market,11.5,150.5
+Cleveland State,Wright State,2026-12-31T00:00:00Z,LowVig.ag,book,11.5,149.5
 Cleveland State,Wright State,2026-12-31T00:00:00Z,FanDuel,book,11.5,149.5
 Cleveland State,Wright State,2026-12-31T00:00:00Z,DraftKings,book,11.5,149.5
 Cleveland State,Wright State,2026-12-31T00:00:00Z,BetMGM,book,11.5,149.5
-Cleveland State,Wright State,2026-12-31T00:00:00Z,BetUS,book,12.0,150.0
+Cleveland State,Wright State,2026-12-31T00:00:00Z,BetUS,book,11.5,149.5
 Cleveland State,Wright State,2026-12-31T00:00:00Z,ProphetX,market,11.5,149.5
-Cleveland State,Wright State,2026-12-31T00:00:00Z,BetRivers,book,10.5,149.5
+Cleveland State,Wright State,2026-12-31T00:00:00Z,BetRivers,book,11.5,149.5
 Cleveland State,Wright State,2026-12-31T00:00:00Z,MyBookie.ag,book,11.5,149.5
 Cleveland State,Wright State,2026-12-31T00:00:00Z,Bovada,book,11.5,150.0
-Duquesne,Davidson,2026-12-31T00:00:00Z,BetOnline.ag,book,3.0,136.5
+Duquesne,Davidson,2026-12-31T00:00:00Z,BetOnline.ag,book,3.5,136.5
 Duquesne,Davidson,2026-12-31T00:00:00Z,Polymarket,market,3.5,136.5
-Duquesne,Davidson,2026-12-31T00:00:00Z,Kalshi,market,2.5,135.5
+Duquesne,Davidson,2026-12-31T00:00:00Z,Kalshi,market,2.5,137.5
 Duquesne,Davidson,2026-12-31T00:00:00Z,Novig,market,3.5,136.5
-Duquesne,Davidson,2026-12-31T00:00:00Z,LowVig.ag,book,3.0,136.5
+Duquesne,Davidson,2026-12-31T00:00:00Z,LowVig.ag,book,3.5,136.5
 Duquesne,Davidson,2026-12-31T00:00:00Z,FanDuel,book,3.5,136.5
 Duquesne,Davidson,2026-12-31T00:00:00Z,DraftKings,book,3.5,136.5
 Duquesne,Davidson,2026-12-31T00:00:00Z,BetMGM,book,3.5,136.5
-Duquesne,Davidson,2026-12-31T00:00:00Z,BetRivers,book,2.5,137.5
-Duquesne,Davidson,2026-12-31T00:00:00Z,BetUS,book,3.0,136.5
+Duquesne,Davidson,2026-12-31T00:00:00Z,BetRivers,book,3.5,137.5
+Duquesne,Davidson,2026-12-31T00:00:00Z,BetUS,book,3.5,136.5
 Duquesne,Davidson,2026-12-31T00:00:00Z,ProphetX,market,3.5,136.5
-Duquesne,Davidson,2026-12-31T00:00:00Z,MyBookie.ag,book,3.0,137.0
-Duquesne,Davidson,2026-12-31T00:00:00Z,Bovada,book,3.5,136.5
-Dayton,La Salle,2026-12-31T00:00:00Z,BetOnline.ag,book,-11.0,143.0
-Dayton,La Salle,2026-12-31T00:00:00Z,Polymarket,market,-10.5,143.5
+Duquesne,Davidson,2026-12-31T00:00:00Z,MyBookie.ag,book,3.5,137.0
+Duquesne,Davidson,2026-12-31T00:00:00Z,Bovada,book,4.0,136.5
+Dayton,La Salle,2026-12-31T00:00:00Z,BetOnline.ag,book,-11.0,143.5
+Dayton,La Salle,2026-12-31T00:00:00Z,Polymarket,market,-10.5,144.5
 Dayton,La Salle,2026-12-31T00:00:00Z,Kalshi,market,-10.5,143.5
-Dayton,La Salle,2026-12-31T00:00:00Z,Novig,market,-10.5,143.5
-Dayton,La Salle,2026-12-31T00:00:00Z,LowVig.ag,book,-11.0,143.0
-Dayton,La Salle,2026-12-31T00:00:00Z,FanDuel,book,-10.5,142.5
-Dayton,La Salle,2026-12-31T00:00:00Z,DraftKings,book,-10.5,142.5
-Dayton,La Salle,2026-12-31T00:00:00Z,BetMGM,book,-10.5,142.5
-Dayton,La Salle,2026-12-31T00:00:00Z,BetUS,book,-11.0,143.0
-Dayton,La Salle,2026-12-31T00:00:00Z,ProphetX,market,-10.5,142.5
-Dayton,La Salle,2026-12-31T00:00:00Z,BetRivers,book,-11.5,143.5
-Dayton,La Salle,2026-12-31T00:00:00Z,MyBookie.ag,book,-11.0,143.0
-Dayton,La Salle,2026-12-31T00:00:00Z,Bovada,book,-11.0,142.5
-Dayton,La Salle,2026-12-31T00:00:00Z,BetOpenly,market,-11.0,142.5
-Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,BetOnline.ag,book,4.0,153.5
-Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,Novig,market,3.5,153.5
+Dayton,La Salle,2026-12-31T00:00:00Z,Novig,market,-10.5,144.5
+Dayton,La Salle,2026-12-31T00:00:00Z,LowVig.ag,book,-11.0,143.5
+Dayton,La Salle,2026-12-31T00:00:00Z,FanDuel,book,-10.5,144.5
+Dayton,La Salle,2026-12-31T00:00:00Z,DraftKings,book,-10.5,144.5
+Dayton,La Salle,2026-12-31T00:00:00Z,BetMGM,book,-10.5,144.5
+Dayton,La Salle,2026-12-31T00:00:00Z,BetUS,book,-10.5,144.0
+Dayton,La Salle,2026-12-31T00:00:00Z,ProphetX,market,-10.5,144.5
+Dayton,La Salle,2026-12-31T00:00:00Z,BetRivers,book,-10.5,144.5
+Dayton,La Salle,2026-12-31T00:00:00Z,MyBookie.ag,book,-11.0,144.5
+Dayton,La Salle,2026-12-31T00:00:00Z,Bovada,book,-10.5,144.0
+Dayton,La Salle,2026-12-31T00:00:00Z,BetOpenly,market,-10.5,144.5
+Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,BetOnline.ag,book,2.5,153.5
+Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,Novig,market,2.5,154.5
 Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,Kalshi,market,3.5,154.5
-Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,Polymarket,market,3.5,154.5
-Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,LowVig.ag,book,4.0,153.5
-Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,FanDuel,book,4.5,152.5
-Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,DraftKings,book,3.5,152.5
-Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,BetMGM,book,3.5,153.5
-Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,BetUS,book,4.0,153.5
-Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,ProphetX,market,4.5,152.5
-Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,BetRivers,book,4.5,152.5
-Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,MyBookie.ag,book,4.0,153.0
-Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,Bovada,book,4.0,153.0
-Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,BetOpenly,market,4.0,152.5
-Fordham,Saint Louis,2026-12-31T00:00:00Z,BetOnline.ag,book,5.5,154.5
-Fordham,Saint Louis,2026-12-31T00:00:00Z,Polymarket,market,5.5,154.5
-Fordham,Saint Louis,2026-12-31T00:00:00Z,Kalshi,market,5.5,154.5
-Fordham,Saint Louis,2026-12-31T00:00:00Z,Novig,market,5.5,154.5
-Fordham,Saint Louis,2026-12-31T00:00:00Z,LowVig.ag,book,5.5,154.5
+Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,Polymarket,market,2.5,154.5
+Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,LowVig.ag,book,2.5,153.5
+Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,FanDuel,book,2.5,153.5
+Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,DraftKings,book,2.5,153.5
+Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,BetMGM,book,2.5,153.5
+Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,BetUS,book,2.5,153.5
+Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,ProphetX,market,2.5,153.5
+Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,BetRivers,book,2.5,153.5
+Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,MyBookie.ag,book,2.5,153.5
+Detroit Mercy,Milwaukee,2026-12-31T00:00:00Z,Bovada,book,2.5,154.5
+Fordham,Saint Louis,2026-12-31T00:00:00Z,BetOnline.ag,book,5.0,153.0
+Fordham,Saint Louis,2026-12-31T00:00:00Z,Polymarket,market,5.5,152.5
+Fordham,Saint Louis,2026-12-31T00:00:00Z,Kalshi,market,5.5,152.5
+Fordham,Saint Louis,2026-12-31T00:00:00Z,Novig,market,4.5,152.5
+Fordham,Saint Louis,2026-12-31T00:00:00Z,LowVig.ag,book,5.0,153.0
 Fordham,Saint Louis,2026-12-31T00:00:00Z,FanDuel,book,5.5,153.5
-Fordham,Saint Louis,2026-12-31T00:00:00Z,DraftKings,book,5.5,154.5
-Fordham,Saint Louis,2026-12-31T00:00:00Z,BetMGM,book,5.5,154.5
-Fordham,Saint Louis,2026-12-31T00:00:00Z,BetUS,book,5.5,154.5
+Fordham,Saint Louis,2026-12-31T00:00:00Z,DraftKings,book,4.5,152.5
+Fordham,Saint Louis,2026-12-31T00:00:00Z,BetMGM,book,4.5,153.5
+Fordham,Saint Louis,2026-12-31T00:00:00Z,BetUS,book,5.0,153.0
 Fordham,Saint Louis,2026-12-31T00:00:00Z,ProphetX,market,5.5,153.5
-Fordham,Saint Louis,2026-12-31T00:00:00Z,BetRivers,book,5.5,154.5
-Fordham,Saint Louis,2026-12-31T00:00:00Z,MyBookie.ag,book,5.5,154.5
-Fordham,Saint Louis,2026-12-31T00:00:00Z,Bovada,book,5.5,154.5
-Fordham,Saint Louis,2026-12-31T00:00:00Z,BetOpenly,market,5.5,153.5
-George Mason,Richmond,2026-12-31T00:00:00Z,BetOnline.ag,book,-8.5,144.5
-George Mason,Richmond,2026-12-31T00:00:00Z,Kalshi,market,-8.5,144.5
-George Mason,Richmond,2026-12-31T00:00:00Z,Polymarket,market,-8.5,144.5
-George Mason,Richmond,2026-12-31T00:00:00Z,Novig,market,-8.5,144.5
-George Mason,Richmond,2026-12-31T00:00:00Z,LowVig.ag,book,-8.5,144.5
-George Mason,Richmond,2026-12-31T00:00:00Z,FanDuel,book,-8.5,144.5
-George Mason,Richmond,2026-12-31T00:00:00Z,DraftKings,book,-9.5,144.5
-George Mason,Richmond,2026-12-31T00:00:00Z,BetMGM,book,-8.5,144.5
-George Mason,Richmond,2026-12-31T00:00:00Z,BetRivers,book,-6.5,142.5
-George Mason,Richmond,2026-12-31T00:00:00Z,BetUS,book,-8.5,144.5
-George Mason,Richmond,2026-12-31T00:00:00Z,ProphetX,market,-8.5,144.5
-George Mason,Richmond,2026-12-31T00:00:00Z,MyBookie.ag,book,-8.5,144.5
-George Mason,Richmond,2026-12-31T00:00:00Z,Bovada,book,-9.0,144.0
-Oakland,Green Bay,2026-12-31T00:00:00Z,BetOnline.ag,book,-3.0,150.5
+Fordham,Saint Louis,2026-12-31T00:00:00Z,BetRivers,book,5.5,155.5
+Fordham,Saint Louis,2026-12-31T00:00:00Z,MyBookie.ag,book,5.0,153.5
+Fordham,Saint Louis,2026-12-31T00:00:00Z,Bovada,book,5.0,153.0
+George Mason,Richmond,2026-12-31T00:00:00Z,BetOnline.ag,book,-9.0,143.0
+George Mason,Richmond,2026-12-31T00:00:00Z,Kalshi,market,-8.5,142.5
+George Mason,Richmond,2026-12-31T00:00:00Z,Polymarket,market,-8.5,143.5
+George Mason,Richmond,2026-12-31T00:00:00Z,Novig,market,-8.5,142.5
+George Mason,Richmond,2026-12-31T00:00:00Z,LowVig.ag,book,-9.0,143.0
+George Mason,Richmond,2026-12-31T00:00:00Z,FanDuel,book,-8.5,142.5
+George Mason,Richmond,2026-12-31T00:00:00Z,DraftKings,book,-8.5,142.5
+George Mason,Richmond,2026-12-31T00:00:00Z,BetMGM,book,-8.5,142.5
+George Mason,Richmond,2026-12-31T00:00:00Z,BetRivers,book,-8.5,143.5
+George Mason,Richmond,2026-12-31T00:00:00Z,BetUS,book,-9.0,142.5
+George Mason,Richmond,2026-12-31T00:00:00Z,ProphetX,market,-8.5,142.5
+George Mason,Richmond,2026-12-31T00:00:00Z,MyBookie.ag,book,-9.0,143.5
+George Mason,Richmond,2026-12-31T00:00:00Z,Bovada,book,-9.0,143.0
+Oakland,Green Bay,2026-12-31T00:00:00Z,BetOnline.ag,book,-3.0,150.0
 Oakland,Green Bay,2026-12-31T00:00:00Z,Kalshi,market,-2.5,150.5
-Oakland,Green Bay,2026-12-31T00:00:00Z,Polymarket,market,-2.5,149.5
-Oakland,Green Bay,2026-12-31T00:00:00Z,Novig,market,-3.5,149.5
-Oakland,Green Bay,2026-12-31T00:00:00Z,LowVig.ag,book,-3.0,150.5
+Oakland,Green Bay,2026-12-31T00:00:00Z,Polymarket,market,-2.5,150.5
+Oakland,Green Bay,2026-12-31T00:00:00Z,Novig,market,-2.5,150.5
+Oakland,Green Bay,2026-12-31T00:00:00Z,LowVig.ag,book,-3.0,150.0
 Oakland,Green Bay,2026-12-31T00:00:00Z,FanDuel,book,-2.5,149.5
-Oakland,Green Bay,2026-12-31T00:00:00Z,DraftKings,book,-3.5,149.5
-Oakland,Green Bay,2026-12-31T00:00:00Z,BetMGM,book,-3.5,149.5
+Oakland,Green Bay,2026-12-31T00:00:00Z,DraftKings,book,-3.5,150.5
+Oakland,Green Bay,2026-12-31T00:00:00Z,BetMGM,book,-3.5,150.5
 Oakland,Green Bay,2026-12-31T00:00:00Z,BetRivers,book,-2.5,149.5
-Oakland,Green Bay,2026-12-31T00:00:00Z,BetUS,book,-3.0,150.5
+Oakland,Green Bay,2026-12-31T00:00:00Z,BetUS,book,-3.0,150.0
 Oakland,Green Bay,2026-12-31T00:00:00Z,ProphetX,market,-2.5,149.5
-Oakland,Green Bay,2026-12-31T00:00:00Z,MyBookie.ag,book,-3.0,150.0
-Oakland,Green Bay,2026-12-31T00:00:00Z,Bovada,book,-3.0,149.5
+Oakland,Green Bay,2026-12-31T00:00:00Z,MyBookie.ag,book,-3.0,150.5
+Oakland,Green Bay,2026-12-31T00:00:00Z,Bovada,book,-3.0,150.0
 Saint Joseph's,Rhode Island,2026-12-31T00:00:00Z,BetOnline.ag,book,-7.0,141.5
 Saint Joseph's,Rhode Island,2026-12-31T00:00:00Z,Kalshi,market,-6.5,141.5
-Saint Joseph's,Rhode Island,2026-12-31T00:00:00Z,Polymarket,market,-6.5,142.5
+Saint Joseph's,Rhode Island,2026-12-31T00:00:00Z,Polymarket,market,-6.5,141.5
 Saint Joseph's,Rhode Island,2026-12-31T00:00:00Z,Novig,market,-6.5,141.5
 Saint Joseph's,Rhode Island,2026-12-31T00:00:00Z,LowVig.ag,book,-7.0,141.5
 Saint Joseph's,Rhode Island,2026-12-31T00:00:00Z,FanDuel,book,-6.5,141.5
-Saint Joseph's,Rhode Island,2026-12-31T00:00:00Z,DraftKings,book,-7.5,142.5
-Saint Joseph's,Rhode Island,2026-12-31T00:00:00Z,BetMGM,book,-6.5,142.5
+Saint Joseph's,Rhode Island,2026-12-31T00:00:00Z,DraftKings,book,-6.5,141.5
+Saint Joseph's,Rhode Island,2026-12-31T00:00:00Z,BetMGM,book,-6.5,141.5
 Saint Joseph's,Rhode Island,2026-12-31T00:00:00Z,BetUS,book,-7.0,141.5
 Saint Joseph's,Rhode Island,2026-12-31T00:00:00Z,ProphetX,market,-6.5,141.5
-Saint Joseph's,Rhode Island,2026-12-31T00:00:00Z,BetRivers,book,-4.5,144.5
-Saint Joseph's,Rhode Island,2026-12-31T00:00:00Z,MyBookie.ag,book,-7.0,142.5
+Saint Joseph's,Rhode Island,2026-12-31T00:00:00Z,BetRivers,book,-6.5,143.5
+Saint Joseph's,Rhode Island,2026-12-31T00:00:00Z,MyBookie.ag,book,-7.0,142.0
 Saint Joseph's,Rhode Island,2026-12-31T00:00:00Z,Bovada,book,-7.0,142.0
-Saint Joseph's,Rhode Island,2026-12-31T00:00:00Z,BetOpenly,market,-7.0,142.0
-UNC Greensboro,The Citadel,2026-12-31T00:00:00Z,BetOnline.ag,book,-7.0,142.5
+UNC Greensboro,The Citadel,2026-12-31T00:00:00Z,BetOnline.ag,book,-7.0,142.0
 UNC Greensboro,The Citadel,2026-12-31T00:00:00Z,Kalshi,market,-7.5,141.5
-UNC Greensboro,The Citadel,2026-12-31T00:00:00Z,Polymarket,market,-6.5,142.5
-UNC Greensboro,The Citadel,2026-12-31T00:00:00Z,Novig,market,-6.5,142.5
-UNC Greensboro,The Citadel,2026-12-31T00:00:00Z,LowVig.ag,book,-7.0,142.5
-UNC Greensboro,The Citadel,2026-12-31T00:00:00Z,FanDuel,book,-6.5,141.5
-UNC Greensboro,The Citadel,2026-12-31T00:00:00Z,DraftKings,book,-6.5,142.5
-UNC Greensboro,The Citadel,2026-12-31T00:00:00Z,BetMGM,book,-6.5,141.5
-UNC Greensboro,The Citadel,2026-12-31T00:00:00Z,BetUS,book,-7.0,142.5
-UNC Greensboro,The Citadel,2026-12-31T00:00:00Z,ProphetX,market,-6.5,141.5
-UNC Greensboro,The Citadel,2026-12-31T00:00:00Z,BetRivers,book,-5.5,141.5
-UNC Greensboro,The Citadel,2026-12-31T00:00:00Z,MyBookie.ag,book,-7.0,141.5
-UNC Greensboro,The Citadel,2026-12-31T00:00:00Z,Bovada,book,-6.5,141.5
+UNC Greensboro,The Citadel,2026-12-31T00:00:00Z,Polymarket,market,-7.5,141.5
+UNC Greensboro,The Citadel,2026-12-31T00:00:00Z,Novig,market,-6.5,141.5
+UNC Greensboro,The Citadel,2026-12-31T00:00:00Z,LowVig.ag,book,-7.0,142.0
+UNC Greensboro,The Citadel,2026-12-31T00:00:00Z,FanDuel,book,-7.5,141.5
+UNC Greensboro,The Citadel,2026-12-31T00:00:00Z,DraftKings,book,-7.5,141.5
+UNC Greensboro,The Citadel,2026-12-31T00:00:00Z,BetMGM,book,-7.5,141.5
+UNC Greensboro,The Citadel,2026-12-31T00:00:00Z,BetUS,book,-7.0,142.0
+UNC Greensboro,The Citadel,2026-12-31T00:00:00Z,ProphetX,market,-7.5,141.5
+UNC Greensboro,The Citadel,2026-12-31T00:00:00Z,BetRivers,book,-7.5,141.5
+UNC Greensboro,The Citadel,2026-12-31T00:00:00Z,MyBookie.ag,book,-7.0,142.0
+UNC Greensboro,The Citadel,2026-12-31T00:00:00Z,Bovada,book,-7.5,141.5
 Georgia Tech,Duke,2026-12-31T00:30:00Z,FanDuel,book,20.5,154.5
-Georgia Tech,Duke,2026-12-31T00:30:00Z,Polymarket,market,20.5,154.5
-Georgia Tech,Duke,2026-12-31T00:30:00Z,Kalshi,market,20.5,154.5
-Georgia Tech,Duke,2026-12-31T00:30:00Z,Novig,market,20.5,154.5
+Georgia Tech,Duke,2026-12-31T00:30:00Z,Polymarket,market,20.5,153.5
+Georgia Tech,Duke,2026-12-31T00:30:00Z,Kalshi,market,20.5,153.5
+Georgia Tech,Duke,2026-12-31T00:30:00Z,Novig,market,19.5,153.5
 Georgia Tech,Duke,2026-12-31T00:30:00Z,LowVig.ag,book,20.5,154.0
 Georgia Tech,Duke,2026-12-31T00:30:00Z,BetOnline.ag,book,20.5,154.0
 Georgia Tech,Duke,2026-12-31T00:30:00Z,DraftKings,book,20.5,154.5
 Georgia Tech,Duke,2026-12-31T00:30:00Z,BetMGM,book,20.5,154.5
 Georgia Tech,Duke,2026-12-31T00:30:00Z,BetUS,book,20.5,154.0
-Georgia Tech,Duke,2026-12-31T00:30:00Z,BetRivers,book,17.5,154.5
+Georgia Tech,Duke,2026-12-31T00:30:00Z,BetRivers,book,19.5,155.5
 Georgia Tech,Duke,2026-12-31T00:30:00Z,ProphetX,market,20.5,154.5
-Georgia Tech,Duke,2026-12-31T00:30:00Z,MyBookie.ag,book,20.0,154.5
-Georgia Tech,Duke,2026-12-31T00:30:00Z,Bovada,book,20.0,155.0
-UAB,Tulane,2026-12-31T00:30:00Z,BetOnline.ag,book,-5.0,151.0
-UAB,Tulane,2026-12-31T00:30:00Z,Kalshi,market,-4.5,152.5
-UAB,Tulane,2026-12-31T00:30:00Z,Polymarket,market,-4.5,151.5
-UAB,Tulane,2026-12-31T00:30:00Z,Novig,market,-4.5,151.5
-UAB,Tulane,2026-12-31T00:30:00Z,LowVig.ag,book,-5.0,151.0
-UAB,Tulane,2026-12-31T00:30:00Z,FanDuel,book,-4.5,151.5
-UAB,Tulane,2026-12-31T00:30:00Z,DraftKings,book,-4.5,151.5
-UAB,Tulane,2026-12-31T00:30:00Z,BetMGM,book,-4.5,151.5
-UAB,Tulane,2026-12-31T00:30:00Z,BetUS,book,-5.0,151.0
-UAB,Tulane,2026-12-31T00:30:00Z,ProphetX,market,-4.5,151.5
-UAB,Tulane,2026-12-31T00:30:00Z,BetRivers,book,-4.5,152.5
-UAB,Tulane,2026-12-31T00:30:00Z,MyBookie.ag,book,-5.0,152.0
-UAB,Tulane,2026-12-31T00:30:00Z,Bovada,book,-4.5,151.5
-UAB,Tulane,2026-12-31T00:30:00Z,BetOpenly,market,-5.0,151.5
-Wisconsin,Colorado State,2026-12-31T01:00:00Z,BetOnline.ag,book,-11.0,149.0
-Wisconsin,Colorado State,2026-12-31T01:00:00Z,Kalshi,market,-10.5,149.5
-Wisconsin,Colorado State,2026-12-31T01:00:00Z,Novig,market,-11.5,148.5
+Georgia Tech,Duke,2026-12-31T00:30:00Z,MyBookie.ag,book,20.5,154.5
+Georgia Tech,Duke,2026-12-31T00:30:00Z,Bovada,book,20.0,154.0
+UAB,Tulane,2026-12-31T00:30:00Z,BetOnline.ag,book,-5.0,150.0
+UAB,Tulane,2026-12-31T00:30:00Z,Kalshi,market,-4.5,150.5
+UAB,Tulane,2026-12-31T00:30:00Z,Polymarket,market,-4.5,149.5
+UAB,Tulane,2026-12-31T00:30:00Z,Novig,market,-4.5,149.5
+UAB,Tulane,2026-12-31T00:30:00Z,LowVig.ag,book,-5.0,150.0
+UAB,Tulane,2026-12-31T00:30:00Z,FanDuel,book,-4.5,150.5
+UAB,Tulane,2026-12-31T00:30:00Z,DraftKings,book,-4.5,150.5
+UAB,Tulane,2026-12-31T00:30:00Z,BetMGM,book,-4.5,150.5
+UAB,Tulane,2026-12-31T00:30:00Z,BetUS,book,-5.0,149.5
+UAB,Tulane,2026-12-31T00:30:00Z,ProphetX,market,-4.5,150.5
+UAB,Tulane,2026-12-31T00:30:00Z,BetRivers,book,-4.5,149.5
+UAB,Tulane,2026-12-31T00:30:00Z,MyBookie.ag,book,-5.0,150.5
+UAB,Tulane,2026-12-31T00:30:00Z,Bovada,book,-4.5,149.5
+Wisconsin,Colorado State,2026-12-31T01:00:00Z,BetOnline.ag,book,-10.5,148.0
+Wisconsin,Colorado State,2026-12-31T01:00:00Z,Kalshi,market,-10.5,148.5
+Wisconsin,Colorado State,2026-12-31T01:00:00Z,Novig,market,-11.5,147.5
 Wisconsin,Colorado State,2026-12-31T01:00:00Z,Polymarket,market,-10.5,148.5
-Wisconsin,Colorado State,2026-12-31T01:00:00Z,LowVig.ag,book,-11.0,149.0
+Wisconsin,Colorado State,2026-12-31T01:00:00Z,LowVig.ag,book,-10.5,148.0
 Wisconsin,Colorado State,2026-12-31T01:00:00Z,FanDuel,book,-10.5,148.5
-Wisconsin,Colorado State,2026-12-31T01:00:00Z,DraftKings,book,-10.5,149.5
+Wisconsin,Colorado State,2026-12-31T01:00:00Z,DraftKings,book,-10.5,148.5
 Wisconsin,Colorado State,2026-12-31T01:00:00Z,BetMGM,book,-10.5,148.5
-Wisconsin,Colorado State,2026-12-31T01:00:00Z,BetUS,book,-11.0,149.0
+Wisconsin,Colorado State,2026-12-31T01:00:00Z,BetUS,book,-10.5,148.0
 Wisconsin,Colorado State,2026-12-31T01:00:00Z,ProphetX,market,-10.5,148.5
-Wisconsin,Colorado State,2026-12-31T01:00:00Z,BetRivers,book,-9.5,149.5
-Wisconsin,Colorado State,2026-12-31T01:00:00Z,MyBookie.ag,book,-10.5,148.5
-Wisconsin,Colorado State,2026-12-31T01:00:00Z,Bovada,book,-11.0,149.0
-Georgetown,Xavier,2026-12-31T01:00:00Z,FanDuel,book,2.5,159.5
-Georgetown,Xavier,2026-12-31T01:00:00Z,Polymarket,market,2.5,158.5
-Georgetown,Xavier,2026-12-31T01:00:00Z,Novig,market,1.5,159.5
-Georgetown,Xavier,2026-12-31T01:00:00Z,Kalshi,market,2.5,158.5
-Georgetown,Xavier,2026-12-31T01:00:00Z,LowVig.ag,book,3.0,158.5
-Georgetown,Xavier,2026-12-31T01:00:00Z,BetOnline.ag,book,3.0,158.5
-Georgetown,Xavier,2026-12-31T01:00:00Z,DraftKings,book,2.5,158.5
-Georgetown,Xavier,2026-12-31T01:00:00Z,BetMGM,book,1.5,159.5
-Georgetown,Xavier,2026-12-31T01:00:00Z,BetUS,book,3.0,158.5
-Georgetown,Xavier,2026-12-31T01:00:00Z,ProphetX,market,2.5,159.5
-Georgetown,Xavier,2026-12-31T01:00:00Z,MyBookie.ag,book,2.0,159.0
+Wisconsin,Colorado State,2026-12-31T01:00:00Z,BetRivers,book,-10.5,148.5
+Wisconsin,Colorado State,2026-12-31T01:00:00Z,MyBookie.ag,book,-10.5,149.0
+Wisconsin,Colorado State,2026-12-31T01:00:00Z,Bovada,book,-11.0,148.5
+Georgetown,Xavier,2026-12-31T01:00:00Z,FanDuel,book,1.5,158.5
+Georgetown,Xavier,2026-12-31T01:00:00Z,Polymarket,market,1.5,158.5
+Georgetown,Xavier,2026-12-31T01:00:00Z,Novig,market,1.5,157.5
+Georgetown,Xavier,2026-12-31T01:00:00Z,Kalshi,market,1.5,158.5
+Georgetown,Xavier,2026-12-31T01:00:00Z,LowVig.ag,book,1.5,158.5
+Georgetown,Xavier,2026-12-31T01:00:00Z,BetOnline.ag,book,1.5,158.5
+Georgetown,Xavier,2026-12-31T01:00:00Z,DraftKings,book,1.5,158.5
+Georgetown,Xavier,2026-12-31T01:00:00Z,BetMGM,book,1.5,158.5
+Georgetown,Xavier,2026-12-31T01:00:00Z,BetUS,book,1.5,158.5
+Georgetown,Xavier,2026-12-31T01:00:00Z,ProphetX,market,1.5,158.5
+Georgetown,Xavier,2026-12-31T01:00:00Z,MyBookie.ag,book,1.5,158.5
 Georgetown,Xavier,2026-12-31T01:00:00Z,BetRivers,book,1.5,158.5
-Georgetown,Xavier,2026-12-31T01:00:00Z,Bovada,book,2.0,158.5
+Georgetown,Xavier,2026-12-31T01:00:00Z,Bovada,book,1.5,158.5
 Virginia Tech,Louisville,2026-12-31T01:00:00Z,FanDuel,book,1.5,147.5
-Virginia Tech,Louisville,2026-12-31T01:00:00Z,Kalshi,market,1.5,147.5
-Virginia Tech,Louisville,2026-12-31T01:00:00Z,Novig,market,1.5,147.5
+Virginia Tech,Louisville,2026-12-31T01:00:00Z,Kalshi,market,1.5,146.5
+Virginia Tech,Louisville,2026-12-31T01:00:00Z,Novig,market,1.5,146.5
 Virginia Tech,Louisville,2026-12-31T01:00:00Z,Polymarket,market,1.5,147.5
-Virginia Tech,Louisville,2026-12-31T01:00:00Z,LowVig.ag,book,1.5,147.0
-Virginia Tech,Louisville,2026-12-31T01:00:00Z,BetOnline.ag,book,1.5,147.0
-Virginia Tech,Louisville,2026-12-31T01:00:00Z,DraftKings,book,1.5,147.5
-Virginia Tech,Louisville,2026-12-31T01:00:00Z,BetMGM,book,1.5,147.5
-Virginia Tech,Louisville,2026-12-31T01:00:00Z,BetUS,book,1.5,147.0
+Virginia Tech,Louisville,2026-12-31T01:00:00Z,LowVig.ag,book,1.5,146.0
+Virginia Tech,Louisville,2026-12-31T01:00:00Z,BetOnline.ag,book,1.5,146.0
+Virginia Tech,Louisville,2026-12-31T01:00:00Z,DraftKings,book,1.5,146.5
+Virginia Tech,Louisville,2026-12-31T01:00:00Z,BetMGM,book,1.5,146.5
+Virginia Tech,Louisville,2026-12-31T01:00:00Z,BetUS,book,1.5,146.0
 Virginia Tech,Louisville,2026-12-31T01:00:00Z,ProphetX,market,1.5,147.5
-Virginia Tech,Louisville,2026-12-31T01:00:00Z,MyBookie.ag,book,1.5,147.5
+Virginia Tech,Louisville,2026-12-31T01:00:00Z,MyBookie.ag,book,1.5,146.5
 Virginia Tech,Louisville,2026-12-31T01:00:00Z,BetRivers,book,1.5,147.5
 Virginia Tech,Louisville,2026-12-31T01:00:00Z,Bovada,book,1.5,147.5
-Virginia Tech,Louisville,2026-12-31T01:00:00Z,BetOpenly,market,1.5,147.5
-Tulsa,South Florida,2026-12-31T01:00:00Z,BetOnline.ag,book,-3.5,156.5
+Tulsa,South Florida,2026-12-31T01:00:00Z,BetOnline.ag,book,-4.0,156.5
 Tulsa,South Florida,2026-12-31T01:00:00Z,Kalshi,market,-4.5,157.5
 Tulsa,South Florida,2026-12-31T01:00:00Z,Polymarket,market,-3.5,157.5
-Tulsa,South Florida,2026-12-31T01:00:00Z,Novig,market,-3.5,157.5
-Tulsa,South Florida,2026-12-31T01:00:00Z,LowVig.ag,book,-3.5,156.5
+Tulsa,South Florida,2026-12-31T01:00:00Z,Novig,market,-4.5,156.5
+Tulsa,South Florida,2026-12-31T01:00:00Z,LowVig.ag,book,-4.0,156.5
 Tulsa,South Florida,2026-12-31T01:00:00Z,FanDuel,book,-3.5,156.5
 Tulsa,South Florida,2026-12-31T01:00:00Z,DraftKings,book,-3.5,156.5
 Tulsa,South Florida,2026-12-31T01:00:00Z,BetMGM,book,-3.5,156.5
-Tulsa,South Florida,2026-12-31T01:00:00Z,BetUS,book,-3.5,156.5
+Tulsa,South Florida,2026-12-31T01:00:00Z,BetUS,book,-4.0,156.5
 Tulsa,South Florida,2026-12-31T01:00:00Z,ProphetX,market,-3.5,156.5
 Tulsa,South Florida,2026-12-31T01:00:00Z,BetRivers,book,-3.5,156.5
-Tulsa,South Florida,2026-12-31T01:00:00Z,MyBookie.ag,book,-4.0,156.5
-Tulsa,South Florida,2026-12-31T01:00:00Z,Bovada,book,-3.5,157.0
-St. Bonaventure,VCU,2026-12-31T01:00:00Z,BetOnline.ag,book,6.0,144.5
-St. Bonaventure,VCU,2026-12-31T01:00:00Z,Kalshi,market,7.5,146.5
-St. Bonaventure,VCU,2026-12-31T01:00:00Z,Polymarket,market,6.5,145.5
-St. Bonaventure,VCU,2026-12-31T01:00:00Z,Novig,market,6.5,146.5
-St. Bonaventure,VCU,2026-12-31T01:00:00Z,LowVig.ag,book,6.0,144.5
-St. Bonaventure,VCU,2026-12-31T01:00:00Z,FanDuel,book,6.5,145.5
-St. Bonaventure,VCU,2026-12-31T01:00:00Z,DraftKings,book,6.5,145.5
-St. Bonaventure,VCU,2026-12-31T01:00:00Z,BetMGM,book,6.5,145.5
-St. Bonaventure,VCU,2026-12-31T01:00:00Z,BetUS,book,6.0,144.5
-St. Bonaventure,VCU,2026-12-31T01:00:00Z,ProphetX,market,6.5,145.5
-St. Bonaventure,VCU,2026-12-31T01:00:00Z,MyBookie.ag,book,6.0,145.5
-St. Bonaventure,VCU,2026-12-31T01:00:00Z,BetRivers,book,6.5,144.5
-St. Bonaventure,VCU,2026-12-31T01:00:00Z,Bovada,book,6.0,145.5
-Memphis,East Carolina,2026-12-31T02:30:00Z,BetOnline.ag,book,-17.5,158.5
-Memphis,East Carolina,2026-12-31T02:30:00Z,Polymarket,market,-17.5,158.5
-Memphis,East Carolina,2026-12-31T02:30:00Z,Kalshi,market,-16.5,158.5
-Memphis,East Carolina,2026-12-31T02:30:00Z,Novig,market,-17.5,158.5
-Memphis,East Carolina,2026-12-31T02:30:00Z,LowVig.ag,book,-17.5,158.5
-Memphis,East Carolina,2026-12-31T02:30:00Z,FanDuel,book,-17.5,158.5
-Memphis,East Carolina,2026-12-31T02:30:00Z,DraftKings,book,-18.5,158.5
-Memphis,East Carolina,2026-12-31T02:30:00Z,BetMGM,book,-17.5,158.5
-Memphis,East Carolina,2026-12-31T02:30:00Z,BetUS,book,-17.5,158.5
-Memphis,East Carolina,2026-12-31T02:30:00Z,ProphetX,market,-17.5,158.5
-Memphis,East Carolina,2026-12-31T02:30:00Z,MyBookie.ag,book,-18.0,158.5
-Memphis,East Carolina,2026-12-31T02:30:00Z,BetRivers,book,-19.5,158.5
-Memphis,East Carolina,2026-12-31T02:30:00Z,Bovada,book,-18.0,158.5
+Tulsa,South Florida,2026-12-31T01:00:00Z,MyBookie.ag,book,-3.5,156.5
+Tulsa,South Florida,2026-12-31T01:00:00Z,Bovada,book,-4.0,156.5
+St. Bonaventure,VCU,2026-12-31T01:00:00Z,BetOnline.ag,book,5.5,146.5
+St. Bonaventure,VCU,2026-12-31T01:00:00Z,Kalshi,market,4.5,146.5
+St. Bonaventure,VCU,2026-12-31T01:00:00Z,Polymarket,market,5.5,146.5
+St. Bonaventure,VCU,2026-12-31T01:00:00Z,Novig,market,5.5,146.5
+St. Bonaventure,VCU,2026-12-31T01:00:00Z,LowVig.ag,book,5.5,146.5
+St. Bonaventure,VCU,2026-12-31T01:00:00Z,FanDuel,book,5.5,147.5
+St. Bonaventure,VCU,2026-12-31T01:00:00Z,DraftKings,book,5.5,146.5
+St. Bonaventure,VCU,2026-12-31T01:00:00Z,BetMGM,book,5.5,146.5
+St. Bonaventure,VCU,2026-12-31T01:00:00Z,BetUS,book,5.5,146.5
+St. Bonaventure,VCU,2026-12-31T01:00:00Z,ProphetX,market,5.5,147.5
+St. Bonaventure,VCU,2026-12-31T01:00:00Z,MyBookie.ag,book,5.5,146.5
+St. Bonaventure,VCU,2026-12-31T01:00:00Z,BetRivers,book,5.5,146.5
+St. Bonaventure,VCU,2026-12-31T01:00:00Z,Bovada,book,5.5,146.0
+Memphis,East Carolina,2026-12-31T02:30:00Z,BetOnline.ag,book,-18.0,157.0
+Memphis,East Carolina,2026-12-31T02:30:00Z,Polymarket,market,-17.5,157.5
+Memphis,East Carolina,2026-12-31T02:30:00Z,Kalshi,market,-16.5,156.5
+Memphis,East Carolina,2026-12-31T02:30:00Z,Novig,market,-17.5,156.5
+Memphis,East Carolina,2026-12-31T02:30:00Z,LowVig.ag,book,-18.0,157.0
+Memphis,East Carolina,2026-12-31T02:30:00Z,FanDuel,book,-17.5,157.5
+Memphis,East Carolina,2026-12-31T02:30:00Z,DraftKings,book,-17.5,157.5
+Memphis,East Carolina,2026-12-31T02:30:00Z,BetMGM,book,-17.5,157.5
+Memphis,East Carolina,2026-12-31T02:30:00Z,BetUS,book,-18.0,157.0
+Memphis,East Carolina,2026-12-31T02:30:00Z,ProphetX,market,-17.5,157.5
+Memphis,East Carolina,2026-12-31T02:30:00Z,MyBookie.ag,book,-18.0,157.5
+Memphis,East Carolina,2026-12-31T02:30:00Z,BetRivers,book,-17.5,157.5
+Memphis,East Carolina,2026-12-31T02:30:00Z,Bovada,book,-17.5,157.0
