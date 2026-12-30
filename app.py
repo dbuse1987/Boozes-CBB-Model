@@ -38,11 +38,11 @@ if len(stamp) > 10:
 st.caption(f"Last updated: {stamp}. Times are Central. Spreads are for the home team.")
 
 with st.expander("Filters and sorting"):
-    days = st.slider("Days ahead", 1, 14, 7)
+    days = st.slider("Days ahead", 1, 14, 3)
     search = st.text_input("Search team").strip().lower()
     order = st.selectbox("Sort by", ["Tip time", "Biggest spread edge", "Biggest total edge"])
-    spread_min = st.slider("Spread edge threshold (points)", 2.5, 8.0, 3.5, 0.5)
-    total_min = st.slider("Total edge threshold (points)", 2.5, 8.0, 5.0, 0.5)
+    spread_min = st.slider("Spread edge threshold (points)", 2.5, 8.0, 6.0, 0.5)
+    total_min = st.slider("Total edge threshold (points)", 2.5, 8.0, 7.0, 0.5)
     only_flagged = st.checkbox("Show only flagged games")
 
 when = pd.to_datetime(games.start, utc=True)
@@ -53,12 +53,17 @@ if search:
     up = up[up.home.str.lower().str.contains(search, regex=False)
             | up.away.str.lower().str.contains(search, regex=False)]
 
+adjust = st.session_state.setdefault("adjust", {})  # manual points per (game, side)
+def net_adjust(game_id):
+    """Points added to the home margin."""
+    return adjust.get((game_id, "home"), 0.0) - adjust.get((game_id, "away"), 0.0)
+
 slate = []
 for g in up.itertuples():
     m, t, _ = predict(teams, games, g.home, g.away, g.neutral, weight, start=g.start)
     x = odds[(odds.home == g.home) & (odds.away == g.away) & (odds.kind == "book")]
     s, tot = x.spread.median(), x.total.median()
-    se, te = m + s, t - tot  # NaN when there is no line
+    se, te = m + net_adjust(g.id) + s, t - tot  # NaN when there is no line
     if only_flagged and not (abs(se) >= spread_min or abs(te) >= total_min):
         continue
     slate.append((g, s, tot, se, te))
@@ -72,6 +77,32 @@ def edge_text(label, side, edge, limit):
 
 PAGE = 7  # game cards shown at a time
 slip = st.session_state.setdefault("slip", {})  # selections waiting to be saved
+try:
+    players = pd.read_csv("players.csv")
+except FileNotFoundError:
+    players = None
+
+def keep_adjust(game_id, side, key):
+    adjust[(game_id, side)] = st.session_state[key]
+
+def player_panel(g):
+    with st.expander("Players and injury adjustment"):
+        for side, team in (("home", g.home), ("away", g.away)):
+            st.markdown(f"**{team}**")
+            if players is not None:
+                p = players[(players.team == team) & (players.games > 0)].nlargest(8, "minutes")
+                st.dataframe(pd.DataFrame({"Player": p["name"], "Games": p.games, "Starts": p.starts,
+                                           "Min": (p.minutes / p.games).round(1),
+                                           "Pts": (p.points / p.games).round(1),
+                                           "Net rtg": p.net_rating}), hide_index=True)
+            key = f"adj_{side}_{g.id}"
+            if key not in st.session_state:
+                st.session_state[key] = adjust.get((g.id, side), 0.0)
+            st.number_input(f"{team} adjustment (points, negative if weakened)", -15.0, 15.0, step=0.5,
+                            key=key, on_change=keep_adjust, args=(g.id, side, key))
+        if players is None:
+            st.caption("Player stats appear after the next data update.")
+
 
 def choose(g, game, kind, printed, names):
     """Pick a side, then adjust the number to match your book. printed: side -> listed line."""
@@ -94,7 +125,10 @@ def choose(g, game, kind, printed, names):
     else:
         label, line = f"{side} {number:.1f}", number
     slip[key] = {"id": g.id, "start": g.start, "game": game, "type": kind, "pick": label,
-                 "side": side, "line": line, "number": number}
+                 "side": side, "line": line, "number": number,
+                 "model_margin": round(float(predict(teams, games, g.home, g.away, g.neutral, weight,
+                                                     start=g.start)[0]), 2),
+                 "adjustment": net_adjust(g.id)}
 
 def remove(key):
     slip.pop(key, None)
@@ -129,6 +163,9 @@ with st.container():
             st.markdown(f"**{r['Game']}**  \n{tip.strftime('%a %b %d')}, {clock}")
             st.markdown(f"Spread: model {r['Model spread']} | book {r['Book spread']}  \n"
                         f"Total: model {r['Model total']} | book {r['Book total']}")
+            if net_adjust(g.id):
+                adjusted = -float(r["Model spread"].rsplit(" ", 1)[1]) + net_adjust(g.id)
+                st.markdown(f"Adjusted model spread: {g.home} {-adjusted:+.1f}")
             if not pd.isna(s):
                 st.markdown(edge_text("Spread", g.home if se > 0 else g.away, se, spread_min))
                 h = round(s * 2) / 2
@@ -139,6 +176,7 @@ with st.container():
                 n = round(tot * 2) / 2
                 choose(g, r["Game"], "Total", {"Over": n, "Under": n},
                        {v: f"{v} {n:.1f}" for v in ("Over", "Under")})
+            player_panel(g)
             if pd.isna(s) and pd.isna(tot):
                 st.caption("No book line yet")
             with st.popover("Details"):
@@ -204,8 +242,10 @@ def section(pred, line, actual, limit):
     st.write(f"**Flagged games ({limit}+)**")
     show([summary(f"{limit}+", v[size >= limit], pred, line, actual)])
     st.write("**By edge size**")
+    top = max(limit, 5.5)  # the top row starts at the flag threshold when it is above 5
     groups = [("Under 2.5", size < 2.5), ("2.5 to 3.4", (size >= 2.5) & (size < 3.5)),
-              ("3.5 to 4.9", (size >= 3.5) & (size < 5)), ("5 and up", size >= 5)]
+              ("3.5 to 4.9", (size >= 3.5) & (size < 5)),
+              (f"5 to {top - 0.1:.1f}", (size >= 5) & (size < top)), (f"{top:g} and up", size >= top)]
     show([summary(n, v[m], pred, line, actual) for n, m in groups])
     st.caption("Units: 1 unit risked per pick at -110. Miss gap: who was closer to the final, and by how many points.")
 
