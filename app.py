@@ -226,7 +226,7 @@ else:
         longest = st.slider("Longest underdog leg allowed", 100, 600, 250, 25)
         days = st.slider("Parlay days ahead", 1, 7, 1)
         cutoff = pd.Timestamp.now(tz="UTC") + pd.Timedelta(days=days)
-        legs = []
+        legs, every = [], {}
         for o in ml[ml.source == book].itertuples():
             g = games[(games.home == o.home) & (games.away == o.away) & (games.status != "final")]
             g = g[pd.to_datetime(g.start, utc=True) > pd.Timestamp.now(tz="UTC")]
@@ -240,6 +240,8 @@ else:
             p_home = trust * model_p + (1 - trust) * book_p
             for team, price, d, p in ((g.home, o.home_ml, d_home, p_home),
                                       (g.away, o.away_ml, d_away, 1 - p_home)):
+                every[team] = {"id": g.id, "start": g.start, "team": team, "price": int(price), "p": float(p),
+                               "side": "Home" if team == g.home else "Away"}
                 if price <= longest and p * d > 1:  # each leg needs value on its own
                     legs.append({"id": g.id, "name": f"{team} {price:+.0f}", "d": d, "p": p})
         rows = [{"Leg 1": a["name"], "Leg 2": b["name"], "Payout": american(a["d"] * b["d"]),
@@ -252,6 +254,34 @@ else:
             st.dataframe(top, hide_index=True)
         else:
             st.caption("No two legs show value with these settings.")
+
+        with st.expander("Save a parlay to my track record"):
+            picked = []
+            for n in (1, 2):
+                team = st.selectbox(f"Leg {n}", list(every), index=None, key=f"save_leg{n}")
+                if team:
+                    price = st.number_input(f"{team} moneyline at {book}", -5000, 5000, every[team]["price"], 5,
+                                            key=f"save_ml_{n}_{book}_{team}")
+                    picked.append((every[team], price))
+            code = st.text_input("Passcode", type="password", key="parlay_code")
+            if st.button("Save parlay"):
+                if code != st.secrets["PASSCODE"]:
+                    st.error("Wrong passcode.")
+                elif len(picked) < 2 or picked[0][0]["id"] == picked[1][0]["id"]:
+                    st.error("Choose two teams from different games.")
+                elif any(-100 < price < 100 for _, price in picked):
+                    st.error("Moneylines are +100 or higher, or -100 or lower.")
+                else:
+                    entry = {"saved_at": pd.Timestamp.now(tz="UTC").isoformat(), "book": book}
+                    for n, (x, price) in enumerate(sorted(picked, key=lambda i: i[0]["id"]), 1):
+                        entry.update({f"id{n}": x["id"], f"start{n}": x["start"], f"team{n}": x["team"],
+                                    f"side{n}": x["side"], f"ml{n}": price})
+                    entry["payout"] = round(decimal_odds(picked[0][1]) * decimal_odds(picked[1][1]), 4)
+                    entry["win_chance"] = round(picked[0][0]["p"] * picked[1][0]["p"], 4)
+                    if picks.save_parlay(entry):
+                        st.success("Parlay saved.")
+                    else:
+                        st.warning("One of those games already started.")
 
         with st.expander("Check my own parlay prices"):
             chances = []
@@ -335,6 +365,17 @@ else:
     st.dataframe(pd.DataFrame(rows).rename(columns={"Edge": "Model"}), hide_index=True)
 
 st.subheader("My track record")
+parlays, _ = picks.load_parlays()
+if not parlays.empty:
+    parlays = picks.grade_parlays(parlays, games)
+    n = parlays.result.value_counts()
+    st.write(f"Parlays: {n.get('Win', 0)} wins, {n.get('Loss', 0)} losses, {n.get('Pending', 0)} pending, "
+             f"{parlays.units.sum():+.2f} units at 1 unit each")
+    st.dataframe(pd.DataFrame({
+        "Leg 1": [f"{t} {m:+.0f}" for t, m in zip(parlays.team1, parlays.ml1)],
+        "Leg 2": [f"{t} {m:+.0f}" for t, m in zip(parlays.team2, parlays.ml2)],
+        "Book": parlays.book, "Result": parlays.result, "Units": parlays.units.round(2),
+    }).iloc[::-1], hide_index=True)
 mine, _ = picks.load()
 if mine.empty:
     st.info("No saved picks yet.")
