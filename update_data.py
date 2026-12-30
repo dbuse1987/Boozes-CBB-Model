@@ -16,6 +16,16 @@ def cbbd(path, **params):
     r.raise_for_status()
     return r.json()
 
+# Player season totals, shown in the app. A failure here must not stop the daily update.
+try:
+    rows = [{"team": p["team"], "name": p["name"], "games": p["games"], "starts": p["starts"],
+             "minutes": p["minutes"], "points": p.get("points"), "net_rating": p.get("netRating")}
+            for p in cbbd("/stats/player/season")]
+    if rows:
+        pd.DataFrame(rows).to_csv("players.csv", index=False)
+except Exception as e:
+    print("Player stats skipped:", e)
+
 # Ratings for every team
 stats = {s["team"]: s for s in cbbd("/stats/team/season")}
 pace = {t: s.get("pace") for t, s in stats.items()}
