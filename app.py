@@ -288,7 +288,11 @@ else:
     mine["date"] = central.dt.strftime("%a %b %d").where(~tbd, eastern.dt.strftime("%a %b %d"))
     mine["time (CT)"] = central.dt.strftime("%I:%M %p").where(~tbd, "TBD")
 
-    table = mine.sort_values("when", ascending=False)
+    # Real clock values, so clicking the column header also puts AM ahead of PM
+    mine["clock"] = [None if unset else t.time() for t, unset in zip(central, tbd)]
+    mine["day"] = central.dt.date.where(~tbd, eastern.dt.date)
+    # Newest day first; within a day, earliest tip first and TBD last
+    table = mine.sort_values(["day", "clock"], ascending=[False, True], na_position="last")
     shown = table
     boxes = st.columns(3)
     for box, (column, label) in zip(boxes, [("date", "Date"), ("time (CT)", "Time (CT)"), ("result", "Result")]):
@@ -299,4 +303,5 @@ else:
         if chosen:  # nothing chosen means no filter
             shown = shown[shown[column].isin(chosen)]
     st.caption(f"Showing {len(shown)} of {len(table)} picks")
-    st.dataframe(shown[["date", "time (CT)", "game", "type", "pick", "result"]], hide_index=True)
+    st.dataframe(shown[["date", "clock", "game", "type", "pick", "result"]], hide_index=True,
+                 column_config={"clock": st.column_config.TimeColumn("time (CT)", format="hh:mm A")})
