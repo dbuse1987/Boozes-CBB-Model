@@ -82,6 +82,8 @@ def grade(mine, games):
             h, a = g.loc[p.id, "home_points"], g.loc[p.id, "away_points"]
             if p.type == "Spread":
                 diff = (h - a + p.line) * (1 if p.side == "Home" else -1)
+            elif p.type == "Moneyline":  # line holds the price; only the winner matters
+                diff = (h - a) * (1 if p.side == "Home" else -1)
             else:
                 diff = (h + a - p.line) * (1 if p.side == "Over" else -1)
             result = "Win" if diff > 0 else "Loss" if diff < 0 else "Push"
