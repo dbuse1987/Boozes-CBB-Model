@@ -393,7 +393,7 @@ def summary(name, x, pred, line, actual):
 def show(rows):
     st.dataframe(pd.DataFrame(rows), hide_index=True)
 
-def section(pred, line, actual, limit):
+def section(pred, line, actual, limit, cut=None):
     v = done.dropna(subset=[pred, line, actual])
     size = (v[pred] - v[line]).abs().round(1)
     st.write("**All graded games with a line**")
@@ -405,6 +405,8 @@ def section(pred, line, actual, limit):
     groups = [("Under 2.5", size < 2.5), ("2.5 to 3.4", (size >= 2.5) & (size < 3.5)),
               ("3.5 to 4.9", (size >= 3.5) & (size < 5)),
               (f"5 to {top - 0.1:.1f}", (size >= 5) & (size < top)), (f"{top:g} and up", size >= top)]
+    if cut and cut > top:  # split the top row again
+        groups[-1:] = [(f"{top:g} to {cut - 0.1:.1f}", (size >= top) & (size < cut)), (f"{cut:g} and up", size >= cut)]
     show([summary(n, v[m], pred, line, actual) for n, m in groups])
     st.caption("Units: 1 unit risked per pick at -110. Miss gap: who was closer to the final, and by how many points.")
 
@@ -416,7 +418,7 @@ else:
         st.write(f"Winners picked straight up: {(done.pred * done.actual > 0).mean():.0%} of {len(done)}")
         section("pred", "line_margin", "actual", spread_min)
     with totals:
-        section("pred_total", "line_total", "actual_total", total_min)
+        section("pred_total", "line_total", "actual_total", total_min, cut=9)
 
 st.subheader("SOS test")
 test = done.dropna(subset=["pred_sos", "line_margin"]) if "pred_sos" in done else done.iloc[0:0]
