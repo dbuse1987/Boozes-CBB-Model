@@ -24,3 +24,8 @@ id,start,game,type,pick,side,line,saved_at,model_margin,adjustment
 373288,2026-12-30T23:00:00.000Z,Akron at Massachusetts,Total,Under 151.5,Under,151.5,2026-12-30T12:14:02.325393+00:00,,
 376240,2026-12-30T17:00:00.000Z,Toledo at Michigan,Total,Under 168.5,Under,168.5,2026-12-30T16:31:48.448905+00:00,19.02,0.0
 373307,2026-12-31T00:00:00.000Z,The Citadel at UNC Greensboro,Total,Over 141.5,Over,141.5,2026-12-30T17:21:20.205817+00:00,11.3,0.0
+373310,2026-12-31T21:00:00.000Z,Northern Arizona at Weber State,Total,Over 155.0,Over,155.0,2026-12-31T01:30:43.604454+00:00,-7.42,0.0
+373325,2026-12-31T22:00:00.000Z,Middle Tennessee at Jacksonville State,Total,Over 139.5,Over,139.5,2026-12-31T01:30:43.604454+00:00,0.66,0.0
+373327,2026-12-31T19:00:00.000Z,Campbell at UNC Wilmington,Total,Over 152.0,Over,152.0,2026-12-31T01:30:43.604454+00:00,3.7,0.0
+373323,2026-12-31T20:30:00.000Z,Missouri State at Sam Houston,Spread,Sam Houston -15.0,Home,-15.0,2026-12-31T01:30:43.604454+00:00,23.87,0.0
+373314,2026-12-31T22:00:00.000Z,Southern Utah at Eastern Washington,Spread,Eastern Washington -6.0,Home,-6.0,2026-12-31T01:30:43.604454+00:00,14.18,0.0
