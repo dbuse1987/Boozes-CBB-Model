@@ -34,3 +34,4 @@ id,start,game,type,pick,side,line,saved_at,model_margin,adjustment
 376295,2027-01-01T20:00:00.000Z,Iona at Siena,Spread,Siena -7.5,Home,-7.5,2027-01-01T04:09:24.443066+00:00,9.64,0.0
 376295,2027-01-01T20:00:00.000Z,Iona at Siena,Total,Under 162.5,Under,162.5,2027-01-01T04:13:02.964292+00:00,9.64,0.0
 376292,2027-01-01T19:00:00.000Z,Merrimack at Manhattan,Total,Over 133.5,Over,133.5,2027-01-01T12:18:08.392488+00:00,-1.43,0.0
+373378,2027-01-03T01:00:00.000Z,Vanderbilt at Tennessee,Total,Under 145.5,Under,145.5,2027-01-01T19:52:38.540234+00:00,-4.89,0.0
