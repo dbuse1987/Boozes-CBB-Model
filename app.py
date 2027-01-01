@@ -44,6 +44,7 @@ with st.expander("Filters and sorting"):
     spread_min = st.slider("Spread edge threshold (points)", 2.5, 8.0, 6.0, 0.5)
     total_min = st.slider("Total edge threshold (points)", 2.5, 8.0, 7.0, 0.5)
     only_flagged = st.checkbox("Show only flagged games")
+    edge_group = st.selectbox("Spread edge size", ["All", "Under 2.5", "2.5 to 3.4", "3.5 to 4.9", "5 to 5.9", "6 and up"])
 
 when = pd.to_datetime(games.start, utc=True)
 now = pd.Timestamp.now(tz="UTC")
@@ -95,6 +96,11 @@ for g in up.itertuples():
     x = odds[(odds.home == g.home) & (odds.away == g.away) & (odds.kind == "book")]
     s, tot = x.spread.median(), x.total.median()
     se, te = m + net_adjust(g.id) + s, t - tot  # NaN when there is no line
+    if edge_group != "All":  # same bands as the track record table
+        low, high = {"Under 2.5": (0, 2.5), "2.5 to 3.4": (2.5, 3.5), "3.5 to 4.9": (3.5, 5),
+                     "5 to 5.9": (5, 6), "6 and up": (6, float("inf"))}[edge_group]
+        if pd.isna(se) or not low <= round(abs(se), 1) < high:
+            continue
     if only_flagged and not (abs(se) >= spread_min or abs(te) >= total_min):
         continue
     slate.append((g, s, tot, se, te))
