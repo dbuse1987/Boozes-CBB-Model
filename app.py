@@ -2,7 +2,28 @@ import pandas as pd
 import streamlit as st
 import picks
 import sos
-from model import predict, win_prob, H2H_WEIGHT
+import os
+from model import predict as run_model, win_prob, H2H_WEIGHT
+
+# Reruns happen on every click, so remember each prediction until the data or model changes
+@st.cache_data(max_entries=20000, show_spinner=False)
+def _predict(_teams, _games, version, home, away, neutral, weight, start, extras):
+    sides = [home, away]  # only these two teams' games affect the result
+    own = _games[_games.home.isin(sides) | _games.away.isin(sides)]
+    return run_model(_teams, own, home, away, neutral, weight, start=start, extras=extras)
+
+def predict(teams, games, home, away, neutral, weight=H2H_WEIGHT, start=None, extras=True):
+    version = tuple(os.path.getmtime(f) for f in ("teams.csv", "games.csv", "model.py"))
+    return _predict(teams, games, version, home, away, neutral, weight, start, extras)
+
+# Saved picks live on GitHub; fetch at most once a minute, and again right after a save
+@st.cache_data(ttl=60, show_spinner=False)
+def load_picks():
+    return picks.load()
+
+@st.cache_data(ttl=60, show_spinner=False)
+def load_parlays():
+    return picks.load_parlays()
 
 st.title("College basketball predictor")
 teams = pd.read_csv("teams.csv").set_index("team")
@@ -227,6 +248,7 @@ def save_slip():
     new = [{**{k: v for k, v in slip[key].items() if k != "number"}, "saved_at": now.isoformat()}
            for key in open_keys]
     text = f"Saved {picks.save(new)} picks." if new else "No open picks to save."
+    load_picks.clear()
     skipped = len(slip) - len(new)
     if skipped:
         text += f" Skipped {skipped} that already started."
@@ -356,6 +378,7 @@ else:
                     entry["payout"] = round(decimal_odds(picked[0][1]) * decimal_odds(picked[1][1]), 4)
                     entry["win_chance"] = round(picked[0][0]["p"] * picked[1][0]["p"], 4)
                     if picks.save_parlay(entry):
+                        load_parlays.clear()
                         st.success("Parlay saved.")
                     else:
                         st.warning("One of those games already started.")
@@ -444,7 +467,7 @@ else:
     st.dataframe(pd.DataFrame(rows).rename(columns={"Edge": "Model"}), hide_index=True)
 
 st.subheader("My track record")
-parlays, _ = picks.load_parlays()
+parlays, _ = load_parlays()
 if not parlays.empty:
     parlays = picks.grade_parlays(parlays, games)
     n = parlays.result.value_counts()
@@ -455,7 +478,7 @@ if not parlays.empty:
         "Leg 2": [f"{t} {m:+.0f}" for t, m in zip(parlays.team2, parlays.ml2)],
         "Book": parlays.book, "Result": parlays.result, "Units": parlays.units.round(2),
     }).iloc[::-1], hide_index=True)
-mine, _ = picks.load()
+mine, _ = load_picks()
 if mine.empty:
     st.info("No saved picks yet.")
 else:
