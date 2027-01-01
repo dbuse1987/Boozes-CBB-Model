@@ -2306,24 +2306,23 @@ id,start,home,away,neutral,status,home_points,away_points
 376191,2026-12-30T03:00:00.000Z,UCLA,San Diego State,False,final,85,84
 376240,2026-12-30T17:00:00.000Z,Michigan,Toledo,False,final,86,61
 373304,2026-12-30T18:00:00.000Z,Western Carolina,Chattanooga,False,final,73,72
-376246,2026-12-30T19:00:00.000Z,Loyola Maryland,Boston University,False,final,70,77
-376239,2026-12-30T19:00:00.000Z,Nebraska,New Haven,False,final,93,53
-376259,2026-12-30T19:00:00.000Z,Notre Dame,Stanford,False,final,60,49
 378309,2026-12-30T19:00:00.000Z,Rice,Temple,False,final,60,59
+376239,2026-12-30T19:00:00.000Z,Nebraska,New Haven,False,final,93,53
 376245,2026-12-30T19:00:00.000Z,Holy Cross,Army,False,final,56,75
-376244,2026-12-30T21:00:00.000Z,Ohio State,Oregon,False,final,94,76
-376252,2026-12-30T21:00:00.000Z,DePaul,Seton Hall,False,final,73,64
+376259,2026-12-30T19:00:00.000Z,Notre Dame,Stanford,False,final,60,49
+376246,2026-12-30T19:00:00.000Z,Loyola Maryland,Boston University,False,final,70,77
 376260,2026-12-30T21:00:00.000Z,North Carolina,California,False,final,79,62
 376247,2026-12-30T21:00:00.000Z,Navy,Lafayette,False,final,69,67
+376244,2026-12-30T21:00:00.000Z,Ohio State,Oregon,False,final,94,76
+376252,2026-12-30T21:00:00.000Z,DePaul,Seton Hall,False,final,73,64
 376241,2026-12-30T21:30:00.000Z,Lehigh,American University,False,final,68,78
-373306,2026-12-30T23:00:00.000Z,Mercer,East Tennessee State,False,final,80,82
-373303,2026-12-30T23:00:00.000Z,Wofford,Tennessee Tech,False,final,79,81
-376251,2026-12-30T23:00:00.000Z,Providence,St. John's,False,final,79,58
-376243,2026-12-30T23:00:00.000Z,Purdue,USC,False,final,81,76
 373288,2026-12-30T23:00:00.000Z,Massachusetts,Akron,False,final,70,81
 373305,2026-12-30T23:00:00.000Z,VMI,Furman,False,final,78,83
+376243,2026-12-30T23:00:00.000Z,Purdue,USC,False,final,81,76
 376256,2026-12-30T23:00:00.000Z,Youngstown State,Northern Illinois,False,final,74,77
-373307,2026-12-31T00:00:00.000Z,UNC Greensboro,The Citadel,False,final,77,69
+376251,2026-12-30T23:00:00.000Z,Providence,St. John's,False,final,79,58
+373306,2026-12-30T23:00:00.000Z,Mercer,East Tennessee State,False,final,80,82
+373303,2026-12-30T23:00:00.000Z,Wofford,Tennessee Tech,False,final,79,81
 378315,2026-12-31T00:00:00.000Z,Saint Joseph's,Rhode Island,False,final,75,62
 376264,2026-12-31T00:00:00.000Z,Cleveland State,Wright State,False,final,66,100
 376254,2026-12-31T00:00:00.000Z,Purdue Fort Wayne,Robert Morris,False,final,59,65
@@ -2335,20 +2334,21 @@ id,start,home,away,neutral,status,home_points,away_points
 378318,2026-12-31T00:00:00.000Z,Duquesne,Davidson,False,final,57,85
 376266,2026-12-31T00:00:00.000Z,Oakland,Green Bay,False,final,72,57
 376255,2026-12-31T00:00:00.000Z,Northern Kentucky,IU Indianapolis,False,final,78,79
-376258,2026-12-31T00:30:00.000Z,Georgia Tech,Duke,False,final,60,80
+373307,2026-12-31T00:00:00.000Z,UNC Greensboro,The Citadel,False,final,77,69
 378311,2026-12-31T00:30:00.000Z,UAB,Tulane,False,final,80,81
-378317,2026-12-31T01:00:00.000Z,Loyola Chicago,George Washington,False,final,93,98
-378312,2026-12-31T01:00:00.000Z,St. Bonaventure,VCU,False,final,78,64
-376253,2026-12-31T01:00:00.000Z,Georgetown,Xavier,False,final,85,83
+376258,2026-12-31T00:30:00.000Z,Georgia Tech,Duke,False,final,60,80
 376257,2026-12-31T01:00:00.000Z,Virginia Tech,Louisville,False,final,80,84
+378312,2026-12-31T01:00:00.000Z,St. Bonaventure,VCU,False,final,78,64
+378317,2026-12-31T01:00:00.000Z,Loyola Chicago,George Washington,False,final,93,98
+376253,2026-12-31T01:00:00.000Z,Georgetown,Xavier,False,final,85,83
 376249,2026-12-31T01:00:00.000Z,Wisconsin,Colorado State,False,final,69,61
 376242,2026-12-31T01:00:00.000Z,Little Rock,Stetson,False,final,90,88
 378308,2026-12-31T01:00:00.000Z,Tulsa,South Florida,False,final,87,88
-373309,2026-12-31T02:00:00.000Z,SIU Edwardsville,Lindenwood,False,final,74,62
 373308,2026-12-31T02:00:00.000Z,UT Martin,Morehead State,False,final,84,67
+373309,2026-12-31T02:00:00.000Z,SIU Edwardsville,Lindenwood,False,final,74,62
 378310,2026-12-31T02:30:00.000Z,Memphis,East Carolina,False,final,89,73
-373321,2026-12-31T18:00:00.000Z,App State,Troy,False,final,75,85
 373318,2026-12-31T18:00:00.000Z,Georgia State,Southern Miss,False,final,82,64
+373321,2026-12-31T18:00:00.000Z,App State,Troy,False,final,75,85
 373330,2026-12-31T18:00:00.000Z,Stony Brook,Monmouth,False,final,56,54
 373315,2026-12-31T19:00:00.000Z,Old Dominion,UL Monroe,False,final,68,61
 373327,2026-12-31T19:00:00.000Z,UNC Wilmington,Campbell,False,final,85,78
@@ -2358,45 +2358,45 @@ id,start,home,away,neutral,status,home_points,away_points
 376278,2026-12-31T19:00:00.000Z,Central Arkansas,Florida Gulf Coast,False,final,64,67
 373317,2026-12-31T19:00:00.000Z,James Madison,Arkansas State,False,final,96,93
 373329,2026-12-31T19:00:00.000Z,William & Mary,Drexel,False,final,90,76
-373320,2026-12-31T20:00:00.000Z,Coastal Carolina,Louisiana Tech,False,final,68,86
 373319,2026-12-31T20:00:00.000Z,Georgia Southern,Louisiana,False,final,77,74
-376279,2026-12-31T20:00:00.000Z,Lipscomb,West Georgia,False,final,83,74
 376270,2026-12-31T20:00:00.000Z,UT Arlington,Jacksonville,False,final,65,76
+376279,2026-12-31T20:00:00.000Z,Lipscomb,West Georgia,False,final,83,74
+373320,2026-12-31T20:00:00.000Z,Coastal Carolina,Louisiana Tech,False,final,68,86
 373323,2026-12-31T20:30:00.000Z,Sam Houston,Missouri State,False,final,70,76
-373316,2026-12-31T21:00:00.000Z,Marshall,South Alabama,False,final,70,73
-373331,2026-12-31T21:00:00.000Z,Charleston,Northeastern,False,final,102,79
 376280,2026-12-31T21:00:00.000Z,Utah Valley,Cal State Bakersfield,False,final,77,64
+373331,2026-12-31T21:00:00.000Z,Charleston,Northeastern,False,final,102,79
 373311,2026-12-31T21:00:00.000Z,Montana State,Portland State,False,final,79,74
 373326,2026-12-31T21:00:00.000Z,New Mexico State,Florida International,False,final,71,82
+376284,2026-12-31T21:00:00.000Z,Sacramento State,Cal State Northridge,False,final,66,81
+373316,2026-12-31T21:00:00.000Z,Marshall,South Alabama,False,final,70,73
 373310,2026-12-31T21:00:00.000Z,Weber State,Northern Arizona,False,final,67,81
 376273,2026-12-31T21:00:00.000Z,Abilene Christian,North Florida,False,final,69,76
-376284,2026-12-31T21:00:00.000Z,Sacramento State,Cal State Northridge,False,final,66,81
 373322,2026-12-31T21:30:00.000Z,Eastern Illinois,Southeast Missouri State,False,final,64,88
+376281,2026-12-31T22:00:00.000Z,West Florida,Eastern Kentucky,False,final,69,70
 376275,2026-12-31T22:00:00.000Z,Cal State Fullerton,UC San Diego,False,final,92,101
 376272,2026-12-31T22:00:00.000Z,Creighton,Marquette,False,final,91,81
 373314,2026-12-31T22:00:00.000Z,Eastern Washington,Southern Utah,False,final,93,84
-376281,2026-12-31T22:00:00.000Z,West Florida,Eastern Kentucky,False,final,69,70
 373325,2026-12-31T22:00:00.000Z,Jacksonville State,Middle Tennessee,False,final,62,61
 376276,2026-12-31T22:00:00.000Z,UC Riverside,Cal Poly,False,final,70,73
-378325,2026-12-31T23:00:00.000Z,Florida Atlantic,Charlotte,False,final,82,77
-373312,2026-12-31T23:00:00.000Z,Montana,Northern Colorado,False,final,80,71
 376283,2026-12-31T23:00:00.000Z,Long Beach State,UC Irvine,False,final,51,59
 373324,2026-12-31T23:00:00.000Z,Kennesaw State,Western Kentucky,False,final,61,65
+378325,2026-12-31T23:00:00.000Z,Florida Atlantic,Charlotte,False,final,82,77
+373312,2026-12-31T23:00:00.000Z,Montana,Northern Colorado,False,final,80,71
 376271,2027-01-01T00:00:00.000Z,Butler,UConn,False,final,60,72
 376268,2027-01-01T01:00:00.000Z,Gonzaga,Cornell,False,final,112,66
 378324,2027-01-01T01:00:00.000Z,Wichita State,North Texas,False,final,80,78
 373332,2027-01-01T01:45:00.000Z,Southern Indiana,Tennessee State,False,final,67,80
-376282,2027-01-01T02:00:00.000Z,California Baptist,UC Santa Barbara,False,final,57,64
 373313,2027-01-01T02:00:00.000Z,Idaho,Utah Tech,False,final,94,76
-376292,2027-01-01T19:00:00.000Z,Manhattan,Merrimack,False,scheduled,0,0
-376291,2027-01-01T19:00:00.000Z,Sacred Heart,Niagara,False,scheduled,0,0
-376290,2027-01-01T19:00:00.000Z,Quinnipiac,Saint Peter's,False,scheduled,0,0
-376293,2027-01-01T19:00:00.000Z,Winthrop,Gardner-Webb,False,scheduled,0,0
-376294,2027-01-01T19:00:00.000Z,Marist,Canisius,False,scheduled,0,0
-376285,2027-01-01T19:00:00.000Z,South Carolina Upstate,UNC Asheville,False,scheduled,0,0
+376282,2027-01-01T02:00:00.000Z,California Baptist,UC Santa Barbara,False,final,57,64
+376285,2027-01-01T19:00:00.000Z,South Carolina Upstate,UNC Asheville,False,in_progress,0,0
+376290,2027-01-01T19:00:00.000Z,Quinnipiac,Saint Peter's,False,in_progress,0,0
+376291,2027-01-01T19:00:00.000Z,Sacred Heart,Niagara,False,in_progress,0,0
+376292,2027-01-01T19:00:00.000Z,Manhattan,Merrimack,False,in_progress,0,0
+376294,2027-01-01T19:00:00.000Z,Marist,Canisius,False,in_progress,0,0
+376293,2027-01-01T19:00:00.000Z,Winthrop,Gardner-Webb,False,in_progress,0,0
 376295,2027-01-01T20:00:00.000Z,Siena,Iona,False,scheduled,0,0
-376289,2027-01-01T21:00:00.000Z,Murray State,Drake,False,scheduled,0,0
 376286,2027-01-01T21:00:00.000Z,Radford,Presbyterian,False,scheduled,0,0
+376289,2027-01-01T21:00:00.000Z,Murray State,Drake,False,scheduled,0,0
 376287,2027-01-01T22:00:00.000Z,Longwood,Charleston Southern,False,scheduled,0,0
 376288,2027-01-01T22:00:00.000Z,Belmont,UIC,False,scheduled,0,0
 376296,2027-01-02T00:00:00.000Z,Rider,Fairfield,False,scheduled,0,0
