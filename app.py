@@ -40,7 +40,7 @@ st.caption(f"Last updated: {stamp}. Times are Central. Spreads are for the home 
 with st.expander("Filters and sorting"):
     days = st.slider("Days ahead", 1, 14, 3)
     search = st.text_input("Search team").strip().lower()
-    order = st.selectbox("Sort by", ["Tip time", "Biggest spread edge", "Biggest total edge", "Best ML value"])
+    order = st.selectbox("Sort by", ["Tip time", "Biggest spread edge", "Biggest total edge", "Best ML value", "Smallest spread edge"])
     spread_min = st.slider("Spread edge threshold (points)", 2.5, 8.0, 6.0, 0.5)
     total_min = st.slider("Total edge threshold (points)", 2.5, 8.0, 7.0, 0.5)
     only_flagged = st.checkbox("Show only flagged games")
@@ -106,6 +106,8 @@ for g in up.itertuples():
     slate.append((g, s, tot, se, te))
 if order == "Best ML value":
     slate.sort(key=lambda r: best_ml_value(r[0]), reverse=True)
+elif order == "Smallest spread edge":  # games without a line go last
+    slate.sort(key=lambda r: float("inf") if pd.isna(r[3]) else abs(r[3]))
 elif order != "Tip time":
     i = 3 if order == "Biggest spread edge" else 4
     slate.sort(key=lambda r: -1 if pd.isna(r[i]) else abs(r[i]), reverse=True)
