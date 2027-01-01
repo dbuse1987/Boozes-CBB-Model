@@ -26,7 +26,7 @@ UT Arlington,Noah Shelby,15,14,431,172,22.6
 Temple,Jordan Marsh,12,6,226,164,2.0
 Barry University,Julian Clarke,1,0,16,5,-22.8
 Florida State,Kam Taylor,15,15,445,212,20.6
-UNC Asheville,Connor Dubsky,16,5,296,168,13.2
+UNC Asheville,Connor Dubsky,17,5,318,187,15.9
 Oklahoma,Derrion Reid,14,14,398,175,32.5
 North Carolina,Jarin Stevenson,14,14,384,113,11.1
 LSU,Mo Dioubate,14,14,350,204,49.0
@@ -206,7 +206,7 @@ UNLV,Sebastian Mack,12,9,316,182,-4.0
 Pacific,Dominick Harris,7,0,60,17,-21.6
 Seton Hall,Devin Williams,14,9,282,78,13.2
 UCLA,Brandon Williams,13,5,223,71,43.2
-Niagara,Logan Woods,13,13,449,174,13.0
+Niagara,Logan Woods,14,14,483,188,11.9
 Utah State,Solomon Callaghan,13,13,380,158,37.7
 North Alabama,Drey Carter,15,15,380,177,4.0
 Wright State,Andrea Holden,15,14,388,221,24.4
@@ -321,12 +321,12 @@ Rider,Khalil Farmer,14,14,389,128,-22.3
 Justice College,Marshall Kerley,6,0,122,29,-21.9
 Framingham State,Josh Saint Jean,1,1,28,6,-55.5
 Framingham State,Korbin Gann,1,0,10,0,
-Merrimack,Todd Brogna,11,11,359,85,-2.6
+Merrimack,Todd Brogna,12,12,397,95,-2.6
 Pepperdine,Ethan Meuser,7,0,47,16,39.8
 Stonehill,Pearse McGuinn,8,5,143,35,-10.3
 Illinois State,Louie Semona III,15,3,221,60,-0.4
 App State,Hermann Koffi,15,0,171,47,-4.1
-Marist,Jadin Collins-Roberts,13,13,425,147,-2.4
+Marist,Jadin Collins-Roberts,14,14,456,164,1.8
 Colorado State,Josh Pascarelli,15,15,454,181,9.4
 Radford,Parby Kabamba,16,2,201,72,11.1
 Loyola Chicago,Jason Schofield,13,13,290,107,16.1
@@ -356,18 +356,18 @@ Baylor,Brett Decker Jr.,12,12,262,133,30.9
 Hofstra,Tanner Thomas,14,14,378,138,0.2
 Incarnate Word,Mekhi Conner,13,5,309,74,-18.4
 Kentucky Wesleyan,Fallou Gueye,1,1,23,1,-81.6
-Sacred Heart,Griffin Barrouk,14,14,432,149,-4.3
+Sacred Heart,Griffin Barrouk,15,15,454,154,-2.5
 Maryland Eastern Shore,Lucius Gibson-Savadel,17,12,374,74,-30.2
 Sacred Heart,Malik Sheppard,2,0,9,1,-48.0
 Wagner,Taj Bryant,13,11,352,79,-17.4
-Sacred Heart,Jaden Slaughter,12,12,355,99,9.4
+Sacred Heart,Jaden Slaughter,13,13,388,115,13.2
 VCU,Nyle Ralph-Beyer,6,0,25,8,19.8
 Ball State,Babatunde Durodola,7,3,108,41,21.0
 Lamar,Quante Berry,14,13,392,305,10.4
 Wichita State,Dillon Battie,14,14,371,163,15.1
 Towson,Zion Stanford,14,14,402,197,1.3
 Delaware,Jameel Brown,14,10,263,95,28.3
-Quinnipiac,Holden Pierre-Louis,13,3,174,35,-26.4
+Quinnipiac,Holden Pierre-Louis,14,3,187,37,-23.2
 Temple,Mohamed Keita,8,4,68,3,-41.0
 Syracuse,Aiden Tobiason,3,0,53,13,-21.4
 Washington College (MD),Ty Woodland,1,1,15,5,-70.1
@@ -508,7 +508,7 @@ Auburn,George Kimble III,14,4,273,113,29.4
 Eastern Kentucky,Jackson Holt,15,4,346,162,26.9
 Eastern Kentucky,Yvens Paul,15,11,258,80,14.6
 Seton Hall,Mayar Wol,15,0,167,57,14.6
-Winthrop,Micah Davis,7,6,158,58,10.0
+Winthrop,Micah Davis,8,7,186,68,11.9
 Missouri,Jordan Crawford,9,0,27,13,24.9
 UMass Lowell,Jayden Harris,13,13,313,130,8.9
 Morris College,Julian Miller,1,1,11,5,77.0
@@ -615,7 +615,7 @@ Texas Tech,Donovan Atwell,11,11,308,110,31.2
 Longwood,Domas Kauzonas,9,0,43,9,15.8
 Mount St. Mary's,Mason So,2,0,20,6,12.1
 Wichita State,Kenyon Giles,15,15,399,189,31.4
-Canisius,Clinton Efinda,14,14,463,201,-9.1
+Canisius,Clinton Efinda,15,15,495,215,-10.8
 UNC Greensboro,Clyde Bailey II,8,0,24,2,-20.7
 Trinity Baptist,Adrian Walker,3,0,15,4,-60.8
 Trinity Baptist,Shadrack Kakora,4,0,23,1,-127.3
@@ -723,7 +723,7 @@ Toledo,Jaylan Ouwinga,13,13,391,150,-11.0
 Long Beach State,Grgur Brcic,7,0,89,2,-78.8
 Arizona State,Bryce Ford,13,0,128,49,10.2
 Hampton,Seth Hubbard,14,9,423,242,1.0
-Saint Peter's,Xavier Thomas,11,9,339,140,0.2
+Saint Peter's,Xavier Thomas,12,9,373,150,0.1
 Fort Valley State,Ka'leel Stillman,1,0,22,11,13.9
 Tulsa,Myles Rigsby,15,15,403,153,27.6
 Auburn,Thomas Dowd,14,14,345,86,41.7
@@ -765,7 +765,7 @@ Stonehill,Anquan Boldin Jr.,15,9,351,113,23.5
 Providence,Ryan Sabol,11,0,90,16,-32.4
 Western Oregon,Kavon Bradford,2,1,44,31,-43.0
 Central Connecticut,Brayden Jackson,6,0,82,28,-22.3
-Saint Peter's,Bryson Wilson,12,2,164,44,-12.2
+Saint Peter's,Bryson Wilson,13,2,170,46,-10.9
 New Mexico Highlands,Sam Akot,1,1,29,19,-5.8
 Buffalo,Daniel Shao,3,0,9,1,-62.0
 La Salle,Jaden Johnson,15,12,337,77,-6.5
@@ -807,7 +807,7 @@ Brown,Malcolm Wrisby-Jefferson,10,0,76,21,3.9
 Brown,Wyatt DeGraaf,15,0,161,39,-15.2
 Brown,Jerrell Barron Jr.,9,4,106,21,-23.7
 Brown,Luke Paragon,6,1,75,40,23.0
-Merrimack,AJ Lesburt Jr.,14,14,471,198,5.6
+Merrimack,AJ Lesburt Jr.,15,15,509,214,8.4
 Siena,Brendan Coyle,15,15,419,125,7.9
 Texas Southern,Major Freeman,4,3,134,42,-38.0
 Mercyhurst,Marcus Jackson,9,9,217,33,-15.3
@@ -855,8 +855,8 @@ Virginia Tech,Jaylen Curry,15,10,357,163,-2.3
 Arkansas State,Amadou Doumbia,15,14,258,79,-6.6
 Massachusetts,Luka Damjanac,2,0,11,4,22.4
 Mississippi Valley State,Tarique Foster,5,0,62,7,-72.3
-Saint Peter's,Akil Watson,5,0,115,47,11.0
-Quinnipiac,Nate Guerengomba,9,7,238,89,-17.7
+Saint Peter's,Akil Watson,6,0,133,55,14.4
+Quinnipiac,Nate Guerengomba,10,8,255,89,-21.2
 Massachusetts,Jayden Ndjigue,8,0,172,44,-1.9
 San Diego,Marqui Worthy Jr.,14,14,339,158,7.5
 UCF,Lewis Walker,14,0,179,57,-2.3
@@ -864,8 +864,8 @@ Massachusetts,Josh Engel,1,0,2,0,-77.3
 Massachusetts,Rollie Castineyra,13,0,113,20,-11.9
 Mercyhurst,Daemar Kelly,7,4,141,32,-36.7
 Portland,Riley Parker,16,16,431,140,-2.8
-Gardner-Webb,Ace Talbert,15,0,318,95,-10.3
-South Carolina Upstate,Miles Webb,14,10,348,195,5.6
+Gardner-Webb,Ace Talbert,16,0,342,100,-12.9
+South Carolina Upstate,Miles Webb,15,11,371,199,4.2
 Central Connecticut,Victor Payne Jr.,13,10,280,84,11.9
 Le Moyne,Jeremy Clayville,16,1,202,53,7.8
 Bowling Green,Juan Cranford Jr.,13,2,243,76,5.5
@@ -998,7 +998,7 @@ UTSA,KJ Tenner,14,14,441,192,5.3
 Pittsburgh,Jonathan Powell,14,14,500,182,15.3
 Middle Tennessee,Ofri Naveh,15,15,391,110,23.9
 UC Riverside,Abraham Oyeadier,10,5,108,16,-11.2
-Canisius,Nate Fouts,14,14,367,119,-21.7
+Canisius,Nate Fouts,15,15,400,130,-23.2
 Truman State,Jakob Blakley,1,1,25,12,-22.5
 Tennessee Tech,Trent Mosquera,14,14,362,177,12.0
 Le Moyne,Trevor Roe,16,16,472,203,13.1
@@ -1010,7 +1010,7 @@ St. John's,Kyle Cuffe Jr.,7,0,26,14,50.9
 Xavier,Chance Westry,15,6,304,168,28.8
 James Madison,Jacob Hogarth,16,0,232,56,6.9
 Iona,Luke Jungers,15,6,321,129,6.9
-Sacred Heart,Jojo Wallace,10,0,233,159,-7.2
+Sacred Heart,Jojo Wallace,11,0,245,159,-6.3
 NC State,Comeh Emuobor,4,0,8,5,47.4
 Newberry,Connor Horan,1,0,9,6,-64.8
 Colorado State,Justin Menard,13,10,243,85,-3.4
@@ -1214,14 +1214,14 @@ Seton Hall,Roddie Anderson,15,15,401,145,13.8
 Xavier,Michael Wolf,3,0,5,2,-14.2
 Rhode Island,Mouhamed Sow,12,0,136,37,12.1
 Boston College,Armoni Zeigler,14,11,477,163,25.2
-Saint Peter's,Bryce Eaton,12,8,368,157,-11.5
+Saint Peter's,Bryce Eaton,13,8,400,174,-10.3
 Monmouth,Jakai Sanders,13,9,247,70,-24.6
 Miami,Brent Bland,15,0,219,85,24.5
-Saint Peter's,Elijah Perkins,9,9,232,36,-16.8
+Saint Peter's,Elijah Perkins,10,10,254,42,-16.4
 Southern Illinois,Prince Aligbe,4,0,95,34,-7.7
 Incarnate Word,Godswill Erheriene,15,15,439,205,-5.2
 Syracuse,Garwey Dual,11,7,224,63,34.3
-South Carolina Upstate,David Tubek,14,10,315,154,-5.5
+South Carolina Upstate,David Tubek,15,11,344,175,-3.0
 Vermont,Gus Yalden,8,8,195,106,24.3
 Alcorn State,Jahseem Felton,8,6,132,24,-86.8
 Florida A&M,Assane Mbaye,14,10,197,20,-66.1
@@ -1256,7 +1256,7 @@ Stephen F. Austin,MJ Russell,14,12,315,102,-9.0
 UCF,Riley Kugel,14,13,354,160,9.1
 McNeese,Dellquan Warren,13,13,376,74,3.3
 James Madison,Adrian Myers,15,15,385,191,26.1
-UNC Asheville,Jaylon Johnson,7,6,194,60,-2.2
+UNC Asheville,Jaylon Johnson,8,7,221,70,-2.3
 Southern Utah,JaJuan Nicholls,13,12,288,132,-0.9
 Arkansas Baptist,Tray'Von Thomas,2,2,57,10,-45.8
 UNC Greensboro,Ante Beljan,11,8,215,91,-1.6
@@ -1389,7 +1389,7 @@ Grand Canyon,Jaden Zimmerman,14,0,178,88,4.1
 Wyoming,Khaden Bennett,14,14,420,187,20.4
 Quinnipiac,Akintola Akinniyi,4,0,6,0,-129.7
 Quinnipiac,Braylan Ritvo,6,0,47,13,-22.5
-Sacred Heart,Samson Reilly,14,7,326,121,-0.3
+Sacred Heart,Samson Reilly,15,7,352,132,0.3
 Stanford,Nick Townsend,15,15,488,198,24.1
 Providence,Samson Aletan,12,0,113,25,17.7
 Yale,Riley Fox,15,15,438,228,6.6
@@ -1416,7 +1416,7 @@ Drexel,Dillon Tingler,15,4,254,87,-13.2
 Morgan State,Trey Pettigrew,13,3,197,77,-19.3
 Vermont,Mario Brunetto,3,0,15,2,-62.0
 Texas State,Kaden Gumbs,14,14,277,85,28.9
-Canisius,Nate Deer,12,0,79,12,-40.2
+Canisius,Nate Deer,13,0,85,14,-34.1
 Texas State,Mark Drone,3,0,50,24,10.1
 Tarleton State,Franck Emmou,13,13,413,186,13.9
 Stony Brook,Bryan Ndjonga,15,15,435,202,24.7
@@ -1424,7 +1424,7 @@ Elon,Hunter Harding,15,13,200,62,3.2
 UCF,Cayden Vasko,9,1,76,15,-10.6
 Eastern Michigan,Mohammad Habhab,13,12,385,215,42.5
 Arizona,Ugnius Jarusevicius,10,2,79,14,15.9
-Saint Peter's,Shaedon Simpson,11,4,166,43,-6.6
+Saint Peter's,Shaedon Simpson,12,5,194,43,-11.1
 Bethune-Cookman,Quentin Heady,7,0,125,53,-25.8
 Pittsburgh,Armani Mighty,13,0,108,10,2.9
 Abilene Christian,Gus Salem,3,0,33,14,-15.5
@@ -1608,7 +1608,7 @@ Fresno State,Ross Candelino,15,15,548,241,-1.4
 Clemson,Dylan Faulkner,15,8,392,147,21.6
 Samford,Zach Lamey,5,0,48,10,-10.9
 South Carolina,Jakub Necas,14,4,340,141,22.3
-Merrimack,Elijah Wilborn,14,11,237,73,6.9
+Merrimack,Elijah Wilborn,15,11,248,79,8.3
 Duquesne,Jake DiMichele,15,6,333,126,22.7
 Akron,Chabi Barre,13,5,125,32,13.5
 Duquesne,Brandon Hall,12,0,123,21,-26.8
@@ -1751,7 +1751,7 @@ Tennessee,Miles Rubin,14,10,311,108,42.2
 Loyola Chicago,Jayden Dawson,14,14,357,155,17.7
 Hofstra,Justin Moore,12,12,376,173,-2.7
 Northeastern,Brayden Young,15,14,255,77,-14.1
-Winthrop,Seifeldin Hendawy,16,16,401,174,8.2
+Winthrop,Seifeldin Hendawy,17,17,432,190,8.5
 Vermont,Daniil Glazkov,12,0,160,37,-35.4
 UAB,Jeremy Elyzee,15,15,415,128,22.7
 La Salle,Kam Burton,15,15,352,188,9.7
@@ -1829,7 +1829,7 @@ Xavier,Jovan Milicevic,14,14,348,133,7.8
 UC San Diego,Kayde Dotson,12,4,255,104,-13.2
 Cal State Northridge,Quinton Webb,4,0,17,4,-3.1
 Xavier,Braden Appelhans,2,0,9,2,-49.6
-UNC Asheville,Daniel Thomas,16,14,445,136,19.1
+UNC Asheville,Daniel Thomas,17,15,482,150,15.7
 Mercyhurst,Deraje Agbaosi,16,16,458,158,-2.6
 Northern New Mexico,Shane Douma-Sanchez,1,0,17,11,-77.5
 Northwestern State,Dionjahe Thomas,14,1,194,81,11.7
@@ -1893,7 +1893,7 @@ Tulsa,Jeremiah Johnson,12,8,249,142,31.3
 Little Rock,Roee Oselka,3,0,9,6,25.5
 Grambling,Isaiah Miranda,4,4,81,63,-0.2
 Wright State,C.J. O'Hara,15,12,382,144,11.8
-Manhattan,Ben Tweedy,11,10,297,81,-11.2
+Manhattan,Ben Tweedy,12,11,330,86,-11.7
 Green Bay,Mac Wrecke,13,3,133,28,-15.9
 St. Thomas-Minnesota,Caden Wilkins,17,0,294,98,32.1
 Green Bay,Brady Fitzgerald,1,0,7,0,
@@ -1921,13 +1921,13 @@ Montana,Courtney Anderson Jr.,8,0,39,7,-14.9
 Colorado,Nick Randall,1,0,3,0,
 Northern Colorado,Andrew Crawford,15,12,383,154,2.3
 App State,Ben Kopetzki,15,15,455,185,4.5
-UNC Asheville,Abou Magassa,14,1,208,48,22.6
+UNC Asheville,Abou Magassa,15,2,232,51,17.1
 St. Thomas (FL),Nigle Cook,1,1,40,15,-43.6
 UT Arlington,Mier Panoam,15,14,472,171,5.1
 UC San Diego,Treysen Eaglestaff,9,9,225,123,-0.7
 Houston Christian,Mambourou Mara,13,11,283,112,32.5
 North Dakota,Zach Kraft,17,13,345,114,-1.2
-Winthrop,George Natsvlishvili,12,11,267,170,6.8
+Winthrop,George Natsvlishvili,13,12,293,192,11.0
 Kentucky Wesleyan,Matthew Bothun,1,0,14,5,-53.7
 Northern Iowa,Greyson Uelmen,15,15,436,260,8.6
 Minnesota,Jaylen Crocker-Johnson,14,14,410,230,29.4
@@ -2095,8 +2095,8 @@ UC Irvine,Langston Redfield,14,14,202,26,-23.8
 Virginia,Jurian Dixon,12,0,101,51,40.1
 Northern Illinois,Akiva McBirney-Griffin,5,0,18,8,26.3
 UC Irvine,Jovan Jester Jr.,14,14,336,169,8.9
-UNC Asheville,Kelcy Phipps,16,14,335,79,-0.3
-Niagara,Cole Farrell,12,0,250,109,-22.5
+UNC Asheville,Kelcy Phipps,17,14,346,81,-0.5
+Niagara,Cole Farrell,13,0,273,117,-22.4
 Incarnate Word,Ismail Habib,14,11,447,176,-21.3
 Utah Tech,Alex Dupre,9,7,199,67,28.0
 Prairie View A&M,Sebastian Tidor,8,0,46,5,-41.9
@@ -2138,9 +2138,9 @@ Purdue Fort Wayne,Ashton Williamson,12,6,253,85,-17.6
 Southern,Ibrahim Olajuwon,12,2,97,33,-33.3
 Baylor,Caden Powell,12,0,231,66,39.7
 Rice,Jimmy Oladokun Jr.,15,15,378,138,17.3
-Saint Peter's,Trey Patterson,12,9,294,59,5.0
+Saint Peter's,Trey Patterson,13,10,332,71,5.4
 Rice,Jacob Dar,10,10,300,152,18.9
-Merrimack,Denver Anglin,14,14,439,165,-19.8
+Merrimack,Denver Anglin,15,15,472,177,-19.3
 Weber State,Aaron Powell,14,1,241,114,-23.1
 Rice,Cole Andrews-Heitz,3,0,6,0,-72.9
 SUNY-Canton,Bryon Streb,1,1,26,6,-89.4
@@ -2314,16 +2314,16 @@ Mississippi State,Kimani Hamilton,14,12,326,113,33.2
 High Point,Braden Hausen,16,16,395,114,40.6
 Lipscomb,Titas Sargiunas,17,17,479,194,-11.4
 Bradley,Josh Ibukunoluwa,9,6,222,70,3.8
-Manhattan,Liam McChesney,12,7,280,98,12.3
+Manhattan,Liam McChesney,13,8,309,115,15.7
 High Point,Mavrick Miller,4,0,11,4,-9.0
 Charlotte,Michael Walz,15,14,312,91,17.6
 Buffalo,Mikkel Tyne,13,13,330,138,3.1
 Richmond,Collin Tanner,15,0,159,55,-12.3
 Northwestern,Ryan Soulis,4,0,44,8,-0.4
-Marist,Jack Graham,13,13,414,119,-5.9
+Marist,Jack Graham,14,14,445,126,-4.5
 Florida Gulf Coast,George Washington III,11,0,58,32,16.9
 UT Arlington,Bryson McGlothin,6,0,56,14,18.7
-Sacred Heart,Jaylen Robinson,11,10,349,152,4.7
+Sacred Heart,Jaylen Robinson,12,11,381,166,5.1
 Richmond,Kirby Mooney,2,0,8,4,14.1
 Oklahoma,Tae Davis,2,1,35,10,-39.0
 Indiana,Markus Burton,14,14,373,177,26.2
@@ -2362,13 +2362,13 @@ Southeast Missouri State,Darrion Sutton,16,13,341,122,5.9
 Indiana,Jaeden Mustaf,14,14,358,125,34.0
 Weber State,Dyllan Thompson,14,4,191,57,-17.7
 Earlham College,Connor Smith,1,1,30,5,-107.6
-Saint Peter's,Ken Walker,12,5,221,93,-22.5
+Saint Peter's,Ken Walker,13,6,233,96,-22.1
 Westminster (MO),Aidan Temple,1,1,28,0,-121.7
 Fisk,Trenton Connolly,3,0,22,9,-59.0
 Westminster (MO),Donovan Pruitt,1,1,20,2,-108.2
 North Dakota,Josh Jones,14,14,262,54,-19.3
 Oral Roberts,Luke Gray,14,14,370,230,17.2
-Gardner-Webb,Jackson Skipper,15,0,296,110,-15.5
+Gardner-Webb,Jackson Skipper,16,0,324,125,-13.1
 Charleston Southern,Mathok Majok,11,0,139,27,-1.1
 Tulane,Josiah Moore,15,9,392,159,15.1
 Temple,Sir Issac Herron,12,8,127,15,17.3
@@ -2630,7 +2630,7 @@ Southern Virginia,Nicholas Holland,1,1,16,5,-96.7
 Seattle Pacific,Cole Holum,1,0,19,5,64.9
 Corban College,Isaiah Sonntag,1,0,14,3,-106.5
 Grace University,Maksim Aliakseyeu,1,1,28,4,-82.9
-Canisius,Michael Wilson Jr.,14,13,474,198,-15.2
+Canisius,Michael Wilson Jr.,15,14,507,212,-16.4
 Texas A&M-Kingsville,Vejas Matekonis,1,1,21,8,-17.0
 Fisk,Kahvonn Williams,3,0,23,10,-41.3
 La Sierra,Noel Camejo,2,0,30,18,-40.0
@@ -2949,10 +2949,10 @@ Barry University,Breno Silva,1,0,13,3,-37.7
 Niagara,Trenton Walters,12,0,105,8,-65.9
 South Florida,Zayden High,15,15,391,237,26.5
 Chicago State,Ben Kalonji,15,8,251,37,-15.4
-Gardner-Webb,Mikhali Pocknett,15,15,347,153,-13.8
+Gardner-Webb,Mikhali Pocknett,16,16,362,163,-14.1
 Lincoln (MO),Jackson Huxtable,2,2,39,11,-29.1
 New College (FL),Cyncier Harrison,2,2,39,8,-65.1
-Manhattan,Josiah Sabino,14,14,439,189,8.2
+Manhattan,Josiah Sabino,15,15,467,195,4.9
 Eastern Washington,Jalen Griffith,14,2,203,52,-0.1
 Malone,Jake Bruns,2,0,30,5,-21.8
 Southern Indiana,LA Hayes,13,0,144,46,-8.5
@@ -3003,7 +3003,7 @@ Utah Valley,Sherman Weatherspoon IV,13,0,187,71,3.1
 Mid-America Christian,Chidi Umeh,1,0,13,3,37.7
 Montana,Josiah Sanders,13,0,174,71,1.5
 Northern Arizona,Max Majerle,10,7,225,54,-22.1
-Canisius,Preist Ryan,13,13,417,116,-7.4
+Canisius,Preist Ryan,14,14,451,118,-12.7
 St. Xavier  (IL),Don Don Ferguson,1,1,22,5,-62.2
 American International,Se'yphon Triplett,1,0,10,10,0.9
 Tulane,Luke Cronin,3,0,4,0,
@@ -3015,7 +3015,7 @@ Evergreen State,Jayson Mathews,2,2,37,10,-21.6
 Western New Mexico,Caleb Carr,1,0,2,0,-20.6
 Cal State Fullerton,Joshua Ward,13,13,401,239,14.1
 Southern Utah,Anthony Breland,15,6,291,172,-2.5
-Canisius,Vinny Sigona,11,11,291,95,-31.7
+Canisius,Vinny Sigona,12,12,323,103,-31.3
 Doane,Jack Wilson,1,1,18,3,-86.5
 Omaha,Brandon Orgilbold,7,0,13,2,-28.5
 Ottawa (KS),Landon Braun,1,0,14,2,-44.5
@@ -3042,7 +3042,7 @@ Jarvis Christian,Simon Tesfit,1,0,3,0,
 Prairie View A&M,Micah Bell,14,12,333,117,-31.7
 Middle Tennessee,Kaleb Siler,15,11,285,111,2.5
 Middle Tennessee,Marcus Whitlock Jr.,13,12,347,153,18.8
-South Carolina Upstate,Amont'e Allen-Johnson,15,10,374,98,-19.4
+South Carolina Upstate,Amont'e Allen-Johnson,16,10,394,102,-17.8
 Morehead State,Davion Cunningham,8,0,141,73,-5.4
 Omaha,Chris Dockery,9,0,63,18,-22.7
 Azusa Pacific,Ethan Hanning,1,0,12,6,-39.5
@@ -3156,7 +3156,7 @@ Framingham State,Knoah Carver,1,1,24,2,-98.9
 Allen University,Robert Dix,1,0,27,8,-64.9
 Warren Wilson,Braxton Crocker,2,1,23,2,-167.2
 Oakwood,Jordan Green,2,2,34,14,-57.5
-Quinnipiac,Mike Parrotta,13,3,207,24,-16.1
+Quinnipiac,Mike Parrotta,14,3,219,25,-15.1
 Western Oregon,Charlie Stallings Jr.,2,0,34,16,-69.6
 Detroit Mercy,London Maiden,12,12,264,95,-9.9
 Penn State Lehigh Valley,Alexander Derkits,1,0,20,8,
@@ -3181,7 +3181,7 @@ Manhattanville,Isiah Middleton,1,1,26,2,-69.1
 Hawai'i,Isaiah Kerr,8,0,154,41,-15.0
 Eastern Illinois,JT Elder,7,3,70,25,-24.3
 Puget Sound,Jaden Turner,1,0,11,2,-89.1
-Merrimack,Jeremiah Anderson,14,3,299,117,5.5
+Merrimack,Jeremiah Anderson,15,3,316,124,3.8
 Bridgewater College (VA),Maurtice McArthur,1,0,13,4,78.4
 CSU San Marcos,Robert Salmon,1,0,11,0,-92.0
 Florida Memorial,Houston Culpepper,1,0,27,12,46.4
@@ -3412,7 +3412,7 @@ Clemson,Blake Davidson,5,0,40,4,-16.9
 Clemson,Trent Steinour,9,0,19,4,-48.9
 Clemson,Chase Thompson,15,11,416,105,-3.8
 Arkansas-Pine Bluff,David Giddens,4,1,38,16,-73.9
-South Carolina Upstate,Waqo Tessema,2,0,51,18,-32.3
+South Carolina Upstate,Waqo Tessema,3,0,81,32,-7.6
 Alabama A&M,Devin Brown,14,0,256,131,9.8
 Coastal Carolina,Derrick Green,16,15,268,37,-9.9
 Coastal Carolina,Tristan Thompson,16,16,406,129,-7.0
@@ -3470,7 +3470,7 @@ DePaul,Kruz McClure,13,4,314,101,18.9
 Missouri State,Isaiah Medina,1,0,6,0,-101.7
 Detroit Mercy,Ayden Carter,12,12,288,127,-23.2
 Detroit Mercy,Je'kel Cotton,12,1,147,40,-30.1
-Winthrop,Keshawn Fisher,16,9,446,250,3.6
+Winthrop,Keshawn Fisher,17,10,465,256,3.0
 Detroit Mercy,Xavier Istomin-Monroe,12,2,177,22,-32.9
 Detroit Mercy,Lance Stone,12,11,316,112,-30.7
 Drake,Bryson Bahl,15,0,142,62,24.7
@@ -3545,15 +3545,15 @@ Fordham,Roor Akhuar,15,7,284,96,14.3
 Oregon State,DeShawn Gory,16,16,452,197,17.6
 DePaul,Wilson Jacques,10,0,52,8,74.3
 Howard,Gasper Kocevar,13,4,138,23,-19.7
-Niagara,Bastien Rieber,13,13,389,95,-7.2
+Niagara,Bastien Rieber,14,14,418,100,-12.7
 Merrimack,Aram Vladimir Soqui Urbano,2,0,8,0,
 Furman,Cole Bowser,6,1,113,42,22.3
 Furman,Abijah Franklin,16,14,378,202,10.1
 Furman,Collin O'Neal,4,0,59,25,31.8
 Kentucky,Alex Wilkins,14,14,336,138,-0.3
 North Alabama,Julius Clark,15,0,213,61,-6.1
-Gardner-Webb,Jamias Ferere,15,1,283,161,-7.4
-Winthrop,Spence Sims,16,16,439,193,-6.8
+Gardner-Webb,Jamias Ferere,16,1,297,165,-8.4
+Winthrop,Spence Sims,17,17,461,205,-3.6
 La Salle,Devin Booker,15,1,319,161,-2.6
 George Mason,Emmanuel Kanga,9,9,201,81,31.6
 George Mason,Ryan-Preston Mendy,6,0,13,2,0.3
@@ -3563,7 +3563,7 @@ George Washington,Jalen Rougier-Roane,8,0,56,18,14.4
 Georgia Tech,Jackson McVey,13,1,92,30,21.5
 Georgia,Kareem Stagg,13,13,287,124,30.6
 California,Jake Wilkins,15,15,362,152,21.7
-UNC Asheville,Khayri Dunn,16,3,271,157,-18.1
+UNC Asheville,Khayri Dunn,17,3,290,169,-15.1
 Georgia Southern,Dallas Gardner,16,12,482,272,13.6
 Piedmont,Cade Lomas,2,2,56,25,-72.6
 Le Moyne,Cullen Schreiner,4,0,27,8,29.7
@@ -3591,7 +3591,7 @@ Grand Canyon,Efe Demirel,14,13,329,185,42.0
 The Citadel,Ramel Bethea,14,5,162,40,4.4
 Green Bay,Maruan Cicic,15,13,209,45,1.2
 Green Bay,LeBron Thomas,13,4,169,57,-3.5
-Niagara,Vukasin Todorovic,12,0,124,20,-23.6
+Niagara,Vukasin Todorovic,13,0,126,20,-24.8
 Green Bay,Keegan Van Kauwenberg,8,0,37,11,-7.7
 Hampton,Aidan Haskins,3,0,10,3,-33.2
 Harvard,Avner Dror,2,0,2,0,
@@ -3701,7 +3701,7 @@ Oregon,Jasper Johnson,7,6,160,83,0.8
 Kentucky,Malachi Moreno,13,13,384,207,37.5
 Western Michigan,Rob Lee Jr.,12,12,302,124,19.8
 Stephen F. Austin,Edwin Daniel,14,4,158,41,-14.6
-Quinnipiac,Nas Hart,14,12,314,81,-14.5
+Quinnipiac,Nas Hart,15,13,336,83,-15.2
 La Salle,Max Lipacis,3,0,8,2,-16.7
 La Salle,Arlan Masharaliyev,2,0,12,0,-62.2
 Monmouth,Ashton Walker,15,13,396,145,-17.9
@@ -3742,7 +3742,7 @@ Lamar,Mike Collins,14,4,259,110,-2.6
 South Florida,Joshua Lewis,1,0,10,2,-28.7
 Louisiana,Logan Myers,1,0,1,2,
 Louisiana,Rahman Olajuwon,13,1,106,19,-4.4
-UNC Asheville,Jermaurhiyun Anderson,8,2,140,58,-6.3
+UNC Asheville,Jermaurhiyun Anderson,9,3,165,64,-7.1
 New Mexico State,DJ Dudley,14,8,365,177,-0.7
 Louisiana Tech,Jaylen Fenner,16,16,529,189,23.7
 Old Dominion,Kylan Howze,16,16,331,120,41.3
@@ -3769,14 +3769,14 @@ Maine,Emmitt Byther,1,0,6,0,-97.5
 Maine,Ace Flagg,16,16,427,102,-23.3
 Maine,Joshua Ojuri,1,0,5,2,5.9
 Manhattan,Jameson Borodawka,1,0,2,0,
-Manhattan,Quron Elliott,13,6,357,108,6.0
+Manhattan,Quron Elliott,14,7,388,120,5.7
 Purdue Fort Wayne,Anthony Isaac Jr.,15,15,345,164,2.5
 Manhattan,Nick Lukmann,1,0,5,3,78.0
 Manhattan,Asier Miguel,10,0,85,30,-3.1
 New Hampshire,Erik Oliver-Bush,16,1,354,109,-7.5
 Manhattan,Jaeden Robley,1,0,4,0,-96.7
-Marist,Jordan Gabriel,13,13,318,129,8.3
-Marist,Myles Parker,13,0,195,57,6.0
+Marist,Jordan Gabriel,14,14,347,138,11.1
+Marist,Myles Parker,14,0,215,73,16.8
 Marquette,Braeden Brenn,3,0,7,1,30.6
 Marquette,Nigel James Jr.,13,13,334,127,15.5
 Marquette,Ian Miletic,6,0,26,15,183.3
@@ -3807,7 +3807,7 @@ Mercyhurst,Cameron Johnson,15,13,376,146,1.7
 Mercyhurst,Chris Leman,10,0,87,11,7.2
 Wake Forest,Kevair Kennedy,14,14,468,259,24.6
 Merrimack,Quinn Kwasniak,2,0,8,3,-65.8
-Merrimack,Jacob Moore,14,3,240,32,5.3
+Merrimack,Jacob Moore,15,4,269,35,7.9
 Merrimack,David Munro,2,0,3,0,
 Boston College,Ernest Shelton,14,6,315,100,7.3
 Merrimack,Dylan Veillette,14,0,130,21,-5.4
@@ -3934,7 +3934,7 @@ Grambling,Dwayne Pierce,14,14,418,191,-5.3
 James Madison,Gage Lattimore,16,0,272,82,8.2
 James Madison,Marley Curtis,9,0,48,26,61.2
 North Dakota,Karson Ouse,4,0,46,6,-8.5
-Winthrop,Anthony Smith III,16,9,377,125,-11.9
+Winthrop,Anthony Smith III,17,9,395,131,-10.7
 Cincinnati,Trevian Carson,14,0,158,31,6.1
 Lindenwood,Dom Clay,16,8,288,115,5.7
 North Dakota State,Riley Massey,18,12,478,191,-4.4
@@ -4061,7 +4061,7 @@ Oregon State,Peteris Pinnis,16,0,177,45,35.3
 Illinois,Stefan Vaaks,13,1,306,202,32.1
 Purdue,Omer Mayer,15,2,201,45,-16.7
 Purdue,Antione West Jr,15,12,391,183,-3.0
-UNC Asheville,Ja'Corey Lipkins,16,12,353,193,0.5
+UNC Asheville,Ja'Corey Lipkins,17,13,370,193,-2.9
 Purdue Fort Wayne,Quentin Morgan,8,0,45,15,27.8
 Purdue Fort Wayne,EJ Mosley,15,15,390,135,-2.8
 Purdue Fort Wayne,Solomon Richard,3,0,16,3,19.9
@@ -4073,11 +4073,11 @@ Queens University,Isaiah Henry,17,8,391,151,-6.0
 Queens University,Matthew Walter,6,0,11,3,-27.4
 Queens University,Jordan Watford,15,15,454,203,0.8
 Queens University,Seamus Wilson,6,0,10,0,-101.3
-Quinnipiac,Keith McKnight,14,14,455,208,-9.4
-Gardner-Webb,Sam Nosakhare,15,15,392,35,-2.7
+Quinnipiac,Keith McKnight,15,15,491,226,-8.5
+Gardner-Webb,Sam Nosakhare,16,16,418,35,-5.8
 Quinnipiac,Jayden Reid,1,0,5,3,-68.1
 Quinnipiac,Christopher Skenderi,3,0,5,3,178.7
-Quinnipiac,Tai Turnage,14,1,318,123,2.9
+Quinnipiac,Tai Turnage,15,1,343,135,6.3
 Radford,Diogo Alves,3,0,16,12,53.8
 Radford,Frederik Erichsen,11,11,288,152,13.4
 Radford,Gabriel Ferreira,16,12,257,93,15.0
@@ -4106,10 +4106,10 @@ Rutgers,Gevonte Ware,10,0,54,19,18.4
 Washington,Harun Zrno,10,0,86,15,-3.4
 New Mexico State,Mark Lavrenov,14,12,323,129,4.1
 Sacramento State,Romari Robinson,12,5,168,32,-9.4
-Sacred Heart,Mooda Gittens,11,2,197,52,-14.3
+Sacred Heart,Mooda Gittens,12,2,213,59,-14.3
 Sacred Heart,Jeremiah Jacobs,7,0,32,8,-24.1
 Sacred Heart,Kevin Pikiell,2,0,14,8,-14.2
-Sacred Heart,Abdou Yadd,13,7,290,138,-11.1
+Sacred Heart,Abdou Yadd,14,8,312,154,-8.7
 Saint Joseph's,Owen Verna,14,0,125,42,-2.6
 Saint Joseph's,Austin Williford,13,7,292,67,-0.5
 Saint Louis,Badara Diakite,6,0,34,10,15.4
@@ -4183,7 +4183,7 @@ South Carolina State,Chris Parker,13,6,223,78,-12.7
 South Carolina State,Teon Tindal,14,4,210,82,-9.3
 South Carolina State,Noah Treadwell,14,7,327,149,-17.2
 Western Michigan,Mason Bendinger,13,1,274,98,18.7
-South Carolina Upstate,Coen Collier,15,6,208,36,-7.9
+South Carolina Upstate,Coen Collier,16,6,219,40,-3.4
 Lincoln (MO),Tyler Smith,1,0,11,2,-92.9
 Northern Illinois,Uzziah Buntyn,14,4,287,112,1.3
 South Dakota,Vince Buzelis,17,17,466,226,13.4
@@ -4355,7 +4355,7 @@ Lindenwood,Xavier Spencer,16,16,419,135,3.2
 Vermont,Darrel Yepdo,8,8,199,77,2.8
 UMBC,Riley Jacobs,15,15,394,136,10.7
 Little Rock,Jah'Likai King,13,12,419,200,-11.3
-UNC Asheville,Myles Mayfield,15,14,427,156,-5.4
+UNC Asheville,Myles Mayfield,16,14,444,158,-7.7
 UNC Asheville,Brayden Rivers,8,1,60,16,11.7
 Southern Utah,Jordan Brown,13,1,156,60,-8.1
 George Mason,Lilian Marville,8,0,64,5,-32.5
@@ -4393,7 +4393,7 @@ High Point,Filip Brankovic,16,0,170,78,14.7
 Tennessee Tech,Dane Christensen,6,0,57,18,9.1
 Western Michigan,Julien Gomez,13,1,266,108,14.0
 UT Rio Grande Valley,Luis Ramirez,2,0,5,0,-22.2
-Canisius,Demarris Winters,5,1,53,8,-58.6
+Canisius,Demarris Winters,6,1,64,8,-65.6
 NJIT,Matheo Coffi,15,13,398,115,-7.8
 UTSA,Dorian Hayes,8,0,75,27,-10.7
 Tulsa,Brent Moss,7,0,53,29,59.4
@@ -4477,7 +4477,7 @@ Wisconsin,Hayden Jones,13,5,246,69,7.3
 Wisconsin,Zach Kinziger,14,0,216,63,18.6
 Wofford,Davis Miller,4,0,42,22,39.4
 Loyola Maryland,Max Ortega,13,0,150,34,-32.3
-South Carolina Upstate,Alessandro Perotti,14,5,242,97,0.8
+South Carolina Upstate,Alessandro Perotti,15,5,260,108,2.9
 Jacksonville,Rex Stirling,13,3,189,63,0.7
 Wofford,Brian Sumpter,3,1,67,35,-16.9
 Youngstown State,Jayden Tyler,15,0,204,75,-10.0
@@ -4497,7 +4497,7 @@ Yale,Daniel Ogunyemi,15,15,370,126,18.4
 Yale,Jack Sullivan,15,15,347,68,-4.2
 Yale,Jacob Tsai,3,0,14,3,7.5
 Yale,Courtney Wallace,15,1,360,132,2.0
-Niagara,Tae Blackshear,13,0,177,94,10.8
+Niagara,Tae Blackshear,14,0,184,94,7.4
 Youngstown State,Jaiden Haynes,15,15,449,191,19.6
 San Diego State,Chance Gladden,14,14,378,148,38.9
 Pittsburgh,Macari Moore,7,0,22,4,-23.6
@@ -4736,7 +4736,7 @@ Willamette,Igor Sekulic,1,0,8,0,-133.4
 Willamette,Dra Uperesa-Thomas,1,0,10,2,-33.3
 Willamette,Gavin Hall,1,0,15,6,-36.3
 St. Thomas (FL),Amar Hot,1,0,11,8,9.6
-Gardner-Webb,Seth Brown,15,15,412,224,-5.2
+Gardner-Webb,Seth Brown,16,16,443,242,-6.7
 Fresno Pacific,Hugo Gonzalez Garcia,1,0,22,12,-37.1
 Fresno Pacific,Abram Potts,1,0,5,0,-118.9
 Fresno Pacific,Loukas Jones,1,1,21,9,-15.3
@@ -4750,7 +4750,7 @@ Penn State-York,Joey Valerio,1,1,15,2,-62.6
 Penn State-York,Donnell Campbell,1,0,18,3,-56.5
 Penn State-York,Corey Palmer,1,0,10,2,-81.7
 Penn State-York,Jeffery Ellison ll,1,0,1,0,
-Canisius,Will Fowler,14,1,196,49,-27.6
+Canisius,Will Fowler,15,1,204,49,-29.6
 St. Joseph's (NY),Jacob Idowu,2,2,58,16,-62.1
 St. Joseph's (NY),Colin Mills,2,2,54,23,-52.8
 St. Joseph's (NY),Austin Wrynn,2,0,39,14,-17.3
@@ -5397,7 +5397,7 @@ Mount Marty College,Hayden Anderson,2,0,11,1,-90.3
 Mount Marty College,Cohen Zahrbock,2,0,3,0,-133.2
 Mount Marty College,Ali Eren Celik,2,0,23,4,-44.0
 Bloomsburg,Chase Smucker,1,1,14,2,-58.0
-South Carolina Upstate,Ries Naugle,15,14,431,117,-0.4
+South Carolina Upstate,Ries Naugle,16,15,456,125,1.1
 Bloomsburg,Tre Simpson,1,0,23,8,-45.6
 Bloomsburg,Kaaba Murray,1,0,19,1,-101.5
 Bloomsburg,Thaddeus Lee,1,1,26,4,-73.1
@@ -5772,8 +5772,8 @@ California,Dominykas Daubaris,13,0,188,64,40.6
 California,Nicolas Mitrovic,1,0,2,0,
 California,Gabriel Sularski,5,0,12,6,56.6
 Canisius,Jerry Guerrero,14,2,175,56,-16.6
-Canisius,Alex Mack,14,1,241,52,2.1
-Canisius,Dorsett Mulcahy,7,0,33,4,-72.9
+Canisius,Alex Mack,15,1,249,55,2.6
+Canisius,Dorsett Mulcahy,8,0,34,4,-75.3
 Canisius,Will Taylor,1,0,1,0,
 Central Michigan,Tyre Acuff,5,0,13,9,31.7
 Central Michigan,Travis Ambrose,5,0,47,18,2.5
@@ -5827,12 +5827,12 @@ Florida State,Brandon Bass Jr.,15,4,270,118,27.4
 Florida State,JD Jones,2,0,4,0,
 Florida State,Marcis Ponder,15,13,289,112,26.5
 Florida State,Amare Robinson,4,0,7,2,-31.1
-Gardner-Webb,DJ Daniel,15,9,250,81,-13.0
-Gardner-Webb,David Gaymon,11,0,99,47,-1.5
+Gardner-Webb,DJ Daniel,16,10,260,81,-18.0
+Gardner-Webb,David Gaymon,12,0,121,59,1.6
 Gardner-Webb,Bryson Luther,9,0,25,9,-63.0
-Gardner-Webb,Brave Rutsindura,14,0,109,13,21.4
+Gardner-Webb,Brave Rutsindura,15,0,120,16,12.4
 Gardner-Webb,Ginuwine Tropnas,9,0,45,7,-43.2
-Gardner-Webb,Rue Wells,15,15,325,86,-21.2
+Gardner-Webb,Rue Wells,16,16,343,91,-20.5
 Georgia,David Ugonna Ike,11,0,66,13,1.8
 Georgia,Mading Kuany,14,0,138,56,16.3
 Georgia,Kemauri Millender,3,0,6,6,92.3
@@ -5902,25 +5902,25 @@ Louisville,Isaac Ellis,5,0,67,13,13.7
 Louisville,Boyuan Zhang,9,0,42,15,2.6
 Manhattan,Dusan Eric,9,1,87,35,-7.6
 Manhattan,Jahzar Greene,7,0,25,2,-64.3
-Manhattan,Isaac Johnson,13,2,179,50,2.1
+Manhattan,Isaac Johnson,14,2,184,51,0.7
 Manhattan,DaSean Lewis,8,0,13,6,44.2
-Manhattan,Novak Manojlovic,7,6,136,60,-9.1
-Manhattan,Anthony Pacciarelli,12,0,115,35,-5.7
-Marist,Brandon Arnold,12,0,159,14,-23.6
-Marist,Dywane Chess,13,13,405,170,-9.2
+Manhattan,Novak Manojlovic,8,7,159,62,-17.1
+Manhattan,Anthony Pacciarelli,13,0,139,48,-2.5
+Marist,Brandon Arnold,13,0,168,16,-14.9
+Marist,Dywane Chess,14,14,436,193,-6.5
 Marist,Drew Diaz,3,0,10,5,57.7
 Marist,Logan Franz,1,0,5,0,-91.4
-Marist,Brady MacAdams,12,0,132,33,-18.6
-Marist,Edward Onyia,13,13,295,57,-7.8
+Marist,Brady MacAdams,13,0,137,33,-16.4
+Marist,Edward Onyia,14,14,322,62,-4.2
 Marist,Logan Rodriguez,10,0,136,32,-17.6
-Marist,Cameron Sweeney,12,0,90,17,-43.6
+Marist,Cameron Sweeney,13,0,101,20,-38.7
 Maryland,Austin Brown,10,1,71,11,-29.2
 Maryland,Kaden House,13,3,248,117,18.5
 Maryland,Alex K'Medehouto,2,0,4,2,143.1
 Maryland,Baba Oladotun,14,4,269,112,6.7
 Maryland,Adama Tambedou,9,0,22,10,10.9
 Merrimack,Amare Guerra,5,0,58,14,-5.0
-Merrimack,Ayden Johnson,14,14,427,157,0.2
+Merrimack,Ayden Johnson,15,15,461,175,1.2
 Merrimack,JP Skoric,12,0,81,25,-5.0
 Merrimack,Rocco Westfield,9,0,41,8,15.5
 Miami,Christopher Birden Jr.,6,0,14,2,-17.4
@@ -5954,12 +5954,13 @@ Mount St. Mary's,Miquel Llompart,10,0,78,21,-38.6
 Mount St. Mary's,Julien Smith,14,0,161,38,-19.8
 Nebraska,Jacob Lanier,7,0,99,35,30.2
 Nebraska,Colin Rice,9,0,39,11,1.1
-Niagara,Brian Angeletti,11,0,78,23,-5.0
+Niagara,Brian Angeletti,12,0,80,23,-9.9
 Niagara,Daniel Emokhare,12,0,82,19,-11.9
-Niagara,Samuele Miccoli,13,13,406,160,-21.0
+Niagara,Samuele Miccoli,14,14,438,169,-21.6
 Niagara,Jackson Redmond,1,0,2,2,50.3
-Niagara,Fidel Rotta,13,13,276,127,-3.1
-Niagara,Ruey Ruey,13,13,323,130,11.1
+Niagara,Fidel Rotta,14,14,295,138,-6.7
+Niagara,Ruey Ruey,14,14,356,145,11.2
+Niagara,Noah Slingerland,1,0,18,10,49.5
 North Carolina,Maximo Adams,14,10,345,162,24.5
 North Carolina,Sayon Keita,14,14,299,78,6.0
 North Carolina,Alex Samodurov,13,0,154,43,24.2
@@ -6003,9 +6004,9 @@ Portland State,Nehemiah Pollard,14,0,145,65,39.2
 Portland State,Antonio Pusateri,10,0,101,51,60.0
 Portland State,Alexandros Skliros,10,0,92,23,23.2
 Quinnipiac,Nedas Cholevinskas,13,1,126,42,-22.9
-Quinnipiac,Tayeshawn Cunningham-Pemberton,13,13,351,157,-11.9
-Quinnipiac,Ali Diouf,12,2,125,40,-28.1
-Quinnipiac,Lucas Sekasi,14,14,479,136,-14.1
+Quinnipiac,Tayeshawn Cunningham-Pemberton,14,14,386,180,-7.9
+Quinnipiac,Ali Diouf,13,2,130,40,-28.0
+Quinnipiac,Lucas Sekasi,15,15,514,139,-14.4
 Rider,Mikes Connelly,10,0,65,36,19.8
 Rider,Segun Ezekiel Obe,14,1,119,30,34.4
 Rider,Bryce Presley,5,0,14,2,-67.6
@@ -6014,7 +6015,7 @@ Rider,Stephen Avegah Semey,6,0,48,13,2.7
 Rider,JJ Washington,10,0,99,30,-26.9
 Rider,Nasir Washington,12,0,117,33,-58.9
 Sacred Heart,DJ Brown,8,0,92,25,-27.5
-Sacred Heart,Kedrick Curtis,14,14,411,142,8.7
+Sacred Heart,Kedrick Curtis,15,15,448,162,12.8
 Saint Peter's,Mason Santiago,9,2,101,15,-38.1
 Siena,Andres Amon,14,0,75,17,-23.5
 Siena,Angelos Bratakos,2,0,2,2,
@@ -6637,7 +6638,7 @@ Maine,Kaden Bedard,1,0,7,2,37.0
 Maine,Hudson Franz,16,12,432,156,-8.3
 Maine,Wyatt Triestman,15,0,176,59,-3.5
 Maine,Wesley Waddles,8,0,59,18,-26.3
-Manhattan,Ben Pearce,10,10,322,108,-22.0
+Manhattan,Ben Pearce,11,10,349,120,-18.0
 Marquette,Colton Crowdis,5,0,5,0,-9.9
 Marquette,Alex Egbuonu,13,0,128,65,16.6
 Marquette,Ethan Johnston,9,0,79,18,19.4
@@ -6972,7 +6973,7 @@ Saint Louis,Jamison White,8,0,45,41,31.4
 Saint Mary's,Darius Bivins,16,0,428,183,19.6
 Saint Mary's,Cooper Lewis,3,0,14,6,-2.6
 Saint Mary's,Flynn Pavely,5,0,19,4,11.5
-Saint Peter's,Jordan Mathews,11,6,223,51,11.0
+Saint Peter's,Jordan Mathews,12,7,231,53,11.0
 Samford,Bradley Kemp,4,0,19,13,135.6
 Samford,Lawson Lee,9,0,65,23,-19.5
 Sam Houston,Mahliq Guiseppi-Kitson,10,1,60,25,-22.0
@@ -7039,9 +7040,9 @@ South Carolina State,Andre NGomabie,14,7,180,43,14.7
 South Carolina State,Jayden Pretty,8,2,126,41,-7.3
 South Carolina State,Treven Raymon,14,12,249,66,-21.3
 South Carolina Upstate,Joe Baldwin,5,0,13,6,91.4
-South Carolina Upstate,Derek Edmond,15,9,399,108,-16.1
+South Carolina Upstate,Derek Edmond,16,10,429,113,-15.5
 South Carolina Upstate,Noah Mvula,3,0,10,1,-46.1
-South Carolina Upstate,Jalyn Patterson,15,10,397,172,-10.9
+South Carolina Upstate,Jalyn Patterson,16,11,412,177,-12.0
 South Carolina Upstate,Kejuan Payne II,4,1,50,14,-45.0
 South Carolina Upstate,Andrej Radivojevic,3,0,29,2,-65.9
 South Dakota,Brandon Domsch,7,0,28,6,64.5
@@ -7401,12 +7402,12 @@ William & Mary,Will Feagles,15,0,199,86,-1.8
 William & Mary,Chris Richards,6,0,27,4,-43.1
 William & Mary,John Roland Jr.,14,12,165,61,-4.1
 William & Mary,Gavin Ward,15,0,336,150,32.7
-Winthrop,Joel Cwik,16,6,264,55,-2.4
-Winthrop,Tee Harris Jr.,8,0,65,28,19.9
+Winthrop,Joel Cwik,17,6,279,55,-5.8
+Winthrop,Tee Harris Jr.,9,0,66,28,21.2
 Winthrop,Robert Knotts III,5,0,9,1,-42.9
-Winthrop,Kyle Morgan,16,2,305,159,4.2
+Winthrop,Kyle Morgan,17,2,331,173,7.2
 Winthrop,Tyler Parrish,9,0,57,19,7.4
-Winthrop,Eesher Singh Sarai,16,4,221,114,5.5
+Winthrop,Eesher Singh Sarai,17,4,235,118,5.9
 Wisconsin,Jackson Ball,7,1,66,24,-1.1
 Wisconsin,Owen Foxwell,14,14,403,175,21.2
 Wisconsin,Isaac Riddle,3,0,4,0,-66.4

@@ -1,419 +1,555 @@
 home,away,start,source,kind,spread,total,home_ml,away_ml
-Winthrop,Gardner-Webb,2027-01-01T19:00:00Z,Kalshi,market,-2.5,165.5,-156.0,144.0
-Winthrop,Gardner-Webb,2027-01-01T19:00:00Z,Novig,market,-2.5,165.5,-153.0,141.0
-Winthrop,Gardner-Webb,2027-01-01T19:00:00Z,Polymarket (US),book,,,-156.0,150.0
-Winthrop,Gardner-Webb,2027-01-01T19:00:00Z,Polymarket,market,-1.5,164.5,-150.0,144.0
-Winthrop,Gardner-Webb,2027-01-01T19:00:00Z,BetMGM,book,-2.5,166.5,-175.0,135.0
-Winthrop,Gardner-Webb,2027-01-01T19:00:00Z,ProphetX,market,-2.5,165.5,-160.0,142.0
-Winthrop,Gardner-Webb,2027-01-01T19:00:00Z,DraftKings,book,-2.5,165.5,-160.0,124.0
-Winthrop,Gardner-Webb,2027-01-01T19:00:00Z,DraftKings Predictions,book,-2.5,165.5,-156.0,144.0
-Winthrop,Gardner-Webb,2027-01-01T19:00:00Z,Bovada,book,-2.5,165.5,-165.0,125.0
-Winthrop,Gardner-Webb,2027-01-01T19:00:00Z,BetRivers,book,-2.5,163.5,-195.0,130.0
-Winthrop,Gardner-Webb,2027-01-01T19:00:00Z,FanDuel,book,-2.5,165.5,-160.0,128.0
-Manhattan,Merrimack,2027-01-01T19:00:00Z,Polymarket,market,9.5,134.5,525.0,-567.0
-Manhattan,Merrimack,2027-01-01T19:00:00Z,Kalshi,market,10.5,135.5,525.0,-525.0
-Manhattan,Merrimack,2027-01-01T19:00:00Z,Novig,market,8.5,134.5,506.0,-545.0
-Manhattan,Merrimack,2027-01-01T19:00:00Z,Polymarket (US),book,,,525.0,-567.0
-Manhattan,Merrimack,2027-01-01T19:00:00Z,FanDuel,book,9.5,134.5,500.0,-800.0
-Manhattan,Merrimack,2027-01-01T19:00:00Z,ProphetX,market,9.5,134.5,510.0,-550.0
-Manhattan,Merrimack,2027-01-01T19:00:00Z,DraftKings,book,9.5,134.5,470.0,-750.0
-Manhattan,Merrimack,2027-01-01T19:00:00Z,DraftKings Predictions,book,8.5,135.5,525.0,-567.0
-Manhattan,Merrimack,2027-01-01T19:00:00Z,BetRivers,book,8.5,134.5,410.0,-910.0
-Manhattan,Merrimack,2027-01-01T19:00:00Z,BetMGM,book,9.5,134.5,450.0,-700.0
-Manhattan,Merrimack,2027-01-01T19:00:00Z,Bovada,book,8.0,136.5,375.0,-600.0
-Manhattan,Merrimack,2027-01-01T19:00:00Z,MyBookie.ag,book,8.5,136.5,395.0,-625.0
-Sacred Heart,Niagara,2027-01-01T19:00:00Z,Polymarket (US),book,,,-1150.0,1011.0
-Sacred Heart,Niagara,2027-01-01T19:00:00Z,Kalshi,market,-10.5,153.5,-1011.0,900.0
-Sacred Heart,Niagara,2027-01-01T19:00:00Z,Polymarket,market,-12.5,153.5,-1150.0,1011.0
-Sacred Heart,Niagara,2027-01-01T19:00:00Z,Novig,market,-11.5,146.5,-1150.0,953.0
-Sacred Heart,Niagara,2027-01-01T19:00:00Z,FanDuel,book,-12.5,152.5,-1450.0,750.0
-Sacred Heart,Niagara,2027-01-01T19:00:00Z,ProphetX,market,-12.5,152.5,-1200.0,910.0
-Sacred Heart,Niagara,2027-01-01T19:00:00Z,DraftKings,book,-12.5,152.5,-1450.0,750.0
-Sacred Heart,Niagara,2027-01-01T19:00:00Z,DraftKings Predictions,book,-12.5,153.5,-1011.0,900.0
-Sacred Heart,Niagara,2027-01-01T19:00:00Z,BetRivers,book,-10.5,154.5,-1667.0,540.0
-Sacred Heart,Niagara,2027-01-01T19:00:00Z,BetMGM,book,-12.5,152.5,-1100.0,625.0
-Sacred Heart,Niagara,2027-01-01T19:00:00Z,MyBookie.ag,book,-12.5,151.5,-1250.0,650.0
-Sacred Heart,Niagara,2027-01-01T19:00:00Z,Bovada,book,-12.5,152.0,-1400.0,700.0
-Quinnipiac,Saint Peter's,2027-01-01T19:00:00Z,Polymarket,market,-8.5,127.5,-426.0,400.0
-Quinnipiac,Saint Peter's,2027-01-01T19:00:00Z,Kalshi,market,-6.5,128.5,-426.0,400.0
-Quinnipiac,Saint Peter's,2027-01-01T19:00:00Z,Novig,market,-7.5,128.5,-426.0,388.0
-Quinnipiac,Saint Peter's,2027-01-01T19:00:00Z,Polymarket (US),book,,,-426.0,400.0
-Quinnipiac,Saint Peter's,2027-01-01T19:00:00Z,FanDuel,book,-8.5,127.5,-620.0,420.0
-Quinnipiac,Saint Peter's,2027-01-01T19:00:00Z,ProphetX,market,-8.5,128.5,-460.0,400.0
-Quinnipiac,Saint Peter's,2027-01-01T19:00:00Z,DraftKings,book,-8.5,128.5,-620.0,400.0
-Quinnipiac,Saint Peter's,2027-01-01T19:00:00Z,DraftKings Predictions,book,-7.5,129.5,-456.0,426.0
-Quinnipiac,Saint Peter's,2027-01-01T19:00:00Z,BetRivers,book,-7.5,129.5,-670.0,340.0
-Quinnipiac,Saint Peter's,2027-01-01T19:00:00Z,BetMGM,book,-8.5,128.5,-550.0,375.0
-Quinnipiac,Saint Peter's,2027-01-01T19:00:00Z,MyBookie.ag,book,-6.5,122.5,-333.0,260.0
-Quinnipiac,Saint Peter's,2027-01-01T19:00:00Z,Bovada,book,-8.0,127.5,-550.0,350.0
-South Carolina Upstate,UNC Asheville,2027-01-01T19:00:00Z,Kalshi,market,-6.5,144.5,-300.0,285.0
-South Carolina Upstate,UNC Asheville,2027-01-01T19:00:00Z,Novig,market,-6.5,145.5,-292.0,285.0
-South Carolina Upstate,UNC Asheville,2027-01-01T19:00:00Z,Polymarket (US),book,,,-300.0,285.0
-South Carolina Upstate,UNC Asheville,2027-01-01T19:00:00Z,Polymarket,market,-5.5,145.5,-300.0,285.0
-South Carolina Upstate,UNC Asheville,2027-01-01T19:00:00Z,BetMGM,book,-6.5,146.5,-285.0,210.0
-South Carolina Upstate,UNC Asheville,2027-01-01T19:00:00Z,ProphetX,market,-6.5,145.5,-280.0,280.0
-South Carolina Upstate,UNC Asheville,2027-01-01T19:00:00Z,DraftKings,book,-6.5,145.5,-345.0,250.0
-South Carolina Upstate,UNC Asheville,2027-01-01T19:00:00Z,DraftKings Predictions,book,-6.5,144.5,-300.0,285.0
-South Carolina Upstate,UNC Asheville,2027-01-01T19:00:00Z,Bovada,book,-5.5,145.5,-350.0,250.0
-South Carolina Upstate,UNC Asheville,2027-01-01T19:00:00Z,BetRivers,book,-5.5,145.5,-385.0,230.0
-South Carolina Upstate,UNC Asheville,2027-01-01T19:00:00Z,FanDuel,book,-6.5,145.5,-350.0,255.0
-Marist,Canisius,2027-01-01T19:02:28Z,Polymarket,market,-11.5,130.5,-1329.0,1150.0
-Marist,Canisius,2027-01-01T19:02:28Z,Kalshi,market,-10.5,131.5,-1329.0,1150.0
-Marist,Canisius,2027-01-01T19:02:28Z,Novig,market,-35.5,130.5,-1329.0,1150.0
-Marist,Canisius,2027-01-01T19:02:28Z,Polymarket (US),book,,,-1329.0,1150.0
-Marist,Canisius,2027-01-01T19:02:28Z,ProphetX,market,-12.5,131.5,-1400.0,1050.0
-Marist,Canisius,2027-01-01T19:02:28Z,DraftKings,book,-12.5,131.5,-2500.0,1100.0
-Marist,Canisius,2027-01-01T19:02:28Z,DraftKings Predictions,book,-12.5,132.5,-1329.0,1150.0
-Marist,Canisius,2027-01-01T19:02:28Z,BetRivers,book,-10.5,129.5,-2500.0,600.0
-Marist,Canisius,2027-01-01T19:02:28Z,BetMGM,book,-11.5,129.5,-1400.0,725.0
-Marist,Canisius,2027-01-01T19:02:28Z,Bovada,book,-12.5,132.5,-2800.0,1100.0
-Siena,Iona,2027-01-01T20:00:00Z,BetOnline.ag,book,-8.0,165.5,-360.0,289.0
-Siena,Iona,2027-01-01T20:00:00Z,LowVig.ag,book,-8.0,165.5,-360.0,289.0
-Siena,Iona,2027-01-01T20:00:00Z,Polymarket,market,-7.5,165.5,-317.0,300.0
-Siena,Iona,2027-01-01T20:00:00Z,Kalshi,market,-7.5,164.5,-335.0,300.0
-Siena,Iona,2027-01-01T20:00:00Z,Novig,market,-7.5,165.5,-317.0,308.0
-Siena,Iona,2027-01-01T20:00:00Z,Polymarket (US),book,,,-317.0,300.0
-Siena,Iona,2027-01-01T20:00:00Z,FanDuel,book,-7.5,164.5,-335.0,270.0
-Siena,Iona,2027-01-01T20:00:00Z,DraftKings,book,-7.5,165.5,-353.0,281.0
-Siena,Iona,2027-01-01T20:00:00Z,DraftKings Predictions,book,-7.5,165.5,-335.0,300.0
-Siena,Iona,2027-01-01T20:00:00Z,ProphetX,market,-7.5,164.5,-315.0,300.0
-Siena,Iona,2027-01-01T20:00:00Z,BetRivers,book,-8.5,165.5,-400.0,300.0
-Siena,Iona,2027-01-01T20:00:00Z,BetMGM,book,-7.5,164.5,-350.0,275.0
-Siena,Iona,2027-01-01T20:00:00Z,MyBookie.ag,book,-8.0,165.5,-360.0,275.0
-Siena,Iona,2027-01-01T20:00:00Z,BetUS,book,-8.0,165.5,-360.0,290.0
-Siena,Iona,2027-01-01T20:00:00Z,Bovada,book,-8.0,165.0,-350.0,275.0
-Siena,Iona,2027-01-01T20:00:00Z,BetOpenly,market,-8.0,164.5,-334.0,334.0
-Murray State,Drake,2027-01-01T21:00:00Z,BetOnline.ag,book,-16.0,155.5,-2000.0,1041.0
-Murray State,Drake,2027-01-01T21:00:00Z,Polymarket (US),book,,,-1567.0,1329.0
-Murray State,Drake,2027-01-01T21:00:00Z,Kalshi,market,-15.5,156.5,-1567.0,1329.0
-Murray State,Drake,2027-01-01T21:00:00Z,Polymarket,market,-15.5,155.5,,
-Murray State,Drake,2027-01-01T21:00:00Z,Novig,market,-15.5,155.5,-1438.0,1329.0
-Murray State,Drake,2027-01-01T21:00:00Z,LowVig.ag,book,-16.0,155.5,-2000.0,1041.0
-Murray State,Drake,2027-01-01T21:00:00Z,FanDuel,book,-15.5,155.5,-1800.0,920.0
-Murray State,Drake,2027-01-01T21:00:00Z,DraftKings,book,-15.5,155.5,-1620.0,1020.0
-Murray State,Drake,2027-01-01T21:00:00Z,DraftKings Predictions,book,-15.5,156.5,-1567.0,1329.0
-Murray State,Drake,2027-01-01T21:00:00Z,ProphetX,market,-15.5,155.5,-1400.0,1200.0
-Murray State,Drake,2027-01-01T21:00:00Z,BetRivers,book,-15.5,155.5,-2000.0,900.0
-Murray State,Drake,2027-01-01T21:00:00Z,BetMGM,book,-15.5,155.5,-1600.0,900.0
-Murray State,Drake,2027-01-01T21:00:00Z,MyBookie.ag,book,-15.5,155.5,-2000.0,940.0
-Murray State,Drake,2027-01-01T21:00:00Z,BetUS,book,-16.0,155.5,-2250.0,1150.0
-Murray State,Drake,2027-01-01T21:00:00Z,Bovada,book,-16.0,156.0,-1900.0,900.0
-Murray State,Drake,2027-01-01T21:00:00Z,BetOpenly,market,-16.0,156.0,-1515.0,1516.0
-Radford,Presbyterian,2027-01-01T21:00:00Z,BetOnline.ag,book,-1.0,139.5,-120.0,100.0
-Radford,Presbyterian,2027-01-01T21:00:00Z,Kalshi,market,-1.5,141.5,-113.0,108.0
-Radford,Presbyterian,2027-01-01T21:00:00Z,Novig,market,-1.5,140.5,-111.0,108.0
-Radford,Presbyterian,2027-01-01T21:00:00Z,Polymarket (US),book,,,-113.0,108.0
-Radford,Presbyterian,2027-01-01T21:00:00Z,Polymarket,market,-1.5,139.5,-113.0,108.0
-Radford,Presbyterian,2027-01-01T21:00:00Z,LowVig.ag,book,-1.0,139.5,-120.0,100.0
-Radford,Presbyterian,2027-01-01T21:00:00Z,BetMGM,book,-1.5,139.5,-120.0,100.0
-Radford,Presbyterian,2027-01-01T21:00:00Z,ProphetX,market,-1.5,139.5,-112.0,106.0
-Radford,Presbyterian,2027-01-01T21:00:00Z,DraftKings,book,-1.5,139.5,-120.0,-101.0
-Radford,Presbyterian,2027-01-01T21:00:00Z,DraftKings Predictions,book,-1.5,141.5,-113.0,108.0
-Radford,Presbyterian,2027-01-01T21:00:00Z,Bovada,book,-1.5,140.0,-120.0,100.0
-Radford,Presbyterian,2027-01-01T21:00:00Z,BetRivers,book,-1.5,139.5,-125.0,102.0
-Radford,Presbyterian,2027-01-01T21:00:00Z,FanDuel,book,-1.5,139.5,-122.0,102.0
-Radford,Presbyterian,2027-01-01T21:00:00Z,BetOpenly,market,-1.5,140.0,-116.0,112.0
-Belmont,UIC,2027-01-01T22:00:00Z,BetOnline.ag,book,1.0,136.5,100.0,-120.0
-Belmont,UIC,2027-01-01T22:00:00Z,Polymarket (US),book,,,113.0,-122.0
-Belmont,UIC,2027-01-01T22:00:00Z,Kalshi,market,1.5,136.5,113.0,-117.0
-Belmont,UIC,2027-01-01T22:00:00Z,Polymarket,market,1.5,136.5,113.0,-122.0
-Belmont,UIC,2027-01-01T22:00:00Z,Novig,market,1.5,136.5,115.0,-117.0
-Belmont,UIC,2027-01-01T22:00:00Z,LowVig.ag,book,1.0,136.5,100.0,-120.0
-Belmont,UIC,2027-01-01T22:00:00Z,FanDuel,book,1.5,135.5,-104.0,-115.0
-Belmont,UIC,2027-01-01T22:00:00Z,DraftKings,book,1.5,136.5,-101.0,-120.0
-Belmont,UIC,2027-01-01T22:00:00Z,DraftKings Predictions,book,1.5,135.5,113.0,-122.0
-Belmont,UIC,2027-01-01T22:00:00Z,ProphetX,market,1.5,135.5,115.0,-119.0
-Belmont,UIC,2027-01-01T22:00:00Z,BetRivers,book,1.5,135.5,107.0,-132.0
-Belmont,UIC,2027-01-01T22:00:00Z,BetMGM,book,1.5,136.5,100.0,-120.0
-Belmont,UIC,2027-01-01T22:00:00Z,MyBookie.ag,book,1.5,136.5,103.0,-126.0
-Belmont,UIC,2027-01-01T22:00:00Z,BetUS,book,1.5,136.5,100.0,-120.0
-Belmont,UIC,2027-01-01T22:00:00Z,Bovada,book,2.0,136.5,105.0,-125.0
-Belmont,UIC,2027-01-01T22:00:00Z,BetOpenly,market,1.5,136.5,110.0,-117.0
+Siena,Iona,2027-01-01T20:03:18Z,Polymarket,market,-14.5,154.5,-99900.0,19900.0
+Siena,Iona,2027-01-01T20:03:18Z,Kalshi,market,-14.5,154.5,-100000.0,9900.0
+Siena,Iona,2027-01-01T20:03:18Z,Novig,market,-14.5,169.5,-100000.0,33233.0
+Siena,Iona,2027-01-01T20:03:18Z,Polymarket (US),book,,,-9900.0,4900.0
+Siena,Iona,2027-01-01T20:03:18Z,DraftKings,book,-14.5,155.5,,
+Siena,Iona,2027-01-01T20:03:18Z,DraftKings Predictions,book,-13.5,156.5,,
+Siena,Iona,2027-01-01T20:03:18Z,ProphetX,market,-14.5,,,
+Siena,Iona,2027-01-01T20:03:18Z,BetRivers,book,-13.5,155.5,,
+Siena,Iona,2027-01-01T20:03:18Z,BetMGM,book,-14.5,154.5,-10000.0,3300.0
+Siena,Iona,2027-01-01T20:03:18Z,Bovada,book,-14.5,155.5,,
+Radford,Presbyterian,2027-01-01T21:01:09Z,Kalshi,market,-3.5,141.5,-233.0,223.0
+Radford,Presbyterian,2027-01-01T21:01:09Z,Novig,market,-3.5,141.5,-217.0,199.0
+Radford,Presbyterian,2027-01-01T21:01:09Z,Polymarket (US),book,,,-233.0,223.0
+Radford,Presbyterian,2027-01-01T21:01:09Z,Polymarket,market,-4.5,141.5,-233.0,223.0
+Radford,Presbyterian,2027-01-01T21:01:09Z,BetMGM,book,-5.5,143.5,-250.0,190.0
+Radford,Presbyterian,2027-01-01T21:01:09Z,ProphetX,market,-5.5,142.5,-275.0,255.0
+Radford,Presbyterian,2027-01-01T21:01:09Z,DraftKings,book,-5.5,142.5,-315.0,230.0
+Radford,Presbyterian,2027-01-01T21:01:09Z,DraftKings Predictions,book,-5.5,141.5,-270.0,257.0
+Radford,Presbyterian,2027-01-01T21:01:09Z,Bovada,book,-5.5,142.5,-325.0,230.0
+Radford,Presbyterian,2027-01-01T21:01:09Z,BetRivers,book,-3.5,141.5,-240.0,150.0
+Radford,Presbyterian,2027-01-01T21:01:09Z,FanDuel,book,-5.5,142.5,-280.0,215.0
+Murray State,Drake,2027-01-01T21:03:23Z,Polymarket (US),book,,,-669.0,614.0
+Murray State,Drake,2027-01-01T21:03:23Z,Kalshi,market,-8.5,159.5,-488.0,456.0
+Murray State,Drake,2027-01-01T21:03:23Z,Polymarket,market,-9.5,161.5,,
+Murray State,Drake,2027-01-01T21:03:23Z,Novig,market,-9.5,145.5,-641.0,525.0
+Murray State,Drake,2027-01-01T21:03:23Z,FanDuel,book,-9.5,160.5,-720.0,460.0
+Murray State,Drake,2027-01-01T21:03:23Z,DraftKings,book,-10.5,160.5,-830.0,542.0
+Murray State,Drake,2027-01-01T21:03:23Z,DraftKings Predictions,book,-8.5,162.5,-456.0,426.0
+Murray State,Drake,2027-01-01T21:03:23Z,ProphetX,market,-8.5,159.5,-450.0,415.0
+Murray State,Drake,2027-01-01T21:03:23Z,BetRivers,book,-10.5,160.5,-1430.0,500.0
+Murray State,Drake,2027-01-01T21:03:23Z,BetMGM,book,-8.5,161.5,-625.0,400.0
+Murray State,Drake,2027-01-01T21:03:23Z,MyBookie.ag,book,-10.5,153.5,-1000.0,525.0
+Murray State,Drake,2027-01-01T21:03:23Z,Bovada,book,-9.0,160.5,-650.0,400.0
+Belmont,UIC,2027-01-01T22:00:00Z,BetOnline.ag,book,1.5,133.5,105.0,-125.0
+Belmont,UIC,2027-01-01T22:00:00Z,Polymarket (US),book,,,113.0,-117.0
+Belmont,UIC,2027-01-01T22:00:00Z,Kalshi,market,1.5,134.5,113.0,-117.0
+Belmont,UIC,2027-01-01T22:00:00Z,Polymarket,market,1.5,133.5,113.0,-117.0
+Belmont,UIC,2027-01-01T22:00:00Z,Novig,market,1.5,133.5,115.0,-117.0
+Belmont,UIC,2027-01-01T22:00:00Z,LowVig.ag,book,1.5,133.5,105.0,-125.0
+Belmont,UIC,2027-01-01T22:00:00Z,FanDuel,book,1.5,133.5,-104.0,-115.0
+Belmont,UIC,2027-01-01T22:00:00Z,DraftKings,book,1.5,134.5,101.0,-122.0
+Belmont,UIC,2027-01-01T22:00:00Z,DraftKings Predictions,book,1.5,132.5,113.0,-117.0
+Belmont,UIC,2027-01-01T22:00:00Z,ProphetX,market,1.5,133.5,113.0,-118.0
+Belmont,UIC,2027-01-01T22:00:00Z,BetRivers,book,1.5,134.5,107.0,-132.0
+Belmont,UIC,2027-01-01T22:00:00Z,BetMGM,book,1.5,133.5,100.0,-120.0
+Belmont,UIC,2027-01-01T22:00:00Z,MyBookie.ag,book,1.5,134.5,103.0,-126.0
+Belmont,UIC,2027-01-01T22:00:00Z,BetUS,book,1.5,133.5,105.0,-125.0
+Belmont,UIC,2027-01-01T22:00:00Z,Bovada,book,1.5,134.0,105.0,-125.0
+Belmont,UIC,2027-01-01T22:00:00Z,BetOpenly,market,2.0,133.5,110.0,-117.0
 Longwood,Charleston Southern,2027-01-01T22:00:00Z,BetOnline.ag,book,-4.5,162.5,-180.0,157.0
-Longwood,Charleston Southern,2027-01-01T22:00:00Z,Kalshi,market,-3.5,161.5,-186.0,170.0
-Longwood,Charleston Southern,2027-01-01T22:00:00Z,Novig,market,-4.5,162.5,-178.0,170.0
+Longwood,Charleston Southern,2027-01-01T22:00:00Z,Kalshi,market,-3.5,161.5,-178.0,170.0
+Longwood,Charleston Southern,2027-01-01T22:00:00Z,Novig,market,-4.5,162.5,-174.0,170.0
 Longwood,Charleston Southern,2027-01-01T22:00:00Z,Polymarket (US),book,,,-178.0,170.0
 Longwood,Charleston Southern,2027-01-01T22:00:00Z,Polymarket,market,-4.5,162.5,-178.0,170.0
 Longwood,Charleston Southern,2027-01-01T22:00:00Z,LowVig.ag,book,-4.5,162.5,-180.0,157.0
 Longwood,Charleston Southern,2027-01-01T22:00:00Z,BetMGM,book,-4.5,162.5,-190.0,155.0
-Longwood,Charleston Southern,2027-01-01T22:00:00Z,ProphetX,market,-4.5,161.5,-182.0,172.0
+Longwood,Charleston Southern,2027-01-01T22:00:00Z,ProphetX,market,-4.5,162.5,-178.0,172.0
 Longwood,Charleston Southern,2027-01-01T22:00:00Z,DraftKings,book,-4.5,162.5,-191.0,157.0
 Longwood,Charleston Southern,2027-01-01T22:00:00Z,DraftKings Predictions,book,-4.5,162.5,-178.0,170.0
-Longwood,Charleston Southern,2027-01-01T22:00:00Z,Bovada,book,-4.5,163.0,-185.0,160.0
+Longwood,Charleston Southern,2027-01-01T22:00:00Z,Bovada,book,-4.5,162.5,-195.0,165.0
 Longwood,Charleston Southern,2027-01-01T22:00:00Z,BetRivers,book,-4.5,162.5,-200.0,160.0
-Longwood,Charleston Southern,2027-01-01T22:00:00Z,BetOpenly,market,-4.5,163.5,-174.0,162.0
-Longwood,Charleston Southern,2027-01-01T22:00:00Z,FanDuel,book,-4.5,161.5,-194.0,162.0
+Longwood,Charleston Southern,2027-01-01T22:00:00Z,BetOpenly,market,-4.5,162.5,-176.0,162.0
+Longwood,Charleston Southern,2027-01-01T22:00:00Z,FanDuel,book,-4.5,162.5,-192.0,160.0
 Rider,Fairfield,2027-01-02T00:00:00Z,BetOnline.ag,book,9.0,138.0,350.0,-450.0
-Rider,Fairfield,2027-01-02T00:00:00Z,Polymarket (US),book,,,400.0,-426.0
-Rider,Fairfield,2027-01-02T00:00:00Z,Kalshi,market,9.5,137.5,400.0,-426.0
-Rider,Fairfield,2027-01-02T00:00:00Z,Polymarket,market,9.5,138.5,426.0,-456.0
-Rider,Fairfield,2027-01-02T00:00:00Z,Novig,market,9.5,138.5,413.0,-426.0
+Rider,Fairfield,2027-01-02T00:00:00Z,Polymarket (US),book,,,426.0,-456.0
+Rider,Fairfield,2027-01-02T00:00:00Z,Kalshi,market,9.5,137.5,400.0,-456.0
+Rider,Fairfield,2027-01-02T00:00:00Z,Polymarket,market,9.5,138.5,400.0,-456.0
+Rider,Fairfield,2027-01-02T00:00:00Z,Novig,market,9.5,138.5,426.0,-441.0
 Rider,Fairfield,2027-01-02T00:00:00Z,LowVig.ag,book,9.0,138.0,350.0,-450.0
-Rider,Fairfield,2027-01-02T00:00:00Z,FanDuel,book,9.5,138.5,310.0,-400.0
+Rider,Fairfield,2027-01-02T00:00:00Z,FanDuel,book,9.5,138.5,340.0,-450.0
 Rider,Fairfield,2027-01-02T00:00:00Z,DraftKings,book,9.5,138.5,351.0,-450.0
-Rider,Fairfield,2027-01-02T00:00:00Z,DraftKings Predictions,book,9.5,138.5,400.0,-456.0
+Rider,Fairfield,2027-01-02T00:00:00Z,DraftKings Predictions,book,9.5,138.5,426.0,-456.0
 Rider,Fairfield,2027-01-02T00:00:00Z,BetRivers,book,8.5,138.5,360.0,-500.0
-Rider,Fairfield,2027-01-02T00:00:00Z,BetMGM,book,9.5,138.5,340.0,-450.0
+Rider,Fairfield,2027-01-02T00:00:00Z,BetMGM,book,9.5,138.5,350.0,-475.0
 Rider,Fairfield,2027-01-02T00:00:00Z,ProphetX,market,9.5,138.5,420.0,-440.0
-Rider,Fairfield,2027-01-02T00:00:00Z,MyBookie.ag,book,9.0,138.5,340.0,-469.0
+Rider,Fairfield,2027-01-02T00:00:00Z,MyBookie.ag,book,9.0,138.0,340.0,-469.0
 Rider,Fairfield,2027-01-02T00:00:00Z,BetUS,book,9.0,138.0,340.0,-435.0
 Rider,Fairfield,2027-01-02T00:00:00Z,Bovada,book,9.5,138.5,375.0,-525.0
-Rider,Fairfield,2027-01-02T00:00:00Z,BetOpenly,market,9.0,138.0,388.0,-388.0
-Iowa State,Arizona,2027-01-02T17:00:00Z,DraftKings,book,-1.5,150.5,-123.0,102.0
-Iowa State,Arizona,2027-01-02T17:00:00Z,Novig,market,-2.5,151.5,-130.0,122.0
-Iowa State,Arizona,2027-01-02T17:00:00Z,Polymarket (US),book,,,-133.0,127.0
-Iowa State,Arizona,2027-01-02T17:00:00Z,Kalshi,market,-2.5,151.5,-122.0,122.0
-Iowa State,Arizona,2027-01-02T17:00:00Z,Polymarket,market,-1.5,150.5,-133.0,122.0
-Iowa State,Arizona,2027-01-02T17:00:00Z,DraftKings Predictions,book,-2.5,150.5,-127.0,113.0
-Iowa State,Arizona,2027-01-02T17:00:00Z,FanDuel,book,-2.5,150.5,-134.0,112.0
-Iowa State,Arizona,2027-01-02T17:00:00Z,BetRivers,book,-1.5,150.5,-121.0,-103.0
-Iowa State,Arizona,2027-01-02T17:00:00Z,ProphetX,market,-2.5,150.5,-132.0,119.0
-Iowa State,Arizona,2027-01-02T17:00:00Z,BetMGM,book,-1.5,150.5,-130.0,105.0
-Iowa State,Arizona,2027-01-02T17:00:00Z,MyBookie.ag,book,-1.5,150.5,-129.0,106.0
-Iowa State,Arizona,2027-01-02T17:00:00Z,BetOpenly,market,-1.5,150.5,-119.0,118.0
-Baylor,Kansas State,2027-01-02T17:00:00Z,FanDuel,book,-15.5,152.5,-1700.0,920.0
+Rider,Fairfield,2027-01-02T00:00:00Z,BetOpenly,market,9.5,138.0,454.0,-454.0
+Iowa State,Arizona,2027-01-02T17:00:00Z,DraftKings,book,-4.5,150.5,-170.0,140.0
+Iowa State,Arizona,2027-01-02T17:00:00Z,Novig,market,-3.5,150.5,-156.0,147.0
+Iowa State,Arizona,2027-01-02T17:00:00Z,Polymarket (US),book,,,-156.0,150.0
+Iowa State,Arizona,2027-01-02T17:00:00Z,Kalshi,market,-3.5,150.5,-156.0,150.0
+Iowa State,Arizona,2027-01-02T17:00:00Z,Polymarket,market,-3.5,150.5,-156.0,144.0
+Iowa State,Arizona,2027-01-02T17:00:00Z,DraftKings Predictions,book,-3.5,150.5,-156.0,144.0
+Iowa State,Arizona,2027-01-02T17:00:00Z,FanDuel,book,-3.5,150.5,-166.0,138.0
+Iowa State,Arizona,2027-01-02T17:00:00Z,BetRivers,book,-1.5,150.5,-143.0,117.0
+Iowa State,Arizona,2027-01-02T17:00:00Z,ProphetX,market,-3.5,150.5,-158.0,148.0
+Iowa State,Arizona,2027-01-02T17:00:00Z,BetMGM,book,-4.5,150.5,-175.0,145.0
+Iowa State,Arizona,2027-01-02T17:00:00Z,BetOpenly,market,-4.0,150.5,-155.0,118.0
+Iowa State,Arizona,2027-01-02T17:00:00Z,LowVig.ag,book,-4.0,150.0,,
+Iowa State,Arizona,2027-01-02T17:00:00Z,BetOnline.ag,book,-4.0,150.0,,
+Baylor,Kansas State,2027-01-02T17:00:00Z,FanDuel,book,-14.5,152.5,-1450.0,860.0
 Baylor,Kansas State,2027-01-02T17:00:00Z,Kalshi,market,-15.5,153.5,-1150.0,1011.0
-Baylor,Kansas State,2027-01-02T17:00:00Z,Polymarket,market,-15.5,153.5,-1567.0,1011.0
+Baylor,Kansas State,2027-01-02T17:00:00Z,Polymarket,market,-15.5,153.5,-1329.0,1011.0
 Baylor,Kansas State,2027-01-02T17:00:00Z,Polymarket (US),book,,,-1329.0,1011.0
-Baylor,Kansas State,2027-01-02T17:00:00Z,Novig,market,-15.5,153.5,-1329.0,1076.0
-Baylor,Kansas State,2027-01-02T17:00:00Z,MyBookie.ag,book,-15.5,152.5,-1786.0,870.0
-Baylor,Kansas State,2027-01-02T17:00:00Z,ProphetX,market,-15.5,152.5,-1350.0,1100.0
-Baylor,Kansas State,2027-01-02T17:00:00Z,DraftKings,book,-15.5,152.5,,
-Baylor,Kansas State,2027-01-02T17:00:00Z,DraftKings Predictions,book,-15.5,153.5,,
-Cincinnati,Texas Tech,2027-01-02T17:00:00Z,FanDuel,book,-1.5,138.5,-120.0,100.0
-Cincinnati,Texas Tech,2027-01-02T17:00:00Z,Polymarket,market,-1.5,139.5,-113.0,100.0
-Cincinnati,Texas Tech,2027-01-02T17:00:00Z,Kalshi,market,-1.5,139.5,-108.0,104.0
-Cincinnati,Texas Tech,2027-01-02T17:00:00Z,Novig,market,-1.5,139.5,-108.0,102.0
-Cincinnati,Texas Tech,2027-01-02T17:00:00Z,Polymarket (US),book,,,-108.0,104.0
+Baylor,Kansas State,2027-01-02T17:00:00Z,Novig,market,-14.5,153.5,-1233.0,1076.0
+Baylor,Kansas State,2027-01-02T17:00:00Z,ProphetX,market,-14.5,152.5,-1300.0,1100.0
+Baylor,Kansas State,2027-01-02T17:00:00Z,DraftKings,book,-14.5,154.5,-1400.0,920.0
+Baylor,Kansas State,2027-01-02T17:00:00Z,DraftKings Predictions,book,-14.5,153.5,,
+Baylor,Kansas State,2027-01-02T17:00:00Z,BetMGM,book,-14.5,153.5,-1400.0,800.0
+Baylor,Kansas State,2027-01-02T17:00:00Z,LowVig.ag,book,-14.5,154.0,,
+Baylor,Kansas State,2027-01-02T17:00:00Z,BetOnline.ag,book,-14.5,154.0,,
+Baylor,Kansas State,2027-01-02T17:00:00Z,BetRivers,book,-14.5,152.5,-2000.0,850.0
+Campbell,Towson,2027-01-02T17:00:00Z,FanDuel,book,-1.5,138.5,-113.0,-108.0
+Campbell,Towson,2027-01-02T17:00:00Z,Kalshi,market,-1.5,137.5,-117.0,108.0
+Campbell,Towson,2027-01-02T17:00:00Z,Polymarket (US),book,,,-117.0,113.0
+Campbell,Towson,2027-01-02T17:00:00Z,Polymarket,market,-1.5,139.5,-117.0,108.0
+Campbell,Towson,2027-01-02T17:00:00Z,Novig,market,-1.5,139.5,-115.0,108.0
+Campbell,Towson,2027-01-02T17:00:00Z,ProphetX,market,-1.5,138.5,-121.0,103.0
+Campbell,Towson,2027-01-02T17:00:00Z,DraftKings,book,-1.5,139.5,-113.0,-107.0
+Campbell,Towson,2027-01-02T17:00:00Z,BetMGM,book,-1.5,139.5,-120.0,100.0
+Campbell,Towson,2027-01-02T17:00:00Z,DraftKings Predictions,book,-1.5,138.5,-117.0,100.0
+Campbell,Towson,2027-01-02T17:00:00Z,LowVig.ag,book,-1.5,139.5,,
+Campbell,Towson,2027-01-02T17:00:00Z,BetOnline.ag,book,-1.5,139.5,,
+Cincinnati,Texas Tech,2027-01-02T17:00:00Z,FanDuel,book,-1.5,137.5,-120.0,100.0
+Cincinnati,Texas Tech,2027-01-02T17:00:00Z,Polymarket,market,-1.5,137.5,-117.0,108.0
+Cincinnati,Texas Tech,2027-01-02T17:00:00Z,Kalshi,market,-1.5,138.5,-117.0,113.0
+Cincinnati,Texas Tech,2027-01-02T17:00:00Z,Novig,market,-1.5,137.5,-115.0,113.0
+Cincinnati,Texas Tech,2027-01-02T17:00:00Z,Polymarket (US),book,,,-113.0,108.0
 Cincinnati,Texas Tech,2027-01-02T17:00:00Z,BetRivers,book,-1.5,137.5,-132.0,106.0
-Cincinnati,Texas Tech,2027-01-02T17:00:00Z,DraftKings,book,-1.5,137.5,-122.0,101.0
-Cincinnati,Texas Tech,2027-01-02T17:00:00Z,DraftKings Predictions,book,-1.5,138.5,-113.0,104.0
-Cincinnati,Texas Tech,2027-01-02T17:00:00Z,ProphetX,market,-1.5,138.5,-111.0,101.0
-Cincinnati,Texas Tech,2027-01-02T17:00:00Z,BetMGM,book,-1.5,138.5,-120.0,100.0
-Cincinnati,Texas Tech,2027-01-02T17:00:00Z,MyBookie.ag,book,-1.5,137.5,-126.0,103.0
-Syracuse,Georgia Tech,2027-01-02T17:00:00Z,FanDuel,book,-14.5,151.5,-1450.0,890.0
-Syracuse,Georgia Tech,2027-01-02T17:00:00Z,Kalshi,market,-15.5,149.5,-1150.0,900.0
-Syracuse,Georgia Tech,2027-01-02T17:00:00Z,Polymarket (US),book,,,-1150.0,900.0
-Syracuse,Georgia Tech,2027-01-02T17:00:00Z,Polymarket,market,,,-1150.0,900.0
-Syracuse,Georgia Tech,2027-01-02T17:00:00Z,Novig,market,-15.5,149.5,-1076.0,953.0
-Syracuse,Georgia Tech,2027-01-02T17:00:00Z,MyBookie.ag,book,-15.0,151.5,-1587.0,820.0
-Iowa,Ohio State,2027-01-02T17:00:00Z,FanDuel,book,-3.5,143.5,-150.0,126.0
+Cincinnati,Texas Tech,2027-01-02T17:00:00Z,DraftKings,book,-1.5,137.5,-126.0,105.0
+Cincinnati,Texas Tech,2027-01-02T17:00:00Z,DraftKings Predictions,book,-1.5,138.5,-117.0,108.0
+Cincinnati,Texas Tech,2027-01-02T17:00:00Z,ProphetX,market,-1.5,137.5,-115.0,106.0
+Cincinnati,Texas Tech,2027-01-02T17:00:00Z,BetMGM,book,-1.5,137.5,-120.0,100.0
+Cincinnati,Texas Tech,2027-01-02T17:00:00Z,LowVig.ag,book,-1.0,138.0,,
+Cincinnati,Texas Tech,2027-01-02T17:00:00Z,BetOnline.ag,book,-1.0,138.0,,
+Syracuse,Georgia Tech,2027-01-02T17:00:00Z,FanDuel,book,-16.5,150.5,-2300.0,1100.0
+Syracuse,Georgia Tech,2027-01-02T17:00:00Z,Kalshi,market,-15.5,148.5,-1329.0,1150.0
+Syracuse,Georgia Tech,2027-01-02T17:00:00Z,Polymarket (US),book,,,-1567.0,1150.0
+Syracuse,Georgia Tech,2027-01-02T17:00:00Z,Polymarket,market,-16.5,149.5,-1329.0,1150.0
+Syracuse,Georgia Tech,2027-01-02T17:00:00Z,Novig,market,-16.5,149.5,-1329.0,1150.0
+Syracuse,Georgia Tech,2027-01-02T17:00:00Z,ProphetX,market,-16.5,150.5,-1400.0,1050.0
+Syracuse,Georgia Tech,2027-01-02T17:00:00Z,DraftKings,book,-16.5,149.5,-2000.0,1220.0
+Syracuse,Georgia Tech,2027-01-02T17:00:00Z,DraftKings Predictions,book,-16.5,150.5,-3233.0,669.0
+Syracuse,Georgia Tech,2027-01-02T17:00:00Z,BetMGM,book,-16.5,149.5,-2000.0,1000.0
+Syracuse,Georgia Tech,2027-01-02T17:00:00Z,LowVig.ag,book,-16.5,149.0,,
+Syracuse,Georgia Tech,2027-01-02T17:00:00Z,BetOnline.ag,book,-16.5,149.0,,
+Syracuse,Georgia Tech,2027-01-02T17:00:00Z,BetRivers,book,-16.5,149.5,-3335.0,1050.0
+Iowa,Ohio State,2027-01-02T17:00:00Z,FanDuel,book,-3.5,141.5,-152.0,128.0
 Iowa,Ohio State,2027-01-02T17:00:00Z,Kalshi,market,-2.5,142.5,-150.0,144.0
 Iowa,Ohio State,2027-01-02T17:00:00Z,Polymarket (US),book,,,-156.0,150.0
-Iowa,Ohio State,2027-01-02T17:00:00Z,Novig,market,-3.5,133.5,-153.0,144.0
-Iowa,Ohio State,2027-01-02T17:00:00Z,Polymarket,market,,,-156.0,144.0
-Iowa,Ohio State,2027-01-02T17:00:00Z,MyBookie.ag,book,-3.5,143.5,-171.0,139.0
-Purdue,Rutgers,2027-01-02T17:00:00Z,FanDuel,book,-7.5,149.5,-350.0,280.0
-Purdue,Rutgers,2027-01-02T17:00:00Z,Novig,market,-7.5,149.5,-344.0,308.0
-Purdue,Rutgers,2027-01-02T17:00:00Z,Kalshi,market,-8.5,149.5,-335.0,300.0
-Purdue,Rutgers,2027-01-02T17:00:00Z,Polymarket,market,,,-335.0,300.0
-Purdue,Rutgers,2027-01-02T17:00:00Z,Polymarket (US),book,,,-335.0,300.0
-Purdue,Rutgers,2027-01-02T17:00:00Z,ProphetX,market,-7.5,149.5,-475.0,300.0
-Purdue,Rutgers,2027-01-02T17:00:00Z,MyBookie.ag,book,-8.0,149.5,-360.0,275.0
-Xavier,Seton Hall,2027-01-02T17:00:00Z,FanDuel,book,-7.5,140.5,-320.0,255.0
-Xavier,Seton Hall,2027-01-02T17:00:00Z,Kalshi,market,-8.5,142.5,-285.0,257.0
-Xavier,Seton Hall,2027-01-02T17:00:00Z,Polymarket,market,,,-285.0,257.0
-Xavier,Seton Hall,2027-01-02T17:00:00Z,Polymarket (US),book,,,-285.0,257.0
-Xavier,Seton Hall,2027-01-02T17:00:00Z,Novig,market,-7.5,142.5,-285.0,270.0
-Xavier,Seton Hall,2027-01-02T17:00:00Z,MyBookie.ag,book,-7.5,140.5,-340.0,260.0
-VCU,Duquesne,2027-01-02T17:30:00Z,FanDuel,book,-14.5,145.5,-1400.0,810.0
-VCU,Duquesne,2027-01-02T17:30:00Z,Kalshi,market,-16.5,144.5,-1329.0,1011.0
-VCU,Duquesne,2027-01-02T17:30:00Z,Polymarket,market,,,-1329.0,1011.0
-VCU,Duquesne,2027-01-02T17:30:00Z,Novig,market,-20.5,170.5,-1329.0,1076.0
-VCU,Duquesne,2027-01-02T17:30:00Z,Polymarket (US),book,,,-1567.0,1011.0
-NC State,Clemson,2027-01-02T18:00:00Z,FanDuel,book,-8.5,140.5,-375.0,290.0
-NC State,Clemson,2027-01-02T18:00:00Z,Polymarket (US),book,,,-376.0,355.0
-NC State,Clemson,2027-01-02T18:00:00Z,Novig,market,-27.5,162.5,-365.0,285.0
-NC State,Clemson,2027-01-02T18:00:00Z,Polymarket,market,,,-355.0,285.0
+Iowa,Ohio State,2027-01-02T17:00:00Z,Novig,market,-2.5,124.5,-150.0,138.0
+Iowa,Ohio State,2027-01-02T17:00:00Z,Polymarket,market,-3.5,141.5,-156.0,144.0
+Iowa,Ohio State,2027-01-02T17:00:00Z,ProphetX,market,-3.5,141.5,-156.0,142.0
+Iowa,Ohio State,2027-01-02T17:00:00Z,DraftKings,book,-3.5,140.5,-156.0,129.0
+Iowa,Ohio State,2027-01-02T17:00:00Z,DraftKings Predictions,book,-3.5,141.5,-156.0,127.0
+Iowa,Ohio State,2027-01-02T17:00:00Z,BetMGM,book,-2.5,140.5,-155.0,125.0
+Iowa,Ohio State,2027-01-02T17:00:00Z,LowVig.ag,book,-3.0,140.5,,
+Iowa,Ohio State,2027-01-02T17:00:00Z,BetOnline.ag,book,-3.0,140.5,,
+Iowa,Ohio State,2027-01-02T17:00:00Z,BetRivers,book,-3.5,141.5,-165.0,132.0
+Purdue,Rutgers,2027-01-02T17:00:00Z,FanDuel,book,-7.5,150.5,-350.0,280.0
+Purdue,Rutgers,2027-01-02T17:00:00Z,Novig,market,-8.5,151.5,-344.0,317.0
+Purdue,Rutgers,2027-01-02T17:00:00Z,Kalshi,market,-8.5,151.5,-335.0,317.0
+Purdue,Rutgers,2027-01-02T17:00:00Z,Polymarket,market,-8.5,151.5,-335.0,300.0
+Purdue,Rutgers,2027-01-02T17:00:00Z,Polymarket (US),book,,,-355.0,317.0
+Purdue,Rutgers,2027-01-02T17:00:00Z,ProphetX,market,-7.5,150.5,-350.0,300.0
+Purdue,Rutgers,2027-01-02T17:00:00Z,DraftKings,book,-8.5,152.5,-352.0,280.0
+Purdue,Rutgers,2027-01-02T17:00:00Z,DraftKings Predictions,book,-8.5,150.5,-355.0,300.0
+Purdue,Rutgers,2027-01-02T17:00:00Z,BetMGM,book,-8.5,152.5,-350.0,275.0
+Purdue,Rutgers,2027-01-02T17:00:00Z,LowVig.ag,book,-8.5,152.5,,
+Purdue,Rutgers,2027-01-02T17:00:00Z,BetOnline.ag,book,-8.5,152.5,,
+Purdue,Rutgers,2027-01-02T17:00:00Z,BetRivers,book,-9.5,152.5,-385.0,290.0
+Xavier,Seton Hall,2027-01-02T17:00:00Z,FanDuel,book,-8.5,140.5,-360.0,280.0
+Xavier,Seton Hall,2027-01-02T17:00:00Z,Kalshi,market,-8.5,139.5,-317.0,300.0
+Xavier,Seton Hall,2027-01-02T17:00:00Z,Polymarket,market,-8.5,140.5,-317.0,285.0
+Xavier,Seton Hall,2027-01-02T17:00:00Z,Polymarket (US),book,,,-317.0,300.0
+Xavier,Seton Hall,2027-01-02T17:00:00Z,Novig,market,-8.5,141.5,-292.0,285.0
+Xavier,Seton Hall,2027-01-02T17:00:00Z,ProphetX,market,-8.5,140.5,-310.0,280.0
+Xavier,Seton Hall,2027-01-02T17:00:00Z,DraftKings,book,-8.5,140.5,-345.0,275.0
+Xavier,Seton Hall,2027-01-02T17:00:00Z,DraftKings Predictions,book,-8.5,141.5,-335.0,285.0
+Xavier,Seton Hall,2027-01-02T17:00:00Z,BetMGM,book,-8.5,140.5,-375.0,290.0
+Xavier,Seton Hall,2027-01-02T17:00:00Z,LowVig.ag,book,-9.0,141.0,,
+Xavier,Seton Hall,2027-01-02T17:00:00Z,BetOnline.ag,book,-9.0,141.0,,
+Xavier,Seton Hall,2027-01-02T17:00:00Z,BetRivers,book,-8.5,140.5,-375.0,275.0
+VCU,Duquesne,2027-01-02T17:30:00Z,FanDuel,book,-13.5,143.5,-1100.0,720.0
+VCU,Duquesne,2027-01-02T17:30:00Z,Kalshi,market,-12.5,144.5,-1150.0,1011.0
+VCU,Duquesne,2027-01-02T17:30:00Z,Polymarket,market,-13.5,144.5,-1329.0,1011.0
+VCU,Duquesne,2027-01-02T17:30:00Z,Novig,market,-13.5,124.5,-1233.0,1076.0
+VCU,Duquesne,2027-01-02T17:30:00Z,Polymarket (US),book,,,-1150.0,1011.0
+VCU,Duquesne,2027-01-02T17:30:00Z,ProphetX,market,-13.5,143.5,-1400.0,980.0
+VCU,Duquesne,2027-01-02T17:30:00Z,DraftKings,book,-13.5,142.5,,
+VCU,Duquesne,2027-01-02T17:30:00Z,DraftKings Predictions,book,-13.5,144.5,,
+VCU,Duquesne,2027-01-02T17:30:00Z,BetMGM,book,-13.5,142.5,-1100.0,675.0
+VCU,Duquesne,2027-01-02T17:30:00Z,LowVig.ag,book,-13.5,142.5,,
+VCU,Duquesne,2027-01-02T17:30:00Z,BetOnline.ag,book,-13.5,142.5,,
+The Citadel,Chattanooga,2027-01-02T18:00:00Z,BetOnline.ag,book,8.5,144.5,,
+The Citadel,Chattanooga,2027-01-02T18:00:00Z,Polymarket,market,,,245.0,-257.0
+The Citadel,Chattanooga,2027-01-02T18:00:00Z,LowVig.ag,book,8.5,144.5,,
+The Citadel,Chattanooga,2027-01-02T18:00:00Z,Kalshi,market,6.5,144.5,245.0,-257.0
+The Citadel,Chattanooga,2027-01-02T18:00:00Z,Novig,market,6.5,143.5,251.0,-270.0
+The Citadel,Chattanooga,2027-01-02T18:00:00Z,Polymarket (US),book,,,245.0,-270.0
+The Citadel,Chattanooga,2027-01-02T18:00:00Z,DraftKings,book,8.5,144.5,,
+NC State,Clemson,2027-01-02T18:00:00Z,FanDuel,book,-7.5,140.5,-350.0,280.0
+NC State,Clemson,2027-01-02T18:00:00Z,Polymarket (US),book,,,-335.0,317.0
+NC State,Clemson,2027-01-02T18:00:00Z,Novig,market,-7.5,119.5,-335.0,308.0
+NC State,Clemson,2027-01-02T18:00:00Z,Polymarket,market,-7.5,171.5,-335.0,300.0
+NC State,Clemson,2027-01-02T18:00:00Z,ProphetX,market,-7.5,,-340.0,300.0
+NC State,Clemson,2027-01-02T18:00:00Z,DraftKings,book,-7.5,137.5,-351.0,280.0
+NC State,Clemson,2027-01-02T18:00:00Z,DraftKings Predictions,book,-7.5,138.5,-355.0,285.0
+NC State,Clemson,2027-01-02T18:00:00Z,BetMGM,book,-7.5,137.5,-350.0,275.0
+NC State,Clemson,2027-01-02T18:00:00Z,BetOnline.ag,book,-7.0,138.5,,
+NC State,Clemson,2027-01-02T18:00:00Z,LowVig.ag,book,-7.0,138.5,,
+NC State,Clemson,2027-01-02T18:00:00Z,BetRivers,book,-7.5,140.5,-375.0,275.0
+Coastal Carolina,UL Monroe,2027-01-02T18:00:00Z,BetOnline.ag,book,-9.5,147.0,,
+Coastal Carolina,UL Monroe,2027-01-02T18:00:00Z,Kalshi,market,-8.5,147.5,-426.0,355.0
+Coastal Carolina,UL Monroe,2027-01-02T18:00:00Z,Polymarket,market,,,-400.0,376.0
+Coastal Carolina,UL Monroe,2027-01-02T18:00:00Z,Polymarket (US),book,,,-426.0,376.0
+Coastal Carolina,UL Monroe,2027-01-02T18:00:00Z,Novig,market,-11.5,150.5,-441.0,344.0
+Coastal Carolina,UL Monroe,2027-01-02T18:00:00Z,LowVig.ag,book,-9.5,147.0,,
 Ole Miss,Georgia,2027-01-02T18:00:00Z,FanDuel,book,-8.5,149.5,-410.0,320.0
 Ole Miss,Georgia,2027-01-02T18:00:00Z,Kalshi,market,-8.5,150.5,-376.0,355.0
 Ole Miss,Georgia,2027-01-02T18:00:00Z,Polymarket,market,-8.5,149.5,-400.0,355.0
 Ole Miss,Georgia,2027-01-02T18:00:00Z,Polymarket (US),book,,,-376.0,355.0
-Ole Miss,Georgia,2027-01-02T18:00:00Z,Novig,market,-8.5,171.5,-365.0,344.0
-Ole Miss,Georgia,2027-01-02T18:00:00Z,DraftKings,book,-8.5,148.5,-398.0,314.0
+Ole Miss,Georgia,2027-01-02T18:00:00Z,Novig,market,-8.5,150.5,-365.0,355.0
+Ole Miss,Georgia,2027-01-02T18:00:00Z,DraftKings,book,-8.5,149.5,-398.0,314.0
 Ole Miss,Georgia,2027-01-02T18:00:00Z,DraftKings Predictions,book,-8.5,150.5,-376.0,335.0
 Ole Miss,Georgia,2027-01-02T18:00:00Z,BetRivers,book,-8.5,148.5,-455.0,330.0
-Ole Miss,Georgia,2027-01-02T18:00:00Z,BetMGM,book,-8.5,149.5,-425.0,320.0
-Ole Miss,Georgia,2027-01-02T18:00:00Z,ProphetX,market,-8.5,149.5,-380.0,330.0
-Kansas,West Virginia,2027-01-02T18:30:00Z,DraftKings,book,-8.5,146.5,-334.0,267.0
-Kansas,West Virginia,2027-01-02T18:30:00Z,Novig,market,-7.5,146.5,-285.0,270.0
-Kansas,West Virginia,2027-01-02T18:30:00Z,Polymarket,market,-6.5,147.5,-285.0,270.0
+Ole Miss,Georgia,2027-01-02T18:00:00Z,BetMGM,book,-9.5,149.5,-425.0,320.0
+Ole Miss,Georgia,2027-01-02T18:00:00Z,ProphetX,market,-8.5,149.5,-375.0,335.0
+Ole Miss,Georgia,2027-01-02T18:00:00Z,BetOnline.ag,book,-9.0,149.5,,
+Ole Miss,Georgia,2027-01-02T18:00:00Z,LowVig.ag,book,-9.0,149.5,,
+Georgia State,Louisiana,2027-01-02T18:00:00Z,BetOnline.ag,book,-5.0,131.5,,
+Georgia State,Louisiana,2027-01-02T18:00:00Z,Kalshi,market,,128.5,-245.0,223.0
+Georgia State,Louisiana,2027-01-02T18:00:00Z,Polymarket (US),book,,,-245.0,233.0
+Georgia State,Louisiana,2027-01-02T18:00:00Z,Polymarket,market,,,-245.0,233.0
+Georgia State,Louisiana,2027-01-02T18:00:00Z,Novig,market,,131.5,-228.0,223.0
+Georgia State,Louisiana,2027-01-02T18:00:00Z,LowVig.ag,book,-5.0,131.5,,
+Western Carolina,VMI,2027-01-02T18:00:00Z,BetOnline.ag,book,-8.0,146.5,,
+Western Carolina,VMI,2027-01-02T18:00:00Z,Kalshi,market,,149.5,-317.0,285.0
+Western Carolina,VMI,2027-01-02T18:00:00Z,Polymarket,market,,,-317.0,285.0
+Western Carolina,VMI,2027-01-02T18:00:00Z,Polymarket (US),book,,,-300.0,285.0
+Western Carolina,VMI,2027-01-02T18:00:00Z,Novig,market,,145.5,-300.0,270.0
+Western Carolina,VMI,2027-01-02T18:00:00Z,LowVig.ag,book,-8.0,146.5,,
+Kansas,West Virginia,2027-01-02T18:30:00Z,DraftKings,book,-7.5,147.5,-306.0,246.0
+Kansas,West Virginia,2027-01-02T18:30:00Z,Novig,market,-6.5,147.5,-292.0,270.0
+Kansas,West Virginia,2027-01-02T18:30:00Z,Polymarket,market,-6.5,147.5,-285.0,257.0
 Kansas,West Virginia,2027-01-02T18:30:00Z,Kalshi,market,-7.5,147.5,-285.0,270.0
-Kansas,West Virginia,2027-01-02T18:30:00Z,Polymarket (US),book,,,-285.0,270.0
+Kansas,West Virginia,2027-01-02T18:30:00Z,Polymarket (US),book,,,-285.0,257.0
 Kansas,West Virginia,2027-01-02T18:30:00Z,FanDuel,book,-7.5,146.5,-300.0,240.0
 Kansas,West Virginia,2027-01-02T18:30:00Z,BetRivers,book,-8.5,147.5,-345.0,260.0
 Kansas,West Virginia,2027-01-02T18:30:00Z,DraftKings Predictions,book,-7.5,147.5,-317.0,257.0
-Kansas,West Virginia,2027-01-02T18:30:00Z,ProphetX,market,-7.5,146.5,-295.0,270.0
-Indiana,USC,2027-01-02T19:00:00Z,DraftKings,book,-6.5,154.5,-274.0,222.0
-Indiana,USC,2027-01-02T19:00:00Z,Polymarket,market,-6.5,154.5,-285.0,257.0
-Indiana,USC,2027-01-02T19:00:00Z,Kalshi,market,-6.5,153.5,-270.0,257.0
-Indiana,USC,2027-01-02T19:00:00Z,Novig,market,-6.5,154.5,-270.0,251.0
+Kansas,West Virginia,2027-01-02T18:30:00Z,ProphetX,market,-7.5,146.5,-300.0,255.0
+Kansas,West Virginia,2027-01-02T18:30:00Z,BetMGM,book,-7.5,147.5,-300.0,240.0
+Kansas,West Virginia,2027-01-02T18:30:00Z,BetOnline.ag,book,-7.0,147.5,,
+Kansas,West Virginia,2027-01-02T18:30:00Z,LowVig.ag,book,-7.0,147.5,,
+Akron,Western Michigan,2027-01-02T19:00:00Z,BetOnline.ag,book,-9.5,148.0,,
+Akron,Western Michigan,2027-01-02T19:00:00Z,Novig,market,,150.5,-376.0,292.0
+Akron,Western Michigan,2027-01-02T19:00:00Z,Kalshi,market,,149.5,-376.0,317.0
+Akron,Western Michigan,2027-01-02T19:00:00Z,Polymarket,market,,,-376.0,300.0
+Akron,Western Michigan,2027-01-02T19:00:00Z,Polymarket (US),book,,,-335.0,317.0
+Akron,Western Michigan,2027-01-02T19:00:00Z,LowVig.ag,book,-9.5,148.0,,
+DePaul,Providence,2027-01-02T19:00:00Z,FanDuel,book,-1.5,137.5,-113.0,-106.0
+DePaul,Providence,2027-01-02T19:00:00Z,Novig,market,-1.5,138.5,-104.0,100.0
+DePaul,Providence,2027-01-02T19:00:00Z,Kalshi,market,-1.5,139.5,-104.0,-104.0
+DePaul,Providence,2027-01-02T19:00:00Z,Polymarket,market,-1.5,137.5,-108.0,100.0
+DePaul,Providence,2027-01-02T19:00:00Z,Polymarket (US),book,,,-108.0,104.0
+DePaul,Providence,2027-01-02T19:00:00Z,ProphetX,market,-1.5,137.5,-110.0,100.0
+DePaul,Providence,2027-01-02T19:00:00Z,DraftKings,book,-1.5,137.5,-108.0,-112.0
+DePaul,Providence,2027-01-02T19:00:00Z,DraftKings Predictions,book,-1.5,138.5,-108.0,-104.0
+DePaul,Providence,2027-01-02T19:00:00Z,BetMGM,book,-1.5,137.5,-115.0,-105.0
+DePaul,Providence,2027-01-02T19:00:00Z,BetRivers,book,-1.5,137.5,-112.0,-112.0
+Miami (OH),Eastern Michigan,2027-01-02T19:00:00Z,BetOnline.ag,book,-7.0,145.0,,
+Miami (OH),Eastern Michigan,2027-01-02T19:00:00Z,Kalshi,market,,144.5,-355.0,300.0
+Miami (OH),Eastern Michigan,2027-01-02T19:00:00Z,Polymarket,market,,,-355.0,285.0
+Miami (OH),Eastern Michigan,2027-01-02T19:00:00Z,Polymarket (US),book,,,-335.0,317.0
+Miami (OH),Eastern Michigan,2027-01-02T19:00:00Z,Novig,market,,150.5,-365.0,292.0
+Miami (OH),Eastern Michigan,2027-01-02T19:00:00Z,LowVig.ag,book,-7.0,145.0,,
+William & Mary,Elon,2027-01-02T19:00:00Z,BetOnline.ag,book,-9.5,162.0,,
+William & Mary,Elon,2027-01-02T19:00:00Z,Novig,market,,161.5,-344.0,326.0
+William & Mary,Elon,2027-01-02T19:00:00Z,Kalshi,market,,161.5,-376.0,355.0
+William & Mary,Elon,2027-01-02T19:00:00Z,Polymarket,market,,,-376.0,335.0
+William & Mary,Elon,2027-01-02T19:00:00Z,Polymarket (US),book,,,-335.0,317.0
+William & Mary,Elon,2027-01-02T19:00:00Z,LowVig.ag,book,-9.5,162.0,,
+Northern Iowa,Evansville,2027-01-02T19:00:00Z,BetOnline.ag,book,-7.5,148.5,,
+Northern Iowa,Evansville,2027-01-02T19:00:00Z,Kalshi,market,,149.5,-245.0,233.0
+Northern Iowa,Evansville,2027-01-02T19:00:00Z,Polymarket,market,,,-270.0,223.0
+Northern Iowa,Evansville,2027-01-02T19:00:00Z,Polymarket (US),book,,,-245.0,212.0
+Northern Iowa,Evansville,2027-01-02T19:00:00Z,Novig,market,,152.5,-270.0,213.0
+Northern Iowa,Evansville,2027-01-02T19:00:00Z,LowVig.ag,book,-7.5,148.5,,
+Hofstra,Stony Brook,2027-01-02T19:00:00Z,BetOnline.ag,book,3.5,129.0,,
+Hofstra,Stony Brook,2027-01-02T19:00:00Z,Novig,market,,129.5,156.0,-170.0
+Hofstra,Stony Brook,2027-01-02T19:00:00Z,Kalshi,market,,128.5,144.0,-156.0
+Hofstra,Stony Brook,2027-01-02T19:00:00Z,Polymarket,market,,,150.0,-170.0
+Hofstra,Stony Brook,2027-01-02T19:00:00Z,Polymarket (US),book,,,150.0,-163.0
+Hofstra,Stony Brook,2027-01-02T19:00:00Z,LowVig.ag,book,3.5,129.0,,
+Indiana,USC,2027-01-02T19:00:00Z,DraftKings,book,-6.5,154.5,-284.0,229.0
+Indiana,USC,2027-01-02T19:00:00Z,Polymarket,market,-6.5,154.5,-270.0,257.0
+Indiana,USC,2027-01-02T19:00:00Z,Kalshi,market,-7.5,154.5,-270.0,257.0
+Indiana,USC,2027-01-02T19:00:00Z,Novig,market,-6.5,154.5,-277.0,257.0
 Indiana,USC,2027-01-02T19:00:00Z,Polymarket (US),book,,,-270.0,257.0
 Indiana,USC,2027-01-02T19:00:00Z,BetRivers,book,-6.5,154.5,-305.0,235.0
 Indiana,USC,2027-01-02T19:00:00Z,DraftKings Predictions,book,-6.5,153.5,-285.0,245.0
 Indiana,USC,2027-01-02T19:00:00Z,FanDuel,book,-6.5,154.5,-295.0,240.0
 Indiana,USC,2027-01-02T19:00:00Z,BetMGM,book,-6.5,154.5,-295.0,230.0
-Indiana,USC,2027-01-02T19:00:00Z,ProphetX,market,-6.5,154.5,-290.0,245.0
-Pittsburgh,Miami,2027-01-02T19:00:00Z,FanDuel,book,5.5,150.5,188.0,-225.0
-Pittsburgh,Miami,2027-01-02T19:00:00Z,Kalshi,market,6.5,153.5,203.0,-223.0
-Pittsburgh,Miami,2027-01-02T19:00:00Z,Polymarket (US),book,,,194.0,-223.0
-Pittsburgh,Miami,2027-01-02T19:00:00Z,Novig,market,-5.5,153.5,190.0,-239.0
-Pittsburgh,Miami,2027-01-02T19:00:00Z,Polymarket,market,,,186.0,-233.0
-Pittsburgh,Miami,2027-01-02T19:00:00Z,MyBookie.ag,book,5.5,150.5,179.0,-224.0
-Michigan,Washington,2027-01-02T19:00:00Z,FanDuel,book,-13.5,162.5,-1050.0,720.0
-Michigan,Washington,2027-01-02T19:00:00Z,Polymarket,market,,,-809.0,733.0
-Michigan,Washington,2027-01-02T19:00:00Z,Polymarket (US),book,,,-809.0,733.0
-Michigan,Washington,2027-01-02T19:00:00Z,Kalshi,market,-13.5,162.5,-733.0,733.0
-Michigan,Washington,2027-01-02T19:00:00Z,Novig,market,-13.5,162.5,-809.0,700.0
-Michigan,Washington,2027-01-02T19:00:00Z,MyBookie.ag,book,-13.5,162.5,-1099.0,660.0
-Michigan,Washington,2027-01-02T19:00:00Z,ProphetX,market,-13.5,162.5,-1250.0,630.0
+Indiana,USC,2027-01-02T19:00:00Z,ProphetX,market,-6.5,154.5,-270.0,255.0
+Old Dominion,Louisiana Tech,2027-01-02T19:00:00Z,BetOnline.ag,book,-1.5,133.5,,
+Old Dominion,Louisiana Tech,2027-01-02T19:00:00Z,Novig,market,,161.5,-163.0,144.0
+Old Dominion,Louisiana Tech,2027-01-02T19:00:00Z,Kalshi,market,,128.5,-150.0,144.0
+Old Dominion,Louisiana Tech,2027-01-02T19:00:00Z,Polymarket,market,,,-156.0,144.0
+Old Dominion,Louisiana Tech,2027-01-02T19:00:00Z,Polymarket (US),book,,,-156.0,150.0
+Old Dominion,Louisiana Tech,2027-01-02T19:00:00Z,LowVig.ag,book,-1.0,133.5,,
+Pittsburgh,Miami,2027-01-02T19:00:00Z,FanDuel,book,5.5,151.5,188.0,-225.0
+Pittsburgh,Miami,2027-01-02T19:00:00Z,Kalshi,market,6.5,151.5,223.0,-245.0
+Pittsburgh,Miami,2027-01-02T19:00:00Z,Polymarket (US),book,,,212.0,-233.0
+Pittsburgh,Miami,2027-01-02T19:00:00Z,Novig,market,6.5,155.5,208.0,-239.0
+Pittsburgh,Miami,2027-01-02T19:00:00Z,Polymarket,market,5.5,152.5,194.0,-233.0
+Pittsburgh,Miami,2027-01-02T19:00:00Z,ProphetX,market,5.5,151.5,220.0,-260.0
+Pittsburgh,Miami,2027-01-02T19:00:00Z,BetRivers,book,5.5,150.5,210.0,-275.0
+Pittsburgh,Miami,2027-01-02T19:00:00Z,DraftKings,book,6.5,152.5,206.0,-254.0
+Pittsburgh,Miami,2027-01-02T19:00:00Z,DraftKings Predictions,book,6.5,153.5,212.0,-270.0
+Pittsburgh,Miami,2027-01-02T19:00:00Z,BetMGM,book,6.5,152.5,200.0,-250.0
+Pittsburgh,Miami,2027-01-02T19:00:00Z,LowVig.ag,book,7.5,153.0,,
+Pittsburgh,Miami,2027-01-02T19:00:00Z,BetOnline.ag,book,7.0,153.0,,
+Michigan,Washington,2027-01-02T19:00:00Z,FanDuel,book,-11.5,162.5,-750.0,530.0
+Michigan,Washington,2027-01-02T19:00:00Z,Polymarket,market,-11.5,162.5,-733.0,614.0
+Michigan,Washington,2027-01-02T19:00:00Z,Polymarket (US),book,,,-733.0,614.0
+Michigan,Washington,2027-01-02T19:00:00Z,Kalshi,market,-11.5,162.5,-733.0,669.0
+Michigan,Washington,2027-01-02T19:00:00Z,Novig,market,-11.5,183.5,-733.0,641.0
+Michigan,Washington,2027-01-02T19:00:00Z,ProphetX,market,-11.5,162.5,-750.0,630.0
+Michigan,Washington,2027-01-02T19:00:00Z,DraftKings,book,-11.5,162.5,,
+Michigan,Washington,2027-01-02T19:00:00Z,DraftKings Predictions,book,-11.5,162.5,,
+Michigan,Washington,2027-01-02T19:00:00Z,BetMGM,book,-11.5,162.5,-750.0,525.0
 Penn State,Oregon,2027-01-02T19:00:00Z,FanDuel,book,2.5,154.5,110.0,-132.0
-Penn State,Oregon,2027-01-02T19:00:00Z,Kalshi,market,2.5,153.5,122.0,-133.0
-Penn State,Oregon,2027-01-02T19:00:00Z,Polymarket (US),book,,,127.0,-138.0
-Penn State,Oregon,2027-01-02T19:00:00Z,Polymarket,market,,,117.0,-138.0
-Penn State,Oregon,2027-01-02T19:00:00Z,Novig,market,1.5,170.5,125.0,-133.0
-Penn State,Oregon,2027-01-02T19:00:00Z,MyBookie.ag,book,1.5,,102.0,-125.0
+Penn State,Oregon,2027-01-02T19:00:00Z,Kalshi,market,2.5,153.5,117.0,-122.0
+Penn State,Oregon,2027-01-02T19:00:00Z,Polymarket (US),book,,,117.0,-122.0
+Penn State,Oregon,2027-01-02T19:00:00Z,Polymarket,market,3.5,152.5,113.0,-122.0
+Penn State,Oregon,2027-01-02T19:00:00Z,Novig,market,-25.5,153.5,115.0,-122.0
+Penn State,Oregon,2027-01-02T19:00:00Z,ProphetX,market,2.5,154.5,114.0,-123.0
+Penn State,Oregon,2027-01-02T19:00:00Z,DraftKings,book,1.5,154.5,109.0,-131.0
+Penn State,Oregon,2027-01-02T19:00:00Z,DraftKings Predictions,book,2.5,153.5,108.0,-133.0
+Penn State,Oregon,2027-01-02T19:00:00Z,BetMGM,book,1.5,154.5,110.0,-135.0
+Penn State,Oregon,2027-01-02T19:00:00Z,BetRivers,book,1.5,154.5,108.0,-134.0
+Temple,UTSA,2027-01-02T19:00:00Z,BetOnline.ag,book,-12.0,152.0,,
+Temple,UTSA,2027-01-02T19:00:00Z,Kalshi,market,-12.5,151.5,-567.0,525.0
+Temple,UTSA,2027-01-02T19:00:00Z,Polymarket,market,,,-525.0,488.0
+Temple,UTSA,2027-01-02T19:00:00Z,Polymarket (US),book,,,-567.0,456.0
+Temple,UTSA,2027-01-02T19:00:00Z,Novig,market,-14.5,157.5,-506.0,471.0
+Temple,UTSA,2027-01-02T19:00:00Z,LowVig.ag,book,-12.0,152.0,,
 Duke,California,2027-01-02T19:15:00Z,FanDuel,book,-16.5,145.5,-2000.0,1060.0
-Duke,California,2027-01-02T19:15:00Z,Kalshi,market,-16.5,145.5,-1900.0,1329.0
-Duke,California,2027-01-02T19:15:00Z,Polymarket (US),book,,,-1900.0,1567.0
+Duke,California,2027-01-02T19:15:00Z,Kalshi,market,-16.5,146.5,-1567.0,1329.0
+Duke,California,2027-01-02T19:15:00Z,Polymarket (US),book,,,-1567.0,1329.0
 Duke,California,2027-01-02T19:15:00Z,Polymarket,market,-16.5,145.5,-1567.0,1371.0
-Duke,California,2027-01-02T19:15:00Z,Novig,market,-40.5,158.5,-1718.0,1438.0
+Duke,California,2027-01-02T19:15:00Z,Novig,market,-17.5,144.5,-1567.0,1329.0
 Duke,California,2027-01-02T19:15:00Z,DraftKings,book,-16.5,145.5,,
-Duke,California,2027-01-02T19:15:00Z,DraftKings Predictions,book,-16.5,144.5,-2400.0,1011.0
-Duke,California,2027-01-02T19:15:00Z,ProphetX,market,-16.5,145.5,-1550.0,980.0
+Duke,California,2027-01-02T19:15:00Z,DraftKings Predictions,book,-16.5,144.5,-1900.0,1011.0
+Duke,California,2027-01-02T19:15:00Z,ProphetX,market,-16.5,145.5,-1600.0,1350.0
+Duke,California,2027-01-02T19:15:00Z,BetMGM,book,-16.5,145.5,-2000.0,1000.0
+Davidson,Dayton,2027-01-02T19:30:00Z,FanDuel,book,-4.5,137.5,-200.0,164.0
+Davidson,Dayton,2027-01-02T19:30:00Z,Kalshi,market,-5.5,137.5,-194.0,186.0
+Davidson,Dayton,2027-01-02T19:30:00Z,Polymarket,market,,,-203.0,186.0
+Davidson,Dayton,2027-01-02T19:30:00Z,Polymarket (US),book,,,-213.0,194.0
+Davidson,Dayton,2027-01-02T19:30:00Z,Novig,market,-4.5,137.5,-203.0,190.0
+Davidson,Dayton,2027-01-02T19:30:00Z,ProphetX,market,-4.5,,-220.0,186.0
 LSU,South Carolina,2027-01-02T20:30:00Z,FanDuel,book,-12.5,150.5,-900.0,610.0
-LSU,South Carolina,2027-01-02T20:30:00Z,Polymarket,market,-12.5,151.5,-733.0,614.0
+LSU,South Carolina,2027-01-02T20:30:00Z,Polymarket,market,-12.5,149.5,-733.0,614.0
 LSU,South Carolina,2027-01-02T20:30:00Z,Kalshi,market,-11.5,150.5,-733.0,614.0
 LSU,South Carolina,2027-01-02T20:30:00Z,Polymarket (US),book,,,-669.0,614.0
-LSU,South Carolina,2027-01-02T20:30:00Z,Novig,market,-11.5,151.5,-770.0,641.0
+LSU,South Carolina,2027-01-02T20:30:00Z,Novig,market,-11.5,150.5,-733.0,641.0
 LSU,South Carolina,2027-01-02T20:30:00Z,BetRivers,book,-12.5,149.5,-1000.0,600.0
-LSU,South Carolina,2027-01-02T20:30:00Z,DraftKings,book,-12.5,149.5,-920.0,650.0
+LSU,South Carolina,2027-01-02T20:30:00Z,DraftKings,book,-12.5,149.5,-850.0,610.0
 LSU,South Carolina,2027-01-02T20:30:00Z,DraftKings Predictions,book,-11.5,150.5,-809.0,614.0
+LSU,South Carolina,2027-01-02T20:30:00Z,BetMGM,book,-12.5,150.5,-900.0,575.0
+LSU,South Carolina,2027-01-02T20:30:00Z,ProphetX,market,-12.5,150.5,-770.0,590.0
 Wake Forest,Virginia Tech,2027-01-02T20:30:00Z,FanDuel,book,-1.5,152.5,-122.0,102.0
-Wake Forest,Virginia Tech,2027-01-02T20:30:00Z,Polymarket,market,,,-133.0,122.0
-Wake Forest,Virginia Tech,2027-01-02T20:30:00Z,Polymarket (US),book,,,-133.0,127.0
-Wake Forest,Virginia Tech,2027-01-02T20:30:00Z,Kalshi,market,,,-127.0,122.0
-Wake Forest,Virginia Tech,2027-01-02T20:30:00Z,Novig,market,-1.5,149.5,-133.0,122.0
-Nebraska,Michigan State,2027-01-02T20:45:00Z,FanDuel,book,-3.5,149.5,-160.0,134.0
-Nebraska,Michigan State,2027-01-02T20:45:00Z,Polymarket,market,-3.5,149.5,-156.0,138.0
-Nebraska,Michigan State,2027-01-02T20:45:00Z,Kalshi,market,-3.5,149.5,-150.0,144.0
-Nebraska,Michigan State,2027-01-02T20:45:00Z,Polymarket (US),book,,,-150.0,144.0
-Nebraska,Michigan State,2027-01-02T20:45:00Z,Novig,market,-3.5,149.5,-153.0,141.0
-Nebraska,Michigan State,2027-01-02T20:45:00Z,DraftKings,book,-3.5,150.5,-163.0,135.0
+Wake Forest,Virginia Tech,2027-01-02T20:30:00Z,Polymarket,market,-1.5,152.5,-127.0,117.0
+Wake Forest,Virginia Tech,2027-01-02T20:30:00Z,Polymarket (US),book,,,-127.0,117.0
+Wake Forest,Virginia Tech,2027-01-02T20:30:00Z,Kalshi,market,-1.5,152.5,-127.0,117.0
+Wake Forest,Virginia Tech,2027-01-02T20:30:00Z,Novig,market,-1.5,131.5,-125.0,115.0
+Wake Forest,Virginia Tech,2027-01-02T20:30:00Z,DraftKings,book,-1.5,152.5,-124.0,103.0
+Wake Forest,Virginia Tech,2027-01-02T20:30:00Z,DraftKings Predictions,book,-1.5,153.5,-133.0,108.0
+Wake Forest,Virginia Tech,2027-01-02T20:30:00Z,BetMGM,book,-1.5,152.5,-125.0,105.0
+Wake Forest,Virginia Tech,2027-01-02T20:30:00Z,ProphetX,market,-1.5,152.5,-134.0,116.0
+Nebraska,Michigan State,2027-01-02T20:45:00Z,FanDuel,book,-4.5,149.5,-178.0,150.0
+Nebraska,Michigan State,2027-01-02T20:45:00Z,Polymarket,market,-3.5,149.5,-156.0,144.0
+Nebraska,Michigan State,2027-01-02T20:45:00Z,Kalshi,market,-4.5,149.5,-163.0,150.0
+Nebraska,Michigan State,2027-01-02T20:45:00Z,Polymarket (US),book,,,-156.0,150.0
+Nebraska,Michigan State,2027-01-02T20:45:00Z,Novig,market,-4.5,149.5,-156.0,150.0
+Nebraska,Michigan State,2027-01-02T20:45:00Z,DraftKings,book,-3.5,149.5,-163.0,135.0
 Nebraska,Michigan State,2027-01-02T20:45:00Z,BetRivers,book,-2.5,149.5,-159.0,128.0
-Nebraska,Michigan State,2027-01-02T20:45:00Z,DraftKings Predictions,book,-3.5,150.5,-163.0,138.0
-Nebraska,Michigan State,2027-01-02T20:45:00Z,BetMGM,book,-3.5,150.5,-165.0,135.0
-Nebraska,Michigan State,2027-01-02T20:45:00Z,BetOpenly,market,-3.5,149.5,-152.0,152.0
-Arkansas,Missouri,2027-01-02T21:00:00Z,FanDuel,book,-7.5,153.5,-300.0,240.0
-Arkansas,Missouri,2027-01-02T21:00:00Z,Polymarket,market,-7.5,153.5,-300.0,257.0
-Arkansas,Missouri,2027-01-02T21:00:00Z,Kalshi,market,-6.5,153.5,-285.0,257.0
-Arkansas,Missouri,2027-01-02T21:00:00Z,Polymarket (US),book,,,-285.0,257.0
-Arkansas,Missouri,2027-01-02T21:00:00Z,Novig,market,-6.5,170.5,-285.0,257.0
-Arkansas,Missouri,2027-01-02T21:00:00Z,DraftKings,book,-7.5,153.5,-283.0,229.0
-Arkansas,Missouri,2027-01-02T21:00:00Z,DraftKings Predictions,book,-7.5,153.5,-300.0,245.0
+Nebraska,Michigan State,2027-01-02T20:45:00Z,DraftKings Predictions,book,-3.5,150.5,-163.0,144.0
+Nebraska,Michigan State,2027-01-02T20:45:00Z,BetMGM,book,-3.5,149.5,-175.0,145.0
+Nebraska,Michigan State,2027-01-02T20:45:00Z,BetOpenly,market,-4.5,149.5,-164.0,164.0
+Nebraska,Michigan State,2027-01-02T20:45:00Z,ProphetX,market,-4.5,149.5,-160.0,152.0
+Arkansas,Missouri,2027-01-02T21:00:00Z,FanDuel,book,-7.5,152.5,-295.0,240.0
+Arkansas,Missouri,2027-01-02T21:00:00Z,Polymarket,market,-7.5,152.5,-285.0,257.0
+Arkansas,Missouri,2027-01-02T21:00:00Z,Kalshi,market,-7.5,152.5,-270.0,257.0
+Arkansas,Missouri,2027-01-02T21:00:00Z,Polymarket (US),book,,,-270.0,257.0
+Arkansas,Missouri,2027-01-02T21:00:00Z,Novig,market,-7.5,152.5,-270.0,257.0
+Arkansas,Missouri,2027-01-02T21:00:00Z,DraftKings,book,-7.5,152.5,-283.0,229.0
+Arkansas,Missouri,2027-01-02T21:00:00Z,DraftKings Predictions,book,-7.5,153.5,-285.0,233.0
+Arkansas,Missouri,2027-01-02T21:00:00Z,BetRivers,book,-5.5,154.5,-265.0,205.0
+Arkansas,Missouri,2027-01-02T21:00:00Z,BetMGM,book,-7.5,152.5,-295.0,230.0
+Arkansas,Missouri,2027-01-02T21:00:00Z,ProphetX,market,-7.5,152.5,-290.0,240.0
 Boston College,North Carolina,2027-01-02T21:00:00Z,FanDuel,book,1.5,145.5,100.0,-120.0
-Boston College,North Carolina,2027-01-02T21:00:00Z,Kalshi,market,,,-104.0,-108.0
-Boston College,North Carolina,2027-01-02T21:00:00Z,Polymarket (US),book,,,100.0,-108.0
-Boston College,North Carolina,2027-01-02T21:00:00Z,Novig,market,2.5,142.5,-106.0,-111.0
-Boston College,North Carolina,2027-01-02T21:00:00Z,Polymarket,market,,,-108.0,-108.0
+Boston College,North Carolina,2027-01-02T21:00:00Z,Kalshi,market,1.5,146.5,100.0,-108.0
+Boston College,North Carolina,2027-01-02T21:00:00Z,Polymarket (US),book,,,100.0,-104.0
+Boston College,North Carolina,2027-01-02T21:00:00Z,Novig,market,-25.5,146.5,100.0,-104.0
+Boston College,North Carolina,2027-01-02T21:00:00Z,Polymarket,market,1.5,146.5,100.0,-104.0
+Boston College,North Carolina,2027-01-02T21:00:00Z,DraftKings,book,1.5,146.5,103.0,-124.0
+Boston College,North Carolina,2027-01-02T21:00:00Z,DraftKings Predictions,book,1.5,147.5,-104.0,-117.0
+Boston College,North Carolina,2027-01-02T21:00:00Z,ProphetX,market,1.5,145.5,-106.0,-108.0
+Boston College,North Carolina,2027-01-02T21:00:00Z,BetMGM,book,1.5,146.5,100.0,-120.0
 Oklahoma,Kentucky,2027-01-02T21:00:00Z,FanDuel,book,1.5,142.5,-102.0,-118.0
-Oklahoma,Kentucky,2027-01-02T21:00:00Z,Novig,market,1.5,143.5,102.0,-108.0
-Oklahoma,Kentucky,2027-01-02T21:00:00Z,Polymarket (US),book,,,104.0,-113.0
-Oklahoma,Kentucky,2027-01-02T21:00:00Z,Kalshi,market,1.5,143.5,100.0,-108.0
-Oklahoma,Kentucky,2027-01-02T21:00:00Z,Polymarket,market,1.5,143.5,100.0,-104.0
+Oklahoma,Kentucky,2027-01-02T21:00:00Z,Novig,market,1.5,143.5,113.0,-117.0
+Oklahoma,Kentucky,2027-01-02T21:00:00Z,Polymarket (US),book,,,113.0,-117.0
+Oklahoma,Kentucky,2027-01-02T21:00:00Z,Kalshi,market,1.5,143.5,113.0,-117.0
+Oklahoma,Kentucky,2027-01-02T21:00:00Z,Polymarket,market,1.5,143.5,104.0,-117.0
 Oklahoma,Kentucky,2027-01-02T21:00:00Z,DraftKings,book,1.5,142.5,-101.0,-120.0
 Oklahoma,Kentucky,2027-01-02T21:00:00Z,BetRivers,book,1.5,141.5,100.0,-122.0
-Oklahoma,Kentucky,2027-01-02T21:00:00Z,DraftKings Predictions,book,1.5,141.5,-104.0,-113.0
+Oklahoma,Kentucky,2027-01-02T21:00:00Z,DraftKings Predictions,book,1.5,141.5,108.0,-122.0
 Oklahoma,Kentucky,2027-01-02T21:00:00Z,BetMGM,book,1.5,142.5,-102.0,-118.0
+Oklahoma,Kentucky,2027-01-02T21:00:00Z,ProphetX,market,1.5,142.5,106.0,-121.0
 UCF,Utah,2027-01-02T21:00:00Z,FanDuel,book,-11.5,148.5,-670.0,490.0
-UCF,Utah,2027-01-02T21:00:00Z,Kalshi,market,-10.5,147.5,-614.0,525.0
-UCF,Utah,2027-01-02T21:00:00Z,Polymarket,market,-10.5,148.5,-669.0,488.0
+UCF,Utah,2027-01-02T21:00:00Z,Kalshi,market,-10.5,148.5,-567.0,567.0
+UCF,Utah,2027-01-02T21:00:00Z,Polymarket,market,-10.5,148.5,-614.0,525.0
 UCF,Utah,2027-01-02T21:00:00Z,Polymarket (US),book,,,-614.0,567.0
-UCF,Utah,2027-01-02T21:00:00Z,Novig,market,-10.5,131.5,-614.0,545.0
+UCF,Utah,2027-01-02T21:00:00Z,Novig,market,-10.5,148.5,-614.0,525.0
 UCF,Utah,2027-01-02T21:00:00Z,BetRivers,book,-12.5,148.5,-910.0,550.0
 UCF,Utah,2027-01-02T21:00:00Z,DraftKings,book,-11.5,148.5,-780.0,568.0
 UCF,Utah,2027-01-02T21:00:00Z,DraftKings Predictions,book,-11.5,147.5,-669.0,525.0
+UCF,Utah,2027-01-02T21:00:00Z,BetMGM,book,-11.5,148.5,-750.0,525.0
+UCF,Utah,2027-01-02T21:00:00Z,ProphetX,market,-11.5,148.5,-640.0,370.0
 San José State,Hawai'i,2027-01-02T22:00:00Z,FanDuel,book,-3.5,146.5,-166.0,138.0
-San José State,Hawai'i,2027-01-02T22:00:00Z,Polymarket,market,,,-144.0,133.0
-San José State,Hawai'i,2027-01-02T22:00:00Z,Kalshi,market,,,-138.0,133.0
-San José State,Hawai'i,2027-01-02T22:00:00Z,Polymarket (US),book,,,-144.0,122.0
-San José State,Hawai'i,2027-01-02T22:00:00Z,Novig,market,-2.5,146.5,-141.0,125.0
+San José State,Hawai'i,2027-01-02T22:00:00Z,Polymarket,market,-3.5,142.5,-144.0,133.0
+San José State,Hawai'i,2027-01-02T22:00:00Z,Kalshi,market,-3.5,148.5,-138.0,133.0
+San José State,Hawai'i,2027-01-02T22:00:00Z,Polymarket (US),book,,,-144.0,133.0
+San José State,Hawai'i,2027-01-02T22:00:00Z,Novig,market,-3.5,147.5,-144.0,133.0
+San José State,Hawai'i,2027-01-02T22:00:00Z,DraftKings,book,-3.5,147.5,-155.0,128.0
+San José State,Hawai'i,2027-01-02T22:00:00Z,DraftKings Predictions,book,-3.5,147.5,-156.0,127.0
+San José State,Hawai'i,2027-01-02T22:00:00Z,BetMGM,book,-3.5,147.5,-165.0,135.0
+San José State,Hawai'i,2027-01-02T22:00:00Z,ProphetX,market,-3.5,146.5,-162.0,130.0
 Mississippi State,Alabama,2027-01-02T23:00:00Z,FanDuel,book,-1.5,165.5,-113.0,-106.0
-Mississippi State,Alabama,2027-01-02T23:00:00Z,Polymarket,market,1.5,165.5,100.0,-113.0
-Mississippi State,Alabama,2027-01-02T23:00:00Z,Kalshi,market,1.5,166.5,104.0,-108.0
-Mississippi State,Alabama,2027-01-02T23:00:00Z,Novig,market,1.5,151.5,104.0,-108.0
+Mississippi State,Alabama,2027-01-02T23:00:00Z,Polymarket,market,1.5,165.5,100.0,-108.0
+Mississippi State,Alabama,2027-01-02T23:00:00Z,Kalshi,market,1.5,166.5,100.0,-108.0
+Mississippi State,Alabama,2027-01-02T23:00:00Z,Novig,market,-1.5,166.5,-102.0,-113.0
 Mississippi State,Alabama,2027-01-02T23:00:00Z,Polymarket (US),book,,,100.0,-108.0
 Mississippi State,Alabama,2027-01-02T23:00:00Z,BetRivers,book,1.5,164.5,102.0,-127.0
 Mississippi State,Alabama,2027-01-02T23:00:00Z,DraftKings,book,1.5,164.5,-101.0,-119.0
-Mississippi State,Alabama,2027-01-02T23:00:00Z,DraftKings Predictions,book,-1.5,165.5,-104.0,-113.0
-Texas,Florida,2027-01-02T23:00:00Z,Polymarket,market,-2.5,155.5,-127.0,117.0
+Mississippi State,Alabama,2027-01-02T23:00:00Z,DraftKings Predictions,book,1.5,165.5,-104.0,-113.0
+Mississippi State,Alabama,2027-01-02T23:00:00Z,ProphetX,market,-1.5,165.5,-102.0,-117.0
+Mississippi State,Alabama,2027-01-02T23:00:00Z,BetMGM,book,1.5,164.5,-110.0,-110.0
+Texas,Florida,2027-01-02T23:00:00Z,Polymarket,market,-2.5,153.5,-127.0,117.0
 Texas,Florida,2027-01-02T23:00:00Z,Polymarket (US),book,,,-127.0,117.0
 Texas,Florida,2027-01-02T23:00:00Z,Kalshi,market,-1.5,154.5,-122.0,117.0
-Texas,Florida,2027-01-02T23:00:00Z,Novig,market,-1.5,154.5,-130.0,120.0
-Texas,Florida,2027-01-02T23:00:00Z,FanDuel,book,-1.5,155.5,-132.0,110.0
+Texas,Florida,2027-01-02T23:00:00Z,Novig,market,-1.5,132.5,-130.0,120.0
+Texas,Florida,2027-01-02T23:00:00Z,FanDuel,book,-1.5,154.5,-132.0,110.0
 Texas,Florida,2027-01-02T23:00:00Z,BetRivers,book,-2.5,155.5,-152.0,123.0
-Texas,Florida,2027-01-02T23:00:00Z,DraftKings,book,-2.5,153.5,-135.0,112.0
-Texas,Florida,2027-01-02T23:00:00Z,DraftKings Predictions,book,-1.5,153.5,-127.0,113.0
+Texas,Florida,2027-01-02T23:00:00Z,DraftKings,book,-2.5,155.5,-135.0,112.0
+Texas,Florida,2027-01-02T23:00:00Z,DraftKings Predictions,book,-1.5,156.5,-133.0,113.0
 Texas,Florida,2027-01-02T23:00:00Z,BetMGM,book,-2.5,155.5,-135.0,110.0
+Texas,Florida,2027-01-02T23:00:00Z,ProphetX,market,-1.5,154.5,-140.0,116.0
 Louisville,Stanford,2027-01-02T23:00:00Z,FanDuel,book,-11.5,139.5,-690.0,500.0
-Louisville,Stanford,2027-01-02T23:00:00Z,Kalshi,market,,,-733.0,614.0
-Louisville,Stanford,2027-01-02T23:00:00Z,Novig,market,-11.5,141.5,-733.0,614.0
-Louisville,Stanford,2027-01-02T23:00:00Z,Polymarket,market,,,-733.0,614.0
+Louisville,Stanford,2027-01-02T23:00:00Z,Kalshi,market,-11.5,140.5,-733.0,614.0
+Louisville,Stanford,2027-01-02T23:00:00Z,Novig,market,-11.5,140.5,-700.0,590.0
+Louisville,Stanford,2027-01-02T23:00:00Z,Polymarket,market,-11.5,145.5,-733.0,614.0
 Louisville,Stanford,2027-01-02T23:00:00Z,Polymarket (US),book,,,-733.0,614.0
+Louisville,Stanford,2027-01-02T23:00:00Z,DraftKings,book,-11.5,139.5,-680.0,506.0
+Louisville,Stanford,2027-01-02T23:00:00Z,DraftKings Predictions,book,-11.5,138.5,-1011.0,400.0
+Louisville,Stanford,2027-01-02T23:00:00Z,ProphetX,market,-11.5,139.5,-970.0,540.0
+Louisville,Stanford,2027-01-02T23:00:00Z,BetMGM,book,-11.5,139.5,-700.0,500.0
 Maryland,UCLA,2027-01-02T23:00:00Z,FanDuel,book,5.5,147.5,180.0,-215.0
-Maryland,UCLA,2027-01-02T23:00:00Z,Kalshi,market,,,203.0,-213.0
-Maryland,UCLA,2027-01-02T23:00:00Z,Polymarket (US),book,,,194.0,-213.0
-Maryland,UCLA,2027-01-02T23:00:00Z,Polymarket,market,,,194.0,-213.0
-Maryland,UCLA,2027-01-02T23:00:00Z,Novig,market,5.5,150.5,194.0,-212.0
+Maryland,UCLA,2027-01-02T23:00:00Z,Kalshi,market,5.5,147.5,203.0,-213.0
+Maryland,UCLA,2027-01-02T23:00:00Z,Polymarket (US),book,,,203.0,-213.0
+Maryland,UCLA,2027-01-02T23:00:00Z,Polymarket,market,5.5,147.5,194.0,-213.0
+Maryland,UCLA,2027-01-02T23:00:00Z,Novig,market,5.5,147.5,194.0,-208.0
+Maryland,UCLA,2027-01-02T23:00:00Z,DraftKings,book,5.5,147.5,185.0,-226.0
+Maryland,UCLA,2027-01-02T23:00:00Z,DraftKings Predictions,book,5.5,147.5,186.0,-223.0
+Maryland,UCLA,2027-01-02T23:00:00Z,ProphetX,market,5.5,147.5,188.0,-220.0
+Maryland,UCLA,2027-01-02T23:00:00Z,BetMGM,book,5.5,147.5,180.0,-220.0
 Virginia,SMU,2027-01-02T23:00:00Z,FanDuel,book,-13.5,150.5,-1250.0,760.0
-Virginia,SMU,2027-01-02T23:00:00Z,Kalshi,market,,,-809.0,733.0
-Virginia,SMU,2027-01-02T23:00:00Z,Polymarket,market,,,-809.0,669.0
-Virginia,SMU,2027-01-02T23:00:00Z,Polymarket (US),book,,,-733.0,669.0
-Virginia,SMU,2027-01-02T23:00:00Z,Novig,market,-14.5,147.5,-809.0,700.0
+Virginia,SMU,2027-01-02T23:00:00Z,Kalshi,market,-13.5,150.5,-900.0,809.0
+Virginia,SMU,2027-01-02T23:00:00Z,Polymarket,market,-18.5,144.5,-900.0,733.0
+Virginia,SMU,2027-01-02T23:00:00Z,Polymarket (US),book,,,-809.0,733.0
+Virginia,SMU,2027-01-02T23:00:00Z,Novig,market,-13.5,175.5,-900.0,770.0
+Virginia,SMU,2027-01-02T23:00:00Z,DraftKings,book,-14.5,150.5,-1060.0,730.0
+Virginia,SMU,2027-01-02T23:00:00Z,DraftKings Predictions,book,-14.5,150.5,-1567.0,488.0
+Virginia,SMU,2027-01-02T23:00:00Z,ProphetX,market,-13.5,150.5,-1900.0,540.0
+Virginia,SMU,2027-01-02T23:00:00Z,BetMGM,book,-14.5,150.5,-1200.0,725.0
 Pacific,Santa Clara,2027-01-03T00:00:00Z,FanDuel,book,5.5,151.5,172.0,-210.0
-Pacific,Santa Clara,2027-01-03T00:00:00Z,Kalshi,market,,,203.0,-213.0
-Pacific,Santa Clara,2027-01-03T00:00:00Z,Novig,market,3.5,154.5,190.0,-228.0
-Pacific,Santa Clara,2027-01-03T00:00:00Z,Polymarket,market,,,194.0,-213.0
-Pacific,Santa Clara,2027-01-03T00:00:00Z,Polymarket (US),book,,,194.0,-223.0
+Pacific,Santa Clara,2027-01-03T00:00:00Z,Kalshi,market,,,186.0,-203.0
+Pacific,Santa Clara,2027-01-03T00:00:00Z,Novig,market,5.5,149.5,190.0,-217.0
+Pacific,Santa Clara,2027-01-03T00:00:00Z,Polymarket,market,-1.5,,186.0,-203.0
+Pacific,Santa Clara,2027-01-03T00:00:00Z,Polymarket (US),book,,,186.0,-203.0
+Pacific,Santa Clara,2027-01-03T00:00:00Z,DraftKings,book,4.5,151.5,173.0,-211.0
+Pacific,Santa Clara,2027-01-03T00:00:00Z,DraftKings Predictions,book,4.5,150.5,178.0,-213.0
+Pacific,Santa Clara,2027-01-03T00:00:00Z,ProphetX,market,5.5,151.5,180.0,-240.0
+Pacific,Santa Clara,2027-01-03T00:00:00Z,BetMGM,book,4.5,151.5,170.0,-210.0
 Oklahoma State,Colorado,2027-01-03T01:00:00Z,FanDuel,book,-12.5,155.5,-900.0,610.0
-Oklahoma State,Colorado,2027-01-03T01:00:00Z,Kalshi,market,-12.5,156.5,-669.0,614.0
-Oklahoma State,Colorado,2027-01-03T01:00:00Z,Novig,market,-12.5,180.5,-733.0,614.0
-Oklahoma State,Colorado,2027-01-03T01:00:00Z,Polymarket,market,-12.5,139.5,-733.0,614.0
-Oklahoma State,Colorado,2027-01-03T01:00:00Z,Polymarket (US),book,,,-809.0,567.0
-Oklahoma State,Colorado,2027-01-03T01:00:00Z,DraftKings,book,-12.5,154.5,,
-Oklahoma State,Colorado,2027-01-03T01:00:00Z,DraftKings Predictions,book,-12.5,156.5,,
+Oklahoma State,Colorado,2027-01-03T01:00:00Z,Kalshi,market,-12.5,155.5,-669.0,614.0
+Oklahoma State,Colorado,2027-01-03T01:00:00Z,Novig,market,-12.5,155.5,-770.0,641.0
+Oklahoma State,Colorado,2027-01-03T01:00:00Z,Polymarket,market,-12.5,155.5,-733.0,614.0
+Oklahoma State,Colorado,2027-01-03T01:00:00Z,Polymarket (US),book,,,-733.0,614.0
+Oklahoma State,Colorado,2027-01-03T01:00:00Z,DraftKings,book,-12.5,155.5,-850.0,610.0
+Oklahoma State,Colorado,2027-01-03T01:00:00Z,DraftKings Predictions,book,-12.5,156.5,-1150.0,456.0
+Oklahoma State,Colorado,2027-01-03T01:00:00Z,ProphetX,market,-12.5,155.5,-1450.0,465.0
+Oklahoma State,Colorado,2027-01-03T01:00:00Z,BetMGM,book,-12.5,155.5,-900.0,575.0
 Houston,TCU,2027-01-03T01:00:00Z,FanDuel,book,-13.5,143.5,-1000.0,660.0
 Houston,TCU,2027-01-03T01:00:00Z,Polymarket,market,-13.5,143.5,-900.0,809.0
 Houston,TCU,2027-01-03T01:00:00Z,Kalshi,market,-13.5,143.5,-900.0,809.0
-Houston,TCU,2027-01-03T01:00:00Z,Novig,market,-26.5,160.5,-953.0,809.0
+Houston,TCU,2027-01-03T01:00:00Z,Novig,market,-13.5,143.5,-900.0,809.0
 Houston,TCU,2027-01-03T01:00:00Z,Polymarket (US),book,,,-900.0,809.0
-Houston,TCU,2027-01-03T01:00:00Z,DraftKings,book,-13.5,143.5,,
-Houston,TCU,2027-01-03T01:00:00Z,DraftKings Predictions,book,-13.5,144.5,,
+Houston,TCU,2027-01-03T01:00:00Z,DraftKings,book,-13.5,143.5,-1040.0,720.0
+Houston,TCU,2027-01-03T01:00:00Z,DraftKings Predictions,book,-13.5,144.5,-1150.0,669.0
 Houston,TCU,2027-01-03T01:00:00Z,BetRivers,book,-13.5,143.5,-1430.0,750.0
+Houston,TCU,2027-01-03T01:00:00Z,ProphetX,market,-13.5,143.5,-1650.0,560.0
+Houston,TCU,2027-01-03T01:00:00Z,BetMGM,book,-13.5,143.5,-1100.0,675.0
 Wisconsin,Illinois,2027-01-03T01:00:00Z,FanDuel,book,14.5,167.5,760.0,-1250.0
-Wisconsin,Illinois,2027-01-03T01:00:00Z,Polymarket (US),book,,,733.0,-900.0
-Wisconsin,Illinois,2027-01-03T01:00:00Z,Kalshi,market,13.5,167.5,809.0,-1011.0
+Wisconsin,Illinois,2027-01-03T01:00:00Z,Polymarket (US),book,,,809.0,-900.0
+Wisconsin,Illinois,2027-01-03T01:00:00Z,Kalshi,market,13.5,167.5,809.0,-900.0
 Wisconsin,Illinois,2027-01-03T01:00:00Z,Novig,market,13.5,167.5,809.0,-1011.0
-Wisconsin,Illinois,2027-01-03T01:00:00Z,Polymarket,market,16.5,167.5,809.0,-1011.0
+Wisconsin,Illinois,2027-01-03T01:00:00Z,Polymarket,market,13.5,167.5,809.0,-1011.0
+Wisconsin,Illinois,2027-01-03T01:00:00Z,DraftKings,book,13.5,167.5,730.0,-1040.0
+Wisconsin,Illinois,2027-01-03T01:00:00Z,DraftKings Predictions,book,13.5,168.5,567.0,-2400.0
+Wisconsin,Illinois,2027-01-03T01:00:00Z,ProphetX,market,14.5,167.5,590.0,-1850.0
+Wisconsin,Illinois,2027-01-03T01:00:00Z,BetMGM,book,13.5,167.5,700.0,-1100.0
 Tennessee,Vanderbilt,2027-01-03T01:00:00Z,DraftKings,book,2.5,145.5,121.0,-147.0
-Tennessee,Vanderbilt,2027-01-03T01:00:00Z,Polymarket,market,3.5,145.5,138.0,-150.0
-Tennessee,Vanderbilt,2027-01-03T01:00:00Z,Kalshi,market,3.5,145.5,144.0,-150.0
+Tennessee,Vanderbilt,2027-01-03T01:00:00Z,Polymarket,market,2.5,146.5,138.0,-150.0
+Tennessee,Vanderbilt,2027-01-03T01:00:00Z,Kalshi,market,3.5,146.5,138.0,-150.0
 Tennessee,Vanderbilt,2027-01-03T01:00:00Z,Polymarket (US),book,,,144.0,-150.0
-Tennessee,Vanderbilt,2027-01-03T01:00:00Z,Novig,market,3.5,170.5,138.0,-150.0
-Tennessee,Vanderbilt,2027-01-03T01:00:00Z,DraftKings Predictions,book,3.5,147.5,127.0,-150.0
-Tennessee,Vanderbilt,2027-01-03T01:00:00Z,FanDuel,book,3.5,145.5,134.0,-160.0
-Tennessee,Vanderbilt,2027-01-03T01:00:00Z,BetMGM,book,3.5,145.5,125.0,-155.0
+Tennessee,Vanderbilt,2027-01-03T01:00:00Z,Novig,market,3.5,146.5,141.0,-150.0
+Tennessee,Vanderbilt,2027-01-03T01:00:00Z,DraftKings Predictions,book,3.5,144.5,133.0,-150.0
+Tennessee,Vanderbilt,2027-01-03T01:00:00Z,FanDuel,book,3.5,146.5,134.0,-160.0
+Tennessee,Vanderbilt,2027-01-03T01:00:00Z,BetMGM,book,2.5,145.5,125.0,-150.0
+Tennessee,Vanderbilt,2027-01-03T01:00:00Z,ProphetX,market,3.5,146.5,134.0,-162.0
 Texas A&M,Auburn,2027-01-03T01:30:00Z,FanDuel,book,-3.5,165.5,-176.0,146.0
-Texas A&M,Auburn,2027-01-03T01:30:00Z,Polymarket,market,,165.5,-170.0,163.0
-Texas A&M,Auburn,2027-01-03T01:30:00Z,Kalshi,market,-3.5,165.5,-163.0,156.0
-Texas A&M,Auburn,2027-01-03T01:30:00Z,Novig,market,-25.5,186.5,-174.0,153.0
-Texas A&M,Auburn,2027-01-03T01:30:00Z,Polymarket (US),book,,,-156.0,150.0
+Texas A&M,Auburn,2027-01-03T01:30:00Z,Polymarket,market,-2.5,165.5,-170.0,163.0
+Texas A&M,Auburn,2027-01-03T01:30:00Z,Kalshi,market,-3.5,165.5,-170.0,156.0
+Texas A&M,Auburn,2027-01-03T01:30:00Z,Novig,market,-3.5,165.5,-170.0,156.0
+Texas A&M,Auburn,2027-01-03T01:30:00Z,Polymarket (US),book,,,-163.0,156.0
 Texas A&M,Auburn,2027-01-03T01:30:00Z,BetRivers,book,-4.5,165.5,-215.0,170.0
+Texas A&M,Auburn,2027-01-03T01:30:00Z,DraftKings,book,-4.5,165.5,-190.0,156.0
+Texas A&M,Auburn,2027-01-03T01:30:00Z,DraftKings Predictions,book,-4.5,165.5,-186.0,150.0
+Texas A&M,Auburn,2027-01-03T01:30:00Z,ProphetX,market,-3.5,165.5,-164.0,148.0
+Texas A&M,Auburn,2027-01-03T01:30:00Z,BetMGM,book,-4.5,165.5,-185.0,150.0
 Arizona State,BYU,2027-01-03T03:00:00Z,FanDuel,book,1.5,152.5,102.0,-122.0
-Arizona State,BYU,2027-01-03T03:00:00Z,Polymarket,market,1.5,151.5,108.0,-117.0
+Arizona State,BYU,2027-01-03T03:00:00Z,Polymarket,market,1.5,151.5,108.0,-122.0
 Arizona State,BYU,2027-01-03T03:00:00Z,Kalshi,market,1.5,152.5,104.0,-117.0
-Arizona State,BYU,2027-01-03T03:00:00Z,Novig,market,1.5,152.5,106.0,-120.0
+Arizona State,BYU,2027-01-03T03:00:00Z,Novig,market,1.5,152.5,106.0,-122.0
 Arizona State,BYU,2027-01-03T03:00:00Z,Polymarket (US),book,,,108.0,-113.0
 Arizona State,BYU,2027-01-03T03:00:00Z,BetRivers,book,1.5,151.5,105.0,-129.0
-Arizona State,BYU,2027-01-03T03:00:00Z,DraftKings,book,1.5,151.5,104.0,-126.0
-Arizona State,BYU,2027-01-03T03:00:00Z,DraftKings Predictions,book,1.5,,104.0,-127.0
+Arizona State,BYU,2027-01-03T03:00:00Z,DraftKings,book,1.5,152.5,104.0,-126.0
+Arizona State,BYU,2027-01-03T03:00:00Z,DraftKings Predictions,book,1.5,150.5,104.0,-127.0
+Arizona State,BYU,2027-01-03T03:00:00Z,ProphetX,market,1.5,152.5,103.0,-134.0
+Arizona State,BYU,2027-01-03T03:00:00Z,BetMGM,book,1.5,152.5,105.0,-125.0
+Saint Mary's,San Diego,2027-01-03T03:00:00Z,FanDuel,book,-10.5,152.5,-650.0,470.0
+Saint Mary's,San Diego,2027-01-03T03:00:00Z,Polymarket,market,-11.5,158.5,-614.0,525.0
+Saint Mary's,San Diego,2027-01-03T03:00:00Z,Kalshi,market,-10.5,152.5,-614.0,525.0
+Saint Mary's,San Diego,2027-01-03T03:00:00Z,Polymarket (US),book,,,-614.0,567.0
+Saint Mary's,San Diego,2027-01-03T03:00:00Z,Novig,market,1.5,152.5,-590.0,525.0
+Saint Mary's,San Diego,2027-01-03T03:00:00Z,DraftKings,book,-10.5,152.5,,
+Saint Mary's,San Diego,2027-01-03T03:00:00Z,DraftKings Predictions,book,-10.5,153.5,-733.0,426.0
+Saint Mary's,San Diego,2027-01-03T03:00:00Z,ProphetX,market,-10.5,152.5,-860.0,440.0
+Saint Mary's,San Diego,2027-01-03T03:00:00Z,BetMGM,book,-10.5,152.5,-650.0,475.0
