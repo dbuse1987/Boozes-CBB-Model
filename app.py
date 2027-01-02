@@ -268,14 +268,15 @@ def record(team):
     return f"{wins}-{len(home) + len(away) - wins}"
 
 show_n = st.session_state.get("show_n", PAGE)
+st.markdown(f"**{len(slate)} games match your filters** · showing {min(show_n, len(slate))}")
 with st.container():
-    for g, s, tot, se, te in slate[:show_n]:
+    for number, (g, s, tot, se, te) in enumerate(slate[:show_n], 1):
         r = row(g.home, g.away, g.neutral, g.start)
         tip = pd.Timestamp(g.start).tz_convert("America/Chicago")
         # Midnight Eastern is how an unannounced tip time usually arrives
         clock = "time TBD" if tip.tz_convert("America/New_York").strftime("%H:%M") == "00:00" else tip.strftime("%I:%M %p").lstrip("0")
         with st.container(border=True):
-            st.markdown(f"**{r['Game']}**  \n{tip.strftime('%a %b %d')}, {clock}")
+            st.markdown(f"**{number} of {len(slate)} · {r['Game']}**  \n{tip.strftime('%a %b %d')}, {clock}")
             st.markdown(f"Records: {g.away} {record(g.away)} · {g.home} {record(g.home)}")
             st.markdown(f"Spread: model {r['Model spread']} | book {r['Book spread']}  \n"
                         f"Total: model {r['Model total']} | book {r['Book total']}")
