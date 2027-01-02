@@ -44,3 +44,5 @@ id,start,game,type,pick,side,line,saved_at,model_margin,adjustment
 378332,2027-01-02T19:00:00.000Z,UTSA at Temple,Spread,UTSA +12.5,Away,-12.5,2027-01-02T02:42:24.175109+00:00,10.91,0.0
 376311,2027-01-02T17:00:00.000Z,Arizona at Iowa State,Spread,Arizona +3.5,Away,-3.5,2027-01-02T02:42:24.175109+00:00,2.11,0.0
 373384,2027-01-02T21:00:00.000Z,Missouri at Arkansas,Spread,Missouri +7.5,Away,-7.5,2027-01-02T02:42:24.175109+00:00,5.34,0.0
+376310,2027-01-03T03:00:00.000Z,BYU at Arizona State,Spread,BYU -1.5,Away,1.5,2027-01-02T02:46:07.052935+00:00,-1.71,0.0
+376352,2027-01-03T03:00:00.000Z,San Diego at Saint Mary's,Spread,Saint Mary's -10.5,Home,-10.5,2027-01-02T02:46:07.052935+00:00,10.92,0.0
