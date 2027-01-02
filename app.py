@@ -260,6 +260,13 @@ def save_slip():
         remove(key)
     st.session_state["notice"] = ("success", text)
 
+def record(team):
+    """Season wins-losses from the finished games in games.csv."""
+    done_games = games[games.status == "final"]
+    home, away = done_games[done_games.home == team], done_games[done_games.away == team]
+    wins = (home.home_points > home.away_points).sum() + (away.away_points > away.home_points).sum()
+    return f"{wins}-{len(home) + len(away) - wins}"
+
 show_n = st.session_state.get("show_n", PAGE)
 with st.container():
     for g, s, tot, se, te in slate[:show_n]:
@@ -269,6 +276,7 @@ with st.container():
         clock = "time TBD" if tip.tz_convert("America/New_York").strftime("%H:%M") == "00:00" else tip.strftime("%I:%M %p").lstrip("0")
         with st.container(border=True):
             st.markdown(f"**{r['Game']}**  \n{tip.strftime('%a %b %d')}, {clock}")
+            st.markdown(f"Records: {g.away} {record(g.away)} · {g.home} {record(g.home)}")
             st.markdown(f"Spread: model {r['Model spread']} | book {r['Book spread']}  \n"
                         f"Total: model {r['Model total']} | book {r['Book total']}")
             if net_adjust(g.id):
