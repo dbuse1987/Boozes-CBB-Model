@@ -67,6 +67,7 @@ with st.expander("Filters and sorting"):
     only_flagged = st.checkbox("Show only flagged games")
     edge_group = st.selectbox("Spread edge size", ["All", "Under 2.5", "2.5 to 3.4", "3.5 to 4.9", "5 to 5.9", "6 and up"])
     high_total = st.checkbox("Total line 145 or higher")
+    dogs_only = st.checkbox("Underdog spread picks only")
 
 when = pd.to_datetime(games.start, utc=True)
 now = pd.Timestamp.now(tz="UTC")
@@ -120,6 +121,9 @@ for g in up.itertuples():
     se, te = m + net_adjust(g.id) + s, t - tot  # NaN when there is no line
     if high_total and not tot >= 145:  # also drops games with no total
         continue
+    if dogs_only:  # the side the model picks is getting points (s is the home spread)
+        if pd.isna(se) or not ((se > 0 and s > 0) or (se < 0 and s < 0)):
+            continue
     if edge_group != "All":  # same bands as the track record table
         low, high = {"Under 2.5": (0, 2.5), "2.5 to 3.4": (2.5, 3.5), "3.5 to 4.9": (3.5, 5),
                      "5 to 5.9": (5, 6), "6 and up": (6, float("inf"))}[edge_group]
@@ -451,6 +455,13 @@ else:
     with spreads:
         st.write(f"Winners picked straight up: {(done.pred * done.actual > 0).mean():.0%} of {len(done)}")
         section("pred", "line_margin", "actual", spread_min)
+        st.write("**Underdog test: edge under 2.5, total line 145+**")
+        v = done.dropna(subset=["pred", "line_margin", "actual", "line_total"])
+        diff = v.pred - v.line_margin
+        dogs = v[(diff.abs().round(1) < 2.5) & (v.line_total >= 145) & (diff * v.line_margin < 0)]
+        new = pd.to_datetime(dogs.start, utc=True, format="mixed") >= pd.Timestamp("2027-01-01", tz="America/Chicago")
+        show([summary("All so far", dogs, "pred", "line_margin", "actual"),
+              summary("From Jan 1, 2027", dogs[new], "pred", "line_margin", "actual")])
     with totals:
         section("pred_total", "line_total", "actual_total", total_min, cut=9)
 
