@@ -37,3 +37,4 @@ id,start,game,type,pick,side,line,saved_at,model_margin,adjustment
 373378,2027-01-03T01:00:00.000Z,Vanderbilt at Tennessee,Total,Under 145.5,Under,145.5,2027-01-01T19:52:38.540234+00:00,-4.89,0.0
 373380,2027-01-03T01:30:00.000Z,Auburn at Texas A&M,Total,Under 164.5,Under,164.5,2027-01-02T02:11:06.145388+00:00,1.33,0.0
 373375,2027-01-02T19:00:00.000Z,Stony Brook at Hofstra,Total,Under 128.5,Under,128.5,2027-01-02T02:11:06.145388+00:00,-2.63,0.0
+373353,2027-01-02T18:00:00.000Z,Chattanooga at The Citadel,Total,Over 144.5,Over,144.5,2027-01-02T02:14:02.084728+00:00,-5.58,0.0
